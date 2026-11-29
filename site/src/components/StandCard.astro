@@ -1,0 +1,279 @@
+---
+/**
+ * A 3D card with the Stand logo as its face. It tilts toward the pointer, and neon traces circle it.
+ * Adapted from "giant-dingo-10" by SelfMadeSystem on Uiverse (MIT): the battery readout replaced by the
+ * Stand logo and Stand-Reborn's status, the white traces recolored.
+ */
+import { getImage } from "astro:assets"
+import standLogo from "../assets/logos/stand.png"
+
+interface Props {
+  version: string
+  standVersion: string
+  next: string
+}
+const { version, standVersion, next } = Astro.props
+const logo = await getImage({ src: standLogo, width: 200, format: "webp" })
+const trace =
+  "M0 110V70A70 70 135 0170 0H230A70 70 45 01300 70L300 110A40 40 135 01260 150H40A40 40 0 000 190V230A70 70 45 0070 300H230A70 70 135 00300 230V190"
+---
+
+<div class="parent">
+  <div class="a tl"></div><div class="a t"></div><div class="a tr"></div>
+  <div class="a l"></div><div class="a c"></div><div class="a r"></div>
+  <div class="a bl"></div><div class="a b"></div><div class="a br"></div>
+  <div class="card">
+    <svg width="300" height="300" class="outer bb" aria-hidden="true">
+      <path class="bak" pathLength="360" d={trace}></path>
+      <path class="bak20" pathLength="360" d={trace}></path>
+      <path class="blur patt" pathLength="360" d={trace}></path>
+      <path class="patt" pathLength="360" d={trace}></path>
+    </svg>
+    <svg width="300" height="300" style="--z:-1" class="outer bb1" aria-hidden="true"><path class="patt" pathLength="360" d={trace}></path></svg>
+    <svg width="300" height="300" style="--z:0" class="outer bb1" aria-hidden="true"><path class="patt" pathLength="360" d={trace}></path></svg>
+    <svg width="300" height="300" style="--z:1" class="outer bb1" aria-hidden="true"><path class="patt" pathLength="360" d={trace}></path></svg>
+
+    <div class="inner"><div class="inner-bg"></div></div>
+    <div style="--z:-3" class="inner-border"></div>
+    <div style="--z:0" class="inner-border"></div>
+    <div style="--z:3" class="inner-border"></div>
+
+    <img class="logo glow" src={logo.src} alt="" width="200" height="205" aria-hidden="true" />
+    <img class="logo" src={logo.src} alt="Stand" width="200" height="205" />
+
+    <ul class="facts">
+      <li><span class="dot on"></span>Works online</li>
+      <li><span class="dot"></span>Reborn {version}</li>
+      <li><span class="dot soon"></span>{next}</li>
+    </ul>
+    <div class="bar"><div class="bar-slider"></div></div>
+    <p class="visually-hidden">Latest Stand is {standVersion}.</p>
+  </div>
+</div>
+
+<style>
+  .parent {
+    --s: 240px;
+    position: relative;
+    width: var(--s);
+    height: var(--s);
+    perspective: 3000px;
+    margin: 30px;
+  }
+  .a {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    transform: translateZ(600px);
+    z-index: 2;
+  }
+  .tl { top: -30px; left: -30px; }
+  .t { top: -30px; left: 70px; }
+  .tr { top: -30px; left: 170px; }
+  .l { top: 70px; left: -30px; }
+  .c { top: 70px; left: 70px; }
+  .r { top: 70px; left: 170px; }
+  .bl { top: 170px; left: -30px; }
+  .b { top: 170px; left: 70px; }
+  .br { top: 170px; left: 170px; }
+
+  .card {
+    position: relative;
+    width: var(--s);
+    height: var(--s);
+    transform-style: preserve-3d;
+    transition: 0.7s;
+  }
+  .tl:hover ~ .card { transform: rotateX(-20deg) rotateY(20deg); }
+  .t:hover ~ .card { transform: rotateX(-20deg); }
+  .tr:hover ~ .card { transform: rotateX(-20deg) rotateY(-20deg); }
+  .l:hover ~ .card { transform: rotateY(20deg); }
+  .r:hover ~ .card { transform: rotateY(-20deg); }
+  .bl:hover ~ .card { transform: rotateX(20deg) rotateY(20deg); }
+  .b:hover ~ .card { transform: rotateX(20deg); }
+  .br:hover ~ .card { transform: rotateX(20deg) rotateY(-20deg); }
+  .c:hover ~ .card { transform: rotateX(5deg) rotateY(10deg); }
+
+  .outer {
+    position: absolute;
+    top: calc(50% - 150px);
+    left: calc(50% - 150px);
+    overflow: visible;
+    transition: 1s;
+    transform: scale(1.05) translateZ(-50px);
+    transform-origin: 170px;
+    pointer-events: none;
+  }
+  .outer.bb {
+    transform: scale(1.0535) translateZ(-55px);
+  }
+  .outer.bb1 {
+    transform: scale(1.0535) translateZ(calc(-55px + 5px * var(--z)));
+  }
+  .outer path {
+    stroke: var(--violet-bright);
+    fill: none;
+    stroke-width: 6;
+    stroke-linecap: round;
+    stroke-dasharray: 0 0 280 999;
+    transition: 1s;
+  }
+  .bb1 path {
+    stroke: var(--cyan-light);
+    stroke-width: calc(6px - 3px * var(--z) * var(--z));
+  }
+  .outer path.blur {
+    filter: blur(8px);
+    opacity: 0.6;
+  }
+  .outer path.bak {
+    stroke: rgb(109 73 253 / 0.08);
+    stroke-dasharray: 0 0 360 0;
+  }
+  .outer path.bak20 {
+    stroke: rgb(80 192 188 / 0.1);
+    stroke-dasharray: 20 50;
+    animation: stronk 40s linear infinite;
+  }
+  .a:hover ~ .card .outer .patt {
+    stroke-dasharray: 0 90 280 999;
+    stroke-dashoffset: 10;
+  }
+  @keyframes stronk {
+    from {
+      stroke-dashoffset: 360;
+    }
+  }
+
+  .inner {
+    position: absolute;
+    inset: 1px;
+    border-radius: 29px;
+    background: #120e2c;
+    overflow: hidden;
+  }
+  .inner-bg {
+    position: absolute;
+    inset: -1000%;
+    filter: blur(40px);
+    opacity: 0.45;
+    background: conic-gradient(
+      from 45deg,
+      var(--violet-bright) 5%,
+      #0000 10% 40%,
+      var(--cyan) 45% 55%,
+      #0000 60% 90%,
+      var(--violet-bright) 95%
+    );
+    animation: speen 24s cubic-bezier(0.36, 0.2, 0.64, 0.8) infinite;
+  }
+  @keyframes speen {
+    50% {
+      rotate: 180deg;
+    }
+    to {
+      rotate: 360deg;
+    }
+  }
+  .inner-border {
+    position: absolute;
+    inset: 0;
+    border: double 2px transparent;
+    background-image: linear-gradient(-45deg, #2221, #fff3, #3331);
+    background-origin: border-box;
+    clip-path: path(
+      "M30 0H210A30 30 0 01240 30V210A30 30 0 01210 240H30A30 30 0 010 210V30A30 30 0 0130 0V2A28 28 0 002 30V210A28 28 0 0030 238H210A28 28 0 00238 210V30A28 28 0 00210 2H30"
+    );
+    clip-rule: evenodd;
+    transform: translateZ(calc(var(--z) * 1px));
+    pointer-events: none;
+  }
+
+  .logo {
+    position: absolute;
+    top: 22px;
+    left: 26px;
+    width: 92px;
+    height: auto;
+    transform: translateZ(40px);
+    pointer-events: none;
+  }
+  .logo.glow {
+    transform: translateZ(1px);
+    filter: blur(10px);
+    opacity: 0.8;
+  }
+
+  .facts {
+    position: absolute;
+    left: 28px;
+    top: 128px;
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 13px;
+    font-weight: 600;
+    color: #b8b0e0;
+    transform: translateZ(20px);
+  }
+  .facts li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--violet-bright);
+    box-shadow: 0 0 6px var(--violet-bright);
+  }
+  .dot.on {
+    background: var(--mint-light);
+    box-shadow: 0 0 6px var(--mint-light);
+  }
+  .dot.soon {
+    background: var(--cyan-light);
+    box-shadow: 0 0 6px var(--cyan-light);
+    animation: blink 1.6s ease-in-out infinite;
+  }
+  @keyframes blink {
+    50% {
+      opacity: 0.3;
+    }
+  }
+
+  .bar {
+    position: absolute;
+    left: 30px;
+    top: 210px;
+    width: 180px;
+    height: 4px;
+    border-radius: 2px;
+    transform: translateZ(10px);
+    clip-path: path(
+      "M2 0a1 1 0 000 4h22a1 1 0 000-4Zm30 0a1 1 0 000 4h22a1 1 0 000-4Zm30 0a1 1 0 000 4h22a1 1 0 000-4Zm30 0a1 1 0 000 4h22a1 1 0 000-4Zm30 0a1 1 0 000 4h22a1 1 0 000-4Zm30 0a1 1 0 000 4h22a1 1 0 000-4Z"
+    );
+    background: rgb(255 255 255 / 0.05);
+  }
+  .bar-slider {
+    width: 150px;
+    height: 4px;
+    background: linear-gradient(90deg, #0000, rgb(80 192 188 / 0.9), #0000);
+    background-size: 200%;
+    animation: bg 4s linear infinite;
+  }
+  @keyframes bg {
+    from {
+      background-position: 200%;
+    }
+  }
+
+  @media (hover: none) {
+    .a {
+      display: none;
+    }
+  }
+</style>

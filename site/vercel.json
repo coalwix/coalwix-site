@@ -1,11 +1,33 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": true,
-  "redirects": [{ "source": "/discord/", "destination": "https://discord.gg/J6jWpru9nS", "permanent": false }],
+  "redirects": [
+    {
+      "source": "/discord/",
+      "destination": "https://discord.gg/J6jWpru9nS",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/_astro/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ],
+  "ignoreCommand": "git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- . ../shared",
+  "rewrites": [
+    {
+      "source": "/gta-vi-pc-port-news/",
+      "destination": "https://coalwix-port.vercel.app/gta-vi-pc-port-news/"
+    },
+    {
+      "source": "/gta-vi-pc-port-news/:path*",
+      "destination": "https://coalwix-port.vercel.app/gta-vi-pc-port-news/:path*"
     }
   ]
 }

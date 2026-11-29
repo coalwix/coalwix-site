@@ -8,8 +8,9 @@ export const SOURCE = {
 /** One page that answers the question, on a domain of its own. Served by /pc-answer. */
 export const ANSWER = {
   name: "Is GTA 6 on PC?",
-  host: "isgta6onpc.com",
-  url: "https://isgta6onpc.com",
+  // CoaLwiX: served under our own address, not their separate domain
+  host: "coalwix.vercel.app",
+  url: "https://coalwix.vercel.app/gta-vi-pc-port-news/pc-answer",
 }
 
 /** Google Tag Manager, which loads Google Analytics. Only in production, so our own testing isn't counted. */

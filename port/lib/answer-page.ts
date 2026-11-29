@@ -1,6 +1,7 @@
 import { utcDay, utcTime } from "@/lib/format"
 import { toJsonLd } from "@/lib/seo"
 import { ANSWER, GOOGLE_TAG, SITE } from "@/lib/site"
+// CoaLwiX: og image and icon from our port app
 
 /** What Rockstar and Take-Two have said. Change it only with a source, and move the date when it is read again. */
 export const OFFICIAL = {
@@ -122,12 +123,12 @@ ${visits}<meta charset="utf-8">
 <meta property="og:title" content="${e(TITLE)}">
 <meta property="og:description" content="${e(DESCRIPTION)}">
 <meta property="og:url" content="${ANSWER.url}/">
-<meta property="og:image" content="${ANSWER.url}/og.png">
+<meta property="og:image" content="${SITE.url}/og-port.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#120c21">
-<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="icon" href="${SITE.url}/icon.svg" type="image/svg+xml">
 <script type="application/ld+json">${toJsonLd(ld)}</script>
 <style>
 *{box-sizing:border-box}

@@ -1,0 +1,567 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+/* A phone on its side. */
+@custom-variant short (@media (orientation: landscape) and (height < 30rem));
+
+@theme inline {
+    --font-heading: var(--font-sans);
+    --font-sans: var(--font-sans);
+    --color-live: var(--live);
+    --color-stripe-1: var(--stripe-1);
+    --color-stripe-2: var(--stripe-2);
+    --color-stripe-3: var(--stripe-3);
+    --color-step-1: var(--step-1);
+    --color-step-2: var(--step-2);
+    --color-step-3: var(--step-3);
+    --color-step-4: var(--step-4);
+    --color-step-5: var(--step-5);
+    --color-step-6: var(--step-6);
+    --color-step-7: var(--step-7);
+    --color-sky-1: var(--sky-1);
+    --color-sky-2: var(--sky-2);
+    --color-sky-3: var(--sky-3);
+    --color-sun: var(--sun);
+    --color-sun-low: var(--sun-low);
+    --color-sea: var(--sea);
+    --color-shade: var(--shade);
+    --font-script: var(--font-script);
+    --color-ring: var(--ring);
+    --color-input: var(--input);
+    --color-border: var(--border);
+    --color-destructive: var(--destructive);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-accent: var(--accent);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-muted: var(--muted);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-secondary: var(--secondary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-primary: var(--primary);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-popover: var(--popover);
+    --color-card-foreground: var(--card-foreground);
+    --color-card: var(--card);
+    --color-foreground: var(--foreground);
+    --color-background: var(--background);
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    --background: oklch(0.982 0.012 55);
+    --foreground: oklch(0.25 0.06 305);
+    --card: oklch(0.995 0.005 55);
+    --card-foreground: oklch(0.25 0.06 305);
+    --popover: oklch(0.995 0.005 55);
+    --popover-foreground: oklch(0.25 0.06 305);
+    --primary: oklch(0.55 0.22 357);
+    --primary-foreground: oklch(0.99 0.008 55);
+    --secondary: oklch(0.93 0.04 195);
+    --secondary-foreground: oklch(0.28 0.06 240);
+    --muted: oklch(0.945 0.025 30);
+    --muted-foreground: oklch(0.46 0.055 320);
+    --accent: oklch(0.93 0.04 195);
+    --accent-foreground: oklch(0.28 0.06 240);
+    --destructive: oklch(0.55 0.2 27);
+    --border: oklch(0.88 0.035 25);
+    --input: oklch(0.88 0.035 25);
+    --ring: oklch(0.6 0.12 200);
+    --live: oklch(0.58 0.23 15);
+    --stripe-1: oklch(0.68 0.2 357);
+    --stripe-2: oklch(0.79 0.14 60);
+    --stripe-3: oklch(0.75 0.11 195);
+    --step-1: oklch(0.72 0.12 205);
+    --step-2: oklch(0.66 0.14 260);
+    --step-3: oklch(0.6 0.2 320);
+    --step-4: oklch(0.63 0.23 357);
+    --step-5: oklch(0.72 0.17 45);
+    --step-6: oklch(0.68 0.16 130);
+    --step-7: oklch(0.6 0.14 160);
+    --sky-1: oklch(0.8 0.1 220);
+    --sky-2: oklch(0.85 0.09 350);
+    --sky-3: oklch(0.86 0.11 60);
+    --sun: oklch(0.93 0.1 90);
+    --sun-low: oklch(0.7 0.2 10);
+    --sea: oklch(0.62 0.1 205);
+    --shade: oklch(0.3 0.08 300);
+    --radius: 1rem;
+    --ambient: url("/video/ambient-light.webp");
+    --ambient-veil: oklch(0.985 0.012 55 / 70%);
+    --glass: oklch(1 0 0 / 58%);
+    --glass-edge: oklch(1 0 0 / 75%);
+    --glass-rim: oklch(1 0 0 / 95%);
+    --glass-shade: oklch(0.3 0.06 300 / 16%);
+    --pane: oklch(1 0 0 / 55%);
+}
+
+.dark {
+    --background: oklch(0.175 0.045 295);
+    --foreground: oklch(0.95 0.018 330);
+    --card: oklch(0.215 0.05 295);
+    --card-foreground: oklch(0.95 0.018 330);
+    --popover: oklch(0.235 0.055 295);
+    --popover-foreground: oklch(0.95 0.018 330);
+    --primary: oklch(0.74 0.19 350);
+    --primary-foreground: oklch(0.18 0.05 320);
+    --secondary: oklch(0.3 0.06 230);
+    --secondary-foreground: oklch(0.94 0.03 195);
+    --muted: oklch(0.255 0.055 300);
+    --muted-foreground: oklch(0.75 0.05 320);
+    --accent: oklch(0.3 0.06 230);
+    --accent-foreground: oklch(0.94 0.03 195);
+    --destructive: oklch(0.7 0.19 22);
+    --border: oklch(0.8 0.1 330 / 18%);
+    --input: oklch(0.8 0.1 330 / 24%);
+    --ring: oklch(0.8 0.13 195);
+    --live: oklch(0.7 0.22 12);
+    --stripe-1: oklch(0.7 0.23 350);
+    --stripe-2: oklch(0.79 0.16 60);
+    --stripe-3: oklch(0.8 0.13 195);
+    --step-1: oklch(0.8 0.13 195);
+    --step-2: oklch(0.7 0.15 265);
+    --step-3: oklch(0.68 0.21 320);
+    --step-4: oklch(0.7 0.22 355);
+    --step-5: oklch(0.79 0.16 60);
+    --step-6: oklch(0.82 0.18 130);
+    --step-7: oklch(0.78 0.15 160);
+    --ambient: url("/video/ambient-dark.webp");
+    --ambient-veil: oklch(0.16 0.045 295 / 84%);
+    --glass: oklch(0.2 0.03 290 / 52%);
+    --glass-edge: oklch(1 0 0 / 16%);
+    --glass-rim: oklch(1 0 0 / 38%);
+    --glass-shade: oklch(0 0 0 / 38%);
+    --pane: oklch(0.3 0.05 295 / 42%);
+    --sky-1: oklch(0.22 0.09 285);
+    --sky-2: oklch(0.45 0.19 330);
+    --sky-3: oklch(0.72 0.19 35);
+    --sun: oklch(0.88 0.15 85);
+    --sun-low: oklch(0.65 0.25 355);
+    --sea: oklch(0.27 0.09 265);
+    --shade: oklch(0.14 0.05 290);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring;
+    }
+  body {
+    @apply text-foreground;
+    }
+  html {
+    @apply bg-background;
+    @apply font-sans;
+    }
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scrollbar-color: var(--muted-foreground) transparent;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html.dark, .dark {
+    color-scheme: dark;
+    scrollbar-color: var(--muted-foreground) transparent;
+  }
+  ::selection {
+    background: var(--stripe-1);
+    color: black;
+  }
+  /* The default list numerals are tabular, which leaves a gap before the point. */
+  ::marker {
+    font-variant-numeric: normal;
+  }
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+  a, button, select {
+    touch-action: manipulation;
+  }
+}
+
+/* Glass is for what floats over something: the header, the dock, panels, sheets. */
+@utility glass {
+  background-color: var(--glass);
+  border: 1px solid var(--glass-edge);
+  backdrop-filter: blur(22px) saturate(1.7);
+  box-shadow:
+    inset 0 1px 0.5px var(--glass-rim),
+    inset 0 -1px 0.5px var(--glass-edge),
+    0 10px 34px -6px var(--glass-shade);
+}
+
+/* Page content. It lies on a backdrop that is blurred already, so it costs nothing to scroll. */
+@utility pane {
+  background-color: var(--pane);
+  border: 1px solid var(--glass-edge);
+  border-radius: 1.5rem;
+  box-shadow: inset 0 1px 0.5px var(--glass-edge);
+}
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  :root {
+    --glass: var(--background);
+    --pane: var(--card);
+    --glass-edge: var(--border);
+    --ambient-veil: var(--background);
+  }
+  .dark {
+    --glass: var(--background);
+    --pane: var(--card);
+    --glass-edge: var(--border);
+    --ambient-veil: var(--background);
+  }
+}
+
+@layer base {
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(var(--ambient-veil), var(--ambient-veil)),
+      var(--ambient) center / cover;
+  }
+}
+
+@keyframes grow {
+  from { transform: scaleX(0); }
+}
+
+@keyframes ticker {
+  to { transform: translateX(-50%); }
+}
+
+/* The opening, the show and the player fill the window; the header waits above it. */
+.stage-height {
+  min-height: calc(100svh - var(--promo-h));
+}
+
+/* The promo strip: its height, and where things pinned to the top start below it. */
+:root {
+  --promo-h: 0px;
+  --top-gap: max(0.75rem, env(safe-area-inset-top));
+}
+
+html:has(#promo):not([data-promo="closed"]):not(.tv) {
+  /* 2.5rem of text and the 2px seam under it. */
+  --promo-h: calc(2.5rem + 2px + env(safe-area-inset-top));
+  --top-gap: calc(var(--promo-h) + 0.75rem);
+}
+
+html[data-promo="closed"] #promo,
+.tv #promo {
+  display: none;
+}
+
+html {
+  scroll-padding-top: calc(8.5rem + var(--promo-h));
+}
+
+/* Google Translate: our own picker stands in for its bar, and the page stays where it was. */
+body > .skiptranslate,
+iframe.skiptranslate,
+.goog-te-banner-frame,
+#goog-gt-tt,
+.goog-te-balloon-frame,
+.VIpgJd-ZVi9od-ORHb-OEVmcd,
+.VIpgJd-ZVi9od-aZ2wEe-wOHMyf,
+.VIpgJd-ZVi9od-aZ2wEe-OiiCO {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
+}
+
+.VIpgJd-yAWNEb-VIpgJd-fmcmS-sn54Q,
+.goog-text-highlight {
+  background: none !important;
+  box-shadow: none !important;
+}
+
+/* On a phone the home page is swiped: countdown, updates, then the rest of the site. */
+html.feed {
+  scroll-padding-top: var(--promo-h);
+  scroll-snap-type: y mandatory;
+  overscroll-behavior-y: none;
+}
+
+.feed .feed-page {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.feed .feed-rest,
+.feed #main > :last-child {
+  scroll-snap-align: start;
+}
+
+.feed body > footer {
+  scroll-snap-align: end;
+}
+
+.tv {
+  overflow: hidden;
+}
+
+.tv body > header {
+  display: none;
+}
+
+.tv .stage-height {
+  height: 100svh;
+}
+
+/* The answer: an unlit tube, with its light written over it. */
+.sign {
+  position: relative;
+  line-height: 0.95;
+  margin-top: 0.02em;
+}
+
+.sign-tube {
+  color: color-mix(in oklch, var(--stripe-1) 55%, black);
+}
+
+.sign-light {
+  position: absolute;
+  /* Room for the glow and the tail of the y, which the mask would cut. */
+  inset: -0.6em -0.8em;
+  padding: 0.6em 0.8em;
+  pointer-events: none;
+  color: color-mix(in oklch, var(--stripe-1) 12%, white);
+  text-shadow:
+    0 0 0.03em white,
+    0 0.01em 0.1em var(--stripe-1),
+    0 0.02em 0.28em var(--stripe-1),
+    0 0.04em 0.7em color-mix(in oklch, var(--stripe-1) 70%, transparent);
+  mask: linear-gradient(100deg, black 40%, transparent 58%) 0 0 / 250% 100% no-repeat;
+}
+
+.digit {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .sign-light {
+    animation:
+      sign-write 1.25s 0.3s cubic-bezier(0.45, 0.05, 0.4, 1) both,
+      sign-catch 0.8s 1.45s both,
+      sign-buzz 11s 5s infinite;
+  }
+  /* Not behind the loading screen. */
+  [data-splash="on"] .sign-light {
+    animation-play-state: paused;
+  }
+  .sign[data-still] .sign-light {
+    animation:
+      sign-write 1.25s 0.3s cubic-bezier(0.45, 0.05, 0.4, 1) both,
+      sign-catch 0.8s 1.45s both;
+  }
+  .digit {
+    animation: digit-drop 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+@keyframes sign-write {
+  from { mask-position: 100% 0; }
+  to { mask-position: 0 0; }
+}
+
+/* Two dips, slower than anything that could be called flashing. */
+@keyframes sign-catch {
+  0% { opacity: 1; }
+  25% { opacity: 0.35; }
+  50% { opacity: 1; }
+  70% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
+
+@keyframes sign-buzz {
+  0%, 90%, 94%, 100% { opacity: 1; }
+  92% { opacity: 0.62; }
+  96% { opacity: 0.86; }
+}
+
+@keyframes digit-drop {
+  from { transform: translateY(-0.3em); opacity: 0; filter: blur(3px); }
+}
+
+/* Thanksgiving: pumpkin, gold and cranberry. The step colours keep their meaning, so they stay. */
+[data-holiday="thanksgiving"] {
+  --background: oklch(0.978 0.016 75);
+  --foreground: oklch(0.26 0.05 45);
+  --card: oklch(0.993 0.008 75);
+  --card-foreground: oklch(0.26 0.05 45);
+  --popover: oklch(0.993 0.008 75);
+  --popover-foreground: oklch(0.26 0.05 45);
+  --primary: oklch(0.52 0.15 42);
+  --primary-foreground: oklch(0.99 0.01 75);
+  --secondary: oklch(0.92 0.045 110);
+  --secondary-foreground: oklch(0.3 0.05 115);
+  --muted: oklch(0.94 0.03 70);
+  --muted-foreground: oklch(0.45 0.055 50);
+  --accent: oklch(0.92 0.05 85);
+  --accent-foreground: oklch(0.3 0.06 55);
+  --border: oklch(0.87 0.045 65);
+  --input: oklch(0.87 0.045 65);
+  --ring: oklch(0.58 0.13 55);
+  --stripe-1: oklch(0.67 0.18 45);
+  --stripe-2: oklch(0.78 0.15 78);
+  --stripe-3: oklch(0.64 0.17 22);
+  /* The usual picture is teal below, which turns green under a warm veil. */
+  --ambient: linear-gradient(165deg, oklch(0.95 0.045 85), oklch(0.93 0.05 60) 55%, oklch(0.92 0.045 40));
+  --ambient-veil: oklch(0.985 0.015 75 / 45%);
+}
+
+[data-holiday="thanksgiving"].dark,
+[data-holiday="thanksgiving"] .dark {
+  --background: oklch(0.175 0.028 45);
+  --foreground: oklch(0.955 0.02 75);
+  --card: oklch(0.215 0.034 45);
+  --card-foreground: oklch(0.955 0.02 75);
+  --popover: oklch(0.235 0.038 45);
+  --popover-foreground: oklch(0.955 0.02 75);
+  --primary: oklch(0.76 0.155 55);
+  --primary-foreground: oklch(0.2 0.05 45);
+  --secondary: oklch(0.32 0.05 115);
+  --secondary-foreground: oklch(0.94 0.03 105);
+  --muted: oklch(0.265 0.04 48);
+  --muted-foreground: oklch(0.77 0.045 70);
+  --accent: oklch(0.32 0.06 65);
+  --accent-foreground: oklch(0.95 0.03 80);
+  --border: oklch(0.8 0.1 65 / 18%);
+  --input: oklch(0.8 0.1 65 / 24%);
+  --ring: oklch(0.8 0.13 75);
+  --stripe-1: oklch(0.73 0.19 48);
+  --stripe-2: oklch(0.82 0.16 82);
+  --stripe-3: oklch(0.62 0.19 22);
+  --ambient: url("/video/ambient-dark.webp");
+  --ambient-veil: oklch(0.16 0.03 45 / 88%);
+  --glass: oklch(0.2 0.025 45 / 56%);
+  --pane: oklch(0.3 0.04 48 / 42%);
+}
+
+/* The short mark, lit. */
+.neon {
+  overflow: visible;
+}
+
+.neon-vi {
+  fill: var(--foreground);
+}
+
+.neon-l {
+  fill: var(--primary);
+  /* In the drawing's own units, so the light grows with the sign. */
+  filter: drop-shadow(0 0 60px var(--stripe-1));
+}
+
+/* Between pages. It waits a moment, so a quick page never shows it. */
+.neon-wait {
+  animation: neon-appear 0.3s 0.2s both;
+}
+
+/* The loading screen, always black. */
+#splash {
+  display: none;
+}
+
+[data-splash] #splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  touch-action: none;
+  background: black;
+  /* If the script never gets to it. */
+  animation: splash-gone 0.4s 6s forwards;
+}
+
+.splash-mark {
+  display: block;
+  width: min(58vw, 30rem, 70svh);
+  overflow: visible;
+}
+
+/* Into the sign: it grows past the edges and dissolves, then the black gives way to the page. */
+[data-splash="out"] #splash {
+  pointer-events: none;
+  animation: splash-gone 0.5s 0.5s ease-in-out forwards;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .splash-zoom {
+    will-change: transform, opacity;
+  }
+  .splash-mark {
+    animation: splash-push 2.1s cubic-bezier(0.2, 0.6, 0.3, 1) both;
+  }
+  .splash-vi {
+    animation: neon-strike 0.6s 0.15s both;
+  }
+  .splash-l {
+    animation: neon-strike 0.6s 0.5s both;
+  }
+  .splash-sheen {
+    animation: splash-sheen 0.9s 1.15s cubic-bezier(0.5, 0, 0.3, 1) both;
+  }
+  [data-splash="out"] .splash-zoom {
+    animation: splash-zoom 0.9s cubic-bezier(0.7, 0, 0.85, 0.35) forwards;
+  }
+  .neon-wait .neon-l {
+    animation: neon-breathe 1.2s ease-in-out infinite alternate;
+  }
+}
+
+@media print {
+  [data-splash] #splash {
+    display: none;
+  }
+}
+
+/* One dip on the way up, like a tube catching. */
+@keyframes neon-strike {
+  0% { opacity: 0; }
+  30% { opacity: 0.9; }
+  48% { opacity: 0.3; }
+  100% { opacity: 1; }
+}
+
+@keyframes neon-breathe {
+  from { opacity: 0.45; }
+}
+
+@keyframes neon-appear {
+  from { opacity: 0; }
+}
+
+@keyframes splash-push {
+  from { transform: scale(0.94); }
+}
+
+@keyframes splash-sheen {
+  to { transform: translateX(3200px); }
+}
+
+@keyframes splash-zoom {
+  52% { opacity: 1; }
+  78% { opacity: 0; }
+  to { transform: scale(9); opacity: 0; }
+}
+
+@keyframes splash-gone {
+  to { opacity: 0; visibility: hidden; }
+}

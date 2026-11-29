@@ -1,0 +1,122 @@
+/*
+  Extra textures for layering. Each is an absolutely positioned layer: put it inside a positioned parent,
+  blend and mask it there. Shared by both apps.
+*/
+
+/* Neon rain: glowing drops falling slowly. After "quiet-snail-9" by SelfMadeSystem (Uiverse, MIT). */
+.tex-neon-rain {
+  --rain-a: rgb(109 73 253 / 0.8);
+  --rain-b: rgb(80 192 188 / 0.7);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(3px 90px at 4px 281px, var(--rain-b), #0000),
+    radial-gradient(1.5px 1.5px at 154px 140.5px, var(--rain-b) 100%, #0000 150%),
+    radial-gradient(3px 90px at 38px 299px, var(--rain-a), #0000),
+    radial-gradient(1.5px 1.5px at 188px 149.5px, var(--rain-a) 100%, #0000 150%),
+    radial-gradient(3px 90px at 60px 299px, var(--rain-a), #0000),
+    radial-gradient(1.5px 1.5px at 210px 149.5px, var(--rain-a) 100%, #0000 150%),
+    radial-gradient(3px 90px at 97px 210px, var(--rain-b), #0000),
+    radial-gradient(1.5px 1.5px at 247px 105.0px, var(--rain-b) 100%, #0000 150%),
+    radial-gradient(3px 90px at 121px 252px, var(--rain-a), #0000),
+    radial-gradient(1.5px 1.5px at 271px 126.0px, var(--rain-a) 100%, #0000 150%),
+    radial-gradient(3px 90px at 156px 179px, var(--rain-a), #0000),
+    radial-gradient(1.5px 1.5px at 306px 89.5px, var(--rain-a) 100%, #0000 150%),
+    radial-gradient(3px 90px at 181px 158px, var(--rain-b), #0000),
+    radial-gradient(1.5px 1.5px at 331px 79.0px, var(--rain-b) 100%, #0000 150%),
+    radial-gradient(3px 90px at 212px 235px, var(--rain-a), #0000),
+    radial-gradient(1.5px 1.5px at 362px 117.5px, var(--rain-a) 100%, #0000 150%),
+    radial-gradient(3px 90px at 243px 179px, var(--rain-a), #0000),
+    radial-gradient(1.5px 1.5px at 393px 89.5px, var(--rain-a) 100%, #0000 150%),
+    radial-gradient(3px 90px at 273px 210px, var(--rain-b), #0000),
+    radial-gradient(1.5px 1.5px at 423px 105.0px, var(--rain-b) 100%, #0000 150%);
+  background-size: 300px 281px, 300px 281px, 300px 299px, 300px 299px, 300px 299px, 300px 299px, 300px 210px, 300px 210px, 300px 252px, 300px 252px, 300px 179px, 300px 179px, 300px 158px, 300px 158px, 300px 235px, 300px 235px, 300px 179px, 300px 179px, 300px 210px, 300px 210px;
+  animation: neon-rain 150s linear infinite;
+}
+@keyframes neon-rain {
+  from { background-position: 4px 199px, 154px 339.5px, 38px 17px, 188px 166.5px, 60px 240px, 210px 389.5px, 97px 232px, 247px 337.0px, 121px 156px, 271px 282.0px, 156px 81px, 306px 170.5px, 181px 45px, 331px 124.0px, 212px 43px, 362px 160.5px, 243px 52px, 393px 141.5px, 273px 148px, 423px 253.0px; }
+  to { background-position: 4px 8348px, 154px 11579.5px, 38px 9585px, 188px 7641.5px, 60px 7117px, 210px 6668.5px, 97px 5482px, 247px 6637.0px, 121px 6456px, 271px 4818.0px, 156px 4198px, 306px 5540.5px, 181px 5891px, 331px 5970.0px, 212px 4273px, 362px 4390.5px, 243px 4169px, 393px 4974.5px, 273px 8338px, 423px 8233.0px; }
+}
+
+/* LED screen: a fine hex grid of lit dots with slow drifting color, like a billboard up close.
+   After "smart-termite-74" by SelfMadeSystem (Uiverse, MIT), held to the CoaLwiX palette. */
+.tex-led {
+  --d: 6px;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-color: #000;
+  background-image:
+    radial-gradient(circle at 50% 50%, #0000 1.4px, #000 0 var(--d), #0000 var(--d)),
+    radial-gradient(circle at 50% 50%, #0000 1.4px, #000 0 var(--d), #0000 var(--d)),
+    radial-gradient(circle at 50% 50%, var(--violet-bright), #0000 60%),
+    radial-gradient(circle at 50% 50%, var(--cyan), #0000 60%),
+    radial-gradient(circle at 50% 50%, var(--cherry-dusk), #0000 60%);
+  background-size:
+    12px 20.7846px,
+    12px 20.7846px,
+    200% 200%,
+    220% 180%,
+    260% 240%;
+  background-position:
+    0 0,
+    6px 10.3923px,
+    0 0,
+    0 0,
+    0 0;
+  animation: led-drift 50s linear infinite;
+}
+@keyframes led-drift {
+  from {
+    background-position: 0 0, 6px 10.3923px, 800% 400%, 1000% -400%, -1200% -600%;
+  }
+  to {
+    background-position: 0 0, 6px 10.3923px, 0 0, 0 0, 0 0;
+  }
+}
+
+/* Blueprint tiles: a noisy grid, fading in from the top.
+   After "tasty-seahorse-37" by SelfMadeSystem (Uiverse, MIT), recolored. */
+.tex-blueprint {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg width='100' height='100' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='19.5' numOctaves='10' result='t'/%3E%3CfeComposite operator='in' in='t' in2='SourceAlpha' result='c'/%3E%3CfeColorMatrix in='c' type='luminanceToAlpha'/%3E%3CfeBlend in='SourceGraphic' in2='c' mode='color-burn'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url(%23a)'%3E%3Cpath fill='%2320164c' d='M0 0h100v100H0z'/%3E%3Cpath d='M0 0v100h100V0Z' stroke-width='2' stroke='%23573cda' fill='%230000'/%3E%3Cpath fill='%23573cda55' d='M50 0h1v100h-1z'/%3E%3Cpath fill='%23573cda55' d='M0 50h100v1H0z'/%3E%3C/g%3E%3C/svg%3E");
+  mask: linear-gradient(#0003, #000);
+}
+
+/* Scan grid: dot matrix with drifting scanlines, for the port page's tracker feel.
+   After "smooth-wasp-97" by chase2k25 (Uiverse, MIT), recolored. */
+.tex-scan {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle, rgb(80 192 188 / 0.55) 1px, transparent 1px),
+    radial-gradient(circle, rgb(80 192 188 / 0.35) 1px, transparent 1px) 10px 10px,
+    linear-gradient(90deg, rgb(87 60 218 / 0.12) 1px, transparent 1px),
+    linear-gradient(0deg, rgb(87 60 218 / 0.12) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+.tex-scan::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 0%, rgb(80 192 188 / 0.06) 50%, transparent 100%);
+  background-size: 100% 4px;
+  animation: scan-move 2s linear infinite;
+}
+@keyframes scan-move {
+  to {
+    background-position: 0 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tex-neon-rain,
+  .tex-led,
+  .tex-scan::before {
+    animation: none;
+  }
+}

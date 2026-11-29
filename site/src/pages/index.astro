@@ -1,0 +1,125 @@
+---
+import { getImage, Image } from "astro:assets"
+import boulevard from "../assets/backgrounds/rain-boulevard.webp"
+import titleStill from "../assets/brand/coalwix-title-1024.webp"
+import Button from "../components/Button.astro"
+import { LINKS, media } from "../config"
+import Base from "../layouts/Base.astro"
+
+const bg = await getImage({ src: boulevard, width: 1920, format: "webp", quality: 72 })
+const bgSmall = await getImage({ src: boulevard, width: 900, format: "webp", quality: 70 })
+---
+
+<Base
+  title="CoaLwiX: GTA modding hub, Stand-Reborn, CoaLwiX Pack and GTA VI PC port news"
+  description="CoaLwiX is a free GTA modding community: a Discord hub for mod menu addons, Lua scripts and support, Stand-Reborn (Stand mod menu that works online again), the all-in-one CoaLwiX Pack, and GTA VI PC port news."
+>
+  <Fragment slot="head">
+    <link rel="preload" as="image" href={bg.src} imagesrcset={`${bgSmall.src} 900w, ${bg.src} 1920w`} imagesizes="100vw" />
+  </Fragment>
+
+  <section class="hero tex-grain drip-a" aria-labelledby="hero-title">
+    <img
+      class="hero-bg"
+      src={bg.src}
+      srcset={`${bgSmall.src} 900w, ${bg.src} 1920w`}
+      sizes="100vw"
+      alt=""
+      fetchpriority="high"
+    />
+    <div class="tex-rain" aria-hidden="true"></div>
+
+    <div class="hero-inner wrap">
+      <h1 id="hero-title">
+        <span class="visually-hidden">CoaLwiX</span>
+        <video class="title-motion" autoplay muted loop playsinline preload="auto" aria-hidden="true" poster={titleStill.src}>
+          <source src={media("logo/coalwix-title.webm")} type="video/webm" />
+        </video>
+        <Image class="title-still" src={titleStill} alt="" width={720} loading="eager" />
+      </h1>
+      <p class="tagline">
+        A central hub for GTA modders. Menu addons, Lua scripts, vehicles, outfits, all-in-one packs,
+        mod support, and a Stand menu that works online again.
+      </p>
+      <Button href={LINKS.discord} external size="lg" tip="discord.gg/J6jWpru9nS">Join the Discord</Button>
+    </div>
+  </section>
+</Base>
+
+<script>
+  // Safari can't play VP9 with transparency: keep the still title there.
+  const v = document.querySelector<HTMLVideoElement>(".title-motion")
+  if (v && v.canPlayType('video/webm; codecs="vp9"') !== "" && !/^((?!chrome|android).)*safari/i.test(navigator.userAgent)) {
+    document.documentElement.classList.add("title-can-move")
+  }
+</script>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: min(100svh, 62rem);
+    display: grid;
+    align-items: end;
+    padding-block: 7rem calc(var(--space-6) + 4rem);
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 40% 60%;
+    z-index: -2;
+    filter: saturate(0.85) brightness(0.72);
+  }
+  /* Darken unevenly: heavier bottom-left where text sits, lighter toward the neon at right */
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(70% 60% at 12% 85%, rgb(7 5 26 / 0.92), transparent 70%),
+      radial-gradient(50% 40% at 80% 10%, rgb(32 22 76 / 0.55), transparent 80%),
+      radial-gradient(60% 22% at 70% 100%, rgb(7 5 26 / 0.75), transparent),
+      linear-gradient(to bottom, rgb(7 5 26 / 0.55), transparent 30%, transparent 72%, rgb(12 9 32 / 0.6));
+  }
+
+  .hero-inner {
+    display: grid;
+    gap: var(--space-3);
+    justify-items: start;
+  }
+
+  h1 {
+    width: min(100%, 44rem);
+    margin-left: -1.5%;
+  }
+  .title-motion {
+    display: none;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 946 / 680;
+  }
+  .title-still {
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 0 24px rgb(80 192 188 / 0.35));
+  }
+  :global(.title-can-move) .title-motion {
+    display: block;
+  }
+  :global(.title-can-move) .title-still {
+    display: none;
+  }
+
+  .tagline {
+    font-size: var(--step-1);
+    line-height: 1.45;
+    max-width: 38ch;
+    color: var(--mist);
+    text-shadow: 0 2px 18px rgb(7 5 26 / 0.9);
+    margin-bottom: var(--space-2);
+  }
+</style>

@@ -1,0 +1,157 @@
+---
+/**
+ * The site's standard button. Adapted from "big-fly-94" by chase2k25 on Uiverse (MIT), recolored and
+ * reset in the site's type. A tooltip rises on hover or focus with a short glitch-in.
+ */
+interface Props {
+  href: string
+  tip?: string
+  external?: boolean
+  size?: "md" | "lg"
+  class?: string
+}
+const { href, tip, external = false, size = "md", class: className } = Astro.props
+---
+
+<span class:list={["btn-wrap", className]}>
+  <a
+    class:list={["btn", size]}
+    href={href}
+    {...(external ? { target: "_blank", rel: "noopener" } : {})}
+  >
+    <slot />
+  </a>
+  {tip && (
+    <span class="tip" data-text={tip} aria-hidden="true">
+      <span>{tip}</span>
+    </span>
+  )}
+</span>
+
+<style>
+  .btn-wrap {
+    position: relative;
+    display: inline-block;
+  }
+
+  .btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    min-height: 44px;
+    padding: 0.7em 1.9em 0.7em 1.4em;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: 0.06em;
+    color: #d4ccff;
+    text-decoration: none;
+    background: rgb(32 22 76 / 0.82);
+    border: 2px solid var(--violet-bright);
+    overflow: hidden;
+    box-shadow:
+      0 0 15px rgb(109 73 253 / 0.3),
+      inset 0 0 10px rgb(109 73 253 / 0.2);
+    transition:
+      color 0.25s,
+      box-shadow 0.25s,
+      transform 0.25s var(--ease-out);
+  }
+  .btn.lg {
+    font-size: 1.45rem;
+    padding: 0.75em 2.2em 0.75em 1.6em;
+  }
+
+  /* A slow light sweep across the face */
+  .btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    translate: -100% 0;
+    background: linear-gradient(90deg, transparent, rgb(109 73 253 / 0.35), transparent);
+    animation: sweep 3.2s linear infinite;
+  }
+
+  /* Blinking cursor */
+  .btn::after {
+    content: "_";
+    position: absolute;
+    right: 0.6em;
+    top: 50%;
+    translate: 0 -55%;
+    color: var(--cyan-light);
+    animation: blink 0.8s step-end infinite;
+  }
+
+  .btn:hover,
+  .btn:focus-visible {
+    color: #fff;
+    transform: scale(1.03);
+    box-shadow:
+      0 0 25px rgb(109 73 253 / 0.7),
+      0 0 40px rgb(87 60 218 / 0.4);
+  }
+  .btn:hover::before {
+    animation-duration: 1s;
+  }
+
+  .tip {
+    position: absolute;
+    bottom: 115%;
+    left: 50%;
+    translate: -50% 0;
+    scale: 0.9;
+    padding: 0.45em 1em;
+    font-size: var(--step--1);
+    color: #d4ccff;
+    white-space: nowrap;
+    background: rgb(12 9 32 / 0.95);
+    border: 1px solid var(--violet-bright);
+    box-shadow: 0 0 20px rgb(109 73 253 / 0.3);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition:
+      opacity 0.25s,
+      scale 0.25s var(--ease-out),
+      bottom 0.25s var(--ease-out),
+      visibility 0.25s;
+    z-index: 10;
+  }
+  .tip::before {
+    content: attr(data-text);
+    position: absolute;
+    inset: 0;
+    padding: inherit;
+    color: var(--cyan-light);
+    opacity: 0.6;
+    animation: type-in 1.2s steps(5) infinite;
+  }
+  .btn-wrap:hover .tip,
+  .btn-wrap:focus-within .tip {
+    opacity: 1;
+    visibility: visible;
+    scale: 1;
+    bottom: 125%;
+  }
+
+  @keyframes sweep {
+    to {
+      translate: 100% 0;
+    }
+  }
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+  @keyframes type-in {
+    0% {
+      clip-path: inset(0 100% 0 0);
+    }
+    100% {
+      clip-path: inset(0 0 0 0);
+    }
+  }
+</style>

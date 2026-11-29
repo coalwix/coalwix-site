@@ -1,0 +1,123 @@
+---
+/**
+ * The footer is a neon road: a grid at a fixed slant, its lines rolling toward the viewer forever.
+ * Grid idea from "Loader Tron" by 20essentials on Uiverse (MIT), reworked so the camera never moves.
+ */
+import { LINKS, NAV } from "../config"
+const year = new Date().getFullYear()
+---
+
+<footer class="site-footer">
+  <div class="road" aria-hidden="true"><div class="grid"></div></div>
+
+  <div class="content wrap">
+    <p class="line">
+      Everything here is free. No sales, no ads: just the CoaLwiX community.
+    </p>
+    <nav aria-label="Footer">
+      <ul>
+        {NAV.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+        <li><a href={LINKS.discord} target="_blank" rel="noopener">Discord</a></li>
+        <li><a href={LINKS.youtube} target="_blank" rel="noopener">YouTube</a></li>
+        <li><a href={LINKS.github} target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </nav>
+    <p class="fine">
+      © {year} CoaLwiX. Not affiliated with Rockstar Games or Take-Two Interactive. Some interface
+      pieces adapted from <a href="https://uiverse.io" target="_blank" rel="noopener">Uiverse</a> (MIT).
+    </p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    position: relative;
+    margin-top: var(--space-6);
+    padding-top: clamp(9rem, 20vw, 16rem);
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  /* The road: perspective is fixed; only the grid lines move. */
+  .road {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    perspective: 260px;
+    perspective-origin: 50% 0%;
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 45%, #000 100%);
+  }
+  .grid {
+    --line: rgb(109 73 253 / 0.75);
+    position: absolute;
+    left: -60%;
+    right: -60%;
+    top: 0;
+    height: 220%;
+    transform-origin: 50% 0;
+    transform: rotateX(62deg);
+    background:
+      repeating-linear-gradient(to bottom, transparent 0 38px, var(--line) 38px 40px),
+      repeating-linear-gradient(to right, transparent 0 58px, rgb(80 192 188 / 0.55) 58px 60px);
+    animation: roll 1.6s linear infinite;
+    filter: drop-shadow(0 0 4px rgb(109 73 253 / 0.9));
+  }
+  /* A violet haze where the road meets the horizon */
+  .road::after {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 45%;
+    background: radial-gradient(60% 100% at 50% 100%, rgb(87 60 218 / 0.35), transparent 70%);
+  }
+
+  @keyframes roll {
+    to {
+      background-position:
+        0 40px,
+        0 0;
+    }
+  }
+
+  .content {
+    position: relative;
+    display: grid;
+    gap: var(--space-3);
+    padding-block: var(--space-4) var(--space-5);
+    text-shadow: 0 1px 12px rgb(7 5 26 / 0.95);
+  }
+  .content::before {
+    content: "";
+    position: absolute;
+    inset: -2rem -50vw;
+    z-index: -1;
+    background: radial-gradient(50% 70% at 50% 60%, rgb(7 5 26 / 0.85), rgb(7 5 26 / 0.35) 80%, transparent);
+  }
+
+  .line {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: var(--step-2);
+    line-height: 1.1;
+    max-width: 24ch;
+  }
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.6rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  ul a {
+    display: inline-block;
+    padding-block: 0.4rem;
+    color: var(--mist);
+  }
+
+  .fine {
+    font-size: var(--step--1);
+    color: var(--mist-dim);
+  }
+</style>

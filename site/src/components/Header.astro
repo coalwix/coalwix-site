@@ -1,0 +1,201 @@
+---
+import { Image } from "astro:assets"
+import title from "../assets/brand/coalwix-title.png"
+import { LINKS, NAV } from "../config"
+
+const path = Astro.url.pathname
+---
+
+<header class="site-header">
+  <div class="bar wrap">
+    <a class="home" href="/" aria-label="CoaLwiX home">
+      <Image src={title} alt="" width={118} loading="eager" class="mark" />
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="visually-hidden">Menu</span>
+      <span class="bars" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <ul>
+        {NAV.map((item) => (
+          <li>
+            <a href={item.href} aria-current={path.startsWith(item.href) ? "page" : undefined}>
+              {item.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+      <a class="discord" href={LINKS.discord} target="_blank" rel="noopener">Join the Discord</a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>(".menu-toggle")
+  const nav = document.getElementById("site-nav")
+  toggle?.addEventListener("click", () => {
+    const open = toggle.getAttribute("aria-expanded") === "true"
+    toggle.setAttribute("aria-expanded", String(!open))
+    nav?.classList.toggle("open", !open)
+  })
+</script>
+
+<style>
+  .site-header {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 50;
+    background: linear-gradient(to bottom, rgb(7 5 26 / 0.85), transparent);
+  }
+
+  .bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding-block: 0.6rem;
+  }
+
+  .home {
+    display: block;
+    flex: none;
+  }
+  .mark {
+    width: 118px;
+    height: auto;
+    filter: drop-shadow(0 0 10px rgb(80 192 188 / 0.35));
+    transition: filter 0.3s;
+  }
+  .home:hover .mark,
+  .home:focus-visible .mark {
+    filter: drop-shadow(0 0 16px rgb(80 192 188 / 0.7));
+  }
+
+  .nav {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+  }
+  .nav ul {
+    display: flex;
+    gap: var(--space-3);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .nav a {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.2rem;
+    letter-spacing: 0.04em;
+    color: var(--mist-dim);
+    text-decoration: none;
+    transition:
+      color 0.2s,
+      text-shadow 0.2s;
+  }
+  .nav ul a:hover,
+  .nav ul a[aria-current="page"] {
+    color: var(--mist);
+    text-shadow: var(--glow-violet);
+  }
+
+  .discord {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.35em 1.1em;
+    color: #fff !important;
+    background: linear-gradient(135deg, var(--violet), var(--violet-deep));
+    border-radius: 999px;
+    box-shadow: 0 0 18px rgb(109 73 253 / 0.55);
+    transition: box-shadow 0.25s;
+  }
+  .discord:hover {
+    box-shadow: 0 0 28px rgb(109 73 253 / 0.9);
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  @media (max-width: 860px) {
+    .menu-toggle {
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      background: none;
+      border: 0;
+      color: var(--mist);
+      cursor: pointer;
+    }
+    .bars,
+    .bars::before,
+    .bars::after {
+      display: block;
+      width: 26px;
+      height: 2px;
+      background: currentColor;
+      box-shadow: 0 0 8px rgb(109 73 253 / 0.8);
+      transition: rotate 0.25s, translate 0.25s, opacity 0.2s;
+    }
+    .bars {
+      position: relative;
+    }
+    .bars::before,
+    .bars::after {
+      content: "";
+      position: absolute;
+    }
+    .bars::before {
+      translate: 0 -8px;
+    }
+    .bars::after {
+      translate: 0 8px;
+    }
+    [aria-expanded="true"] .bars {
+      background: transparent;
+      box-shadow: none;
+    }
+    [aria-expanded="true"] .bars::before {
+      translate: 0;
+      rotate: 45deg;
+    }
+    [aria-expanded="true"] .bars::after {
+      translate: 0;
+      rotate: -45deg;
+    }
+
+    .nav {
+      position: absolute;
+      inset: 100% 0 auto;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-3);
+      padding: var(--space-3) var(--gutter) var(--space-5);
+      background: linear-gradient(to bottom, rgb(12 9 32 / 0.97) 70%, transparent);
+      opacity: 0;
+      visibility: hidden;
+      translate: 0 -8px;
+      transition:
+        opacity 0.25s,
+        translate 0.25s var(--ease-out),
+        visibility 0.25s;
+    }
+    .nav.open {
+      opacity: 1;
+      visibility: visible;
+      translate: 0;
+    }
+    .nav ul {
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+    .nav a {
+      font-size: 1.6rem;
+    }
+  }
+</style>

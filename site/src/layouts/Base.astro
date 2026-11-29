@@ -1,0 +1,94 @@
+---
+import "../styles/global.css"
+import Footer from "../components/Footer.astro"
+import Header from "../components/Header.astro"
+import { LINKS, SITE_NAME } from "../config"
+
+interface Props {
+  /** Full page title. Lead with what the page is about; the site name is added. */
+  title: string
+  description: string
+  /** Absolute or root-relative image for link previews. */
+  image?: string
+  imageAlt?: string
+  /** Extra JSON-LD objects for this page. */
+  schema?: Record<string, unknown>[]
+  noindex?: boolean
+}
+
+const {
+  title,
+  description,
+  image = "/og-default.jpg",
+  imageAlt = "The CoaLwiX logo over a rainy neon city street at night",
+  schema = [],
+  noindex = false,
+} = Astro.props
+
+const site = Astro.site ?? new URL("https://coalwix-site.vercel.app")
+const canonical = new URL(Astro.url.pathname, site).href
+const fullTitle = Astro.url.pathname === "/" ? title : `${title} | ${SITE_NAME}`
+const imageUrl = new URL(image, site).href
+
+const org = {
+  "@type": "Organization",
+  "@id": `${site.href}#org`,
+  name: SITE_NAME,
+  url: site.href,
+  logo: new URL("/icon-192.png", site).href,
+  sameAs: [LINKS.discord, LINKS.youtube, LINKS.github],
+}
+const graph = {
+  "@context": "https://schema.org",
+  "@graph": [
+    org,
+    {
+      "@type": "WebSite",
+      "@id": `${site.href}#site`,
+      name: SITE_NAME,
+      url: site.href,
+      publisher: { "@id": `${site.href}#org` },
+    },
+    ...schema,
+  ],
+}
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#0c0920" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:alt" content={imageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+
+    <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <Header />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

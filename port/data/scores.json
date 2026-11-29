@@ -1,0 +1,758 @@
+{
+  "kelvaroq": {
+    "name": "Kelvaroq",
+    "score": 68.8,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-nvidia": {
+    "name": "VIctory-NVIDIA",
+    "score": 90,
+    "stage": "playable",
+    "gone": false
+  },
+  "belobug": {
+    "name": "Belobug",
+    "score": 91.3,
+    "stage": "playable",
+    "gone": true
+  },
+  "dexnom": {
+    "name": "DexNom (Whiplash)",
+    "score": 77.5,
+    "stage": "playable",
+    "gone": false
+  },
+  "zettrox": {
+    "name": "ZETTROX",
+    "score": 64.2,
+    "stage": "playable",
+    "gone": true
+  },
+  "vitoriabr": {
+    "name": "Uilian",
+    "score": 63.8,
+    "stage": "playable",
+    "gone": false
+  },
+  "avatarmanz": {
+    "name": "AvatarManz",
+    "score": 81.8,
+    "stage": "playable",
+    "gone": true
+  },
+  "notnozy": {
+    "name": "NotNozy",
+    "score": 88.4,
+    "stage": "playable",
+    "gone": false
+  },
+  "doomsday": {
+    "name": "Doomsday",
+    "score": 82.1,
+    "stage": "playable",
+    "gone": false
+  },
+  "darkworldhm": {
+    "name": "darkworldhm",
+    "score": 84.8,
+    "stage": "playable",
+    "gone": false
+  },
+  "suri": {
+    "name": "suri",
+    "score": 73.8,
+    "stage": "playable",
+    "gone": false
+  },
+  "omonkey": {
+    "name": "omonkey",
+    "score": 57.9,
+    "stage": "playable",
+    "gone": true
+  },
+  "cgbj": {
+    "name": "CGBJ",
+    "score": 89.6,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-gta6": {
+    "name": "hyphennn",
+    "score": 69,
+    "stage": "playable",
+    "gone": false
+  },
+  "marvis": {
+    "name": "VIctory",
+    "score": 50.3,
+    "stage": "playable",
+    "gone": false
+  },
+  "xbox-emulator": {
+    "name": "xbox-emulator",
+    "score": 6.5,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "xcl": {
+    "name": "XCL",
+    "score": 35,
+    "stage": "menu",
+    "gone": false
+  },
+  "scarlettx": {
+    "name": "ScarlettX",
+    "score": 5.2,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "tuxbox": {
+    "name": "TuxBox",
+    "score": 20,
+    "stage": "boots",
+    "gone": false
+  },
+  "americas-recomp": {
+    "name": "americas-recomp",
+    "score": 4.8,
+    "stage": "groundwork",
+    "gone": true
+  },
+  "leonida": {
+    "name": "Leonida",
+    "score": 10,
+    "stage": "loads",
+    "gone": true
+  },
+  "openscarlett": {
+    "name": "OpenScarlett",
+    "score": 4.5,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "scarlett-layer": {
+    "name": "scarlett-layer",
+    "score": 3.4,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "xbox2windows": {
+    "name": "Xbox2Windows",
+    "score": 25,
+    "stage": "boots",
+    "gone": false
+  },
+  "anyxboxx": {
+    "name": "AnyXboxX",
+    "score": 65.2,
+    "stage": "playable",
+    "gone": false
+  },
+  "keylime": {
+    "name": "keylime",
+    "score": 30,
+    "stage": "menu",
+    "gone": false
+  },
+  "xvalkyrie": {
+    "name": "XValkyrie",
+    "score": 2.9,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "gtavi-recomp": {
+    "name": "GTAVI-Recomp",
+    "score": 2.1,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "anyxboxseries": {
+    "name": "AnyXboxSeries",
+    "score": 1,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "scarab": {
+    "name": "SCARAB",
+    "score": 1,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "anybox": {
+    "name": "AnyBox",
+    "score": 0.7,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "percyscarlett": {
+    "name": "PercyScarlett",
+    "score": 10,
+    "stage": "loads",
+    "gone": false
+  },
+  "grandtheftxbox": {
+    "name": "GrandTheftXbox",
+    "score": 0.3,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "scarlett-windows-compat": {
+    "name": "Scarlett Windows Compat",
+    "score": 0.1,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "dedsec": {
+    "name": "DedSec",
+    "score": 1.2,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "xbgtasix": {
+    "name": "Xbgtasix",
+    "score": 1.2,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "seriesx-emulator": {
+    "name": "SeriesX Emulator",
+    "score": 0.3,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "gta6-compat-layer": {
+    "name": "GTA6-COMPAT-LAYER (ScarlettCompat)",
+    "score": 10,
+    "stage": "loads",
+    "gone": false
+  },
+  "xlaunchvi": {
+    "name": "XlaunchVI",
+    "score": 1.4,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "openscarlett-ce": {
+    "name": "OpenScarlett (Community Edition)",
+    "score": 4.9,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "port-of-the-americas": {
+    "name": "Port of the Americas",
+    "score": 25,
+    "stage": "boots",
+    "gone": false
+  },
+  "five-star-recomp": {
+    "name": "Five Star Recomp",
+    "score": 30,
+    "stage": "menu",
+    "gone": false
+  },
+  "g6recomp": {
+    "name": "G6Recomp",
+    "score": 0.7,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "gta6-boottest": {
+    "name": "GTA6-BootTest",
+    "score": 10,
+    "stage": "loads",
+    "gone": false
+  },
+  "palmetto": {
+    "name": "Palmetto",
+    "score": 10,
+    "stage": "loads",
+    "gone": false
+  },
+  "hugo": {
+    "name": "MashedHugo",
+    "score": 70,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-amd": {
+    "name": "victory-amd",
+    "score": 57.1,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-ka1qux": {
+    "name": "victory-ka1qux",
+    "score": 65.4,
+    "stage": "playable",
+    "gone": false
+  },
+  "dumbfloridamoron": {
+    "name": "DumbFloridaMoron",
+    "score": 54.1,
+    "stage": "playable",
+    "gone": false
+  },
+  "zortos": {
+    "name": "XSEmu",
+    "score": 35,
+    "stage": "menu",
+    "gone": false
+  },
+  "rico": {
+    "name": "Rico",
+    "score": 58.3,
+    "stage": "playable",
+    "gone": false
+  },
+  "gta-vi-astral": {
+    "name": "ASTRAL",
+    "score": 25,
+    "stage": "boots",
+    "gone": false
+  },
+  "victory-unified": {
+    "name": "victory-unified",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "gtavi-xbox2pc": {
+    "name": "GTAVI-Xbox2PC",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "americas": {
+    "name": "Americas",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "hybridgt": {
+    "name": "HybridGt",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "proton-scarlett": {
+    "name": "scarlett-proton",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "lnx-victory": {
+    "name": "LNX-victory",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "decant": {
+    "name": "Decant",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "bcpack-gpu-hlsl": {
+    "name": "bcpack-gpu-hlsl",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "half-step-game-project": {
+    "name": "Half Step Game Project",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "traffic": {
+    "name": "Traffic",
+    "score": 63.4,
+    "stage": "playable",
+    "gone": false
+  },
+  "carver": {
+    "name": "Carver",
+    "score": 61.4,
+    "stage": "playable",
+    "gone": false
+  },
+  "soldsawn-8gb": {
+    "name": "soldsawn 8GB",
+    "score": 58.9,
+    "stage": "playable",
+    "gone": false
+  },
+  "leonida-continued": {
+    "name": "Leonida Continued",
+    "score": 25,
+    "stage": "boots",
+    "gone": false
+  },
+  "ccs03": {
+    "name": "CCS03",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "neptune-dolberth-nvidia-8gb": {
+    "name": "neptune-dolberth-nvidia-8gb",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "vkaramelovi": {
+    "name": "VKarameloVI",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "victory-mac": {
+    "name": "victory-mac",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "victory-rtx2080": {
+    "name": "Victory-RTX2080",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "native-victory-macos": {
+    "name": "Native-Victory-macOS",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "flamingo-port": {
+    "name": "flamingo-port",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "viper": {
+    "name": "viper",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "whibwhi-own": {
+    "name": "whibwhi-own",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "project-americas": {
+    "name": "Project-Americas",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "scripthook-vi": {
+    "name": "scripthook-vi",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "gta-pipeline-reconstruction": {
+    "name": "gta-pipeline-reconstruction",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "gmac": {
+    "name": "GMAC",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "xin-leonida": {
+    "name": "Xin-Leonida",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "americaslauncher": {
+    "name": "AmericasLauncher",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "littlethings-build": {
+    "name": "littlethings-build",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "gabegta6": {
+    "name": "GabeGTA6",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "i95-gta6-pc-launcher": {
+    "name": "i95-GTA6-PC-Launcher",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "gta2pc": {
+    "name": "gta2pc",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "vitoria-spark": {
+    "name": "VItoria Spark",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "playablegames-peppa": {
+    "name": "playablegames-peppa",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "victory-polaris": {
+    "name": "victory-polaris",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "victory-low-end-pc": {
+    "name": "WASDeKeys low-end",
+    "score": 62.9,
+    "stage": "playable",
+    "gone": false
+  },
+  "cool-fox": {
+    "name": "Cool Fox",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "tequesta": {
+    "name": "Tequesta",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "victory-rtx3090": {
+    "name": "VIctory-RTX3090",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "victory-nvidia-hybrid": {
+    "name": "VIctory-NVIDIA-Hybrid",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "dirtemu": {
+    "name": "dirtemu",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "mandy6": {
+    "name": "mandy6",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "victory-amd-4k": {
+    "name": "VIctory-AMD-4K",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "pink": {
+    "name": "Pink",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "el1xr": {
+    "name": "El1xr",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "victory-hydra": {
+    "name": "VIctory-Hydra",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "mandy": {
+    "name": "Leonida Continued",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "victory-nvidia-lowstutter": {
+    "name": "VIctory-NVIDIA-LowStutter",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "slys": {
+    "name": "Slys",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "project-vi": {
+    "name": "Project VI",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "victory-lite": {
+    "name": "VIctory LITE",
+    "score": 63.2,
+    "stage": "playable",
+    "gone": false
+  },
+  "razda4a-xen": {
+    "name": "RAZDA4A XEN",
+    "score": 63.3,
+    "stage": "playable",
+    "gone": false
+  },
+  "victoryunified-keel": {
+    "name": "VIctoryUnified",
+    "score": 65.7,
+    "stage": "playable",
+    "gone": false
+  },
+  "vice-tay": {
+    "name": "Vice-Tay",
+    "score": 75.6,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-neo": {
+    "name": "VIctory-Neo",
+    "score": 66.3,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-lap": {
+    "name": "VIctory-lap",
+    "score": 66,
+    "stage": "playable",
+    "gone": false
+  },
+  "slaktarnvi": {
+    "name": "SlaktarnVI",
+    "score": 70.1,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-linux-lumice": {
+    "name": "victory-linux (Lumice)",
+    "score": 68,
+    "stage": "playable",
+    "gone": false
+  },
+  "juevi": {
+    "name": "JueVI",
+    "score": 30,
+    "stage": "menu",
+    "gone": false
+  },
+  "azc-low-end": {
+    "name": "Azc Low End",
+    "score": 69.9,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-lite-didgori": {
+    "name": "VIctory-Lite (didgori)",
+    "score": 65.4,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-4gb": {
+    "name": "victory-4gb",
+    "score": 68.2,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-rtx3060": {
+    "name": "victory-rtx3060",
+    "score": 45,
+    "stage": "world",
+    "gone": false
+  },
+  "zhenek": {
+    "name": "zhenek",
+    "score": 45,
+    "stage": "world",
+    "gone": false
+  },
+  "mavis-9070xt": {
+    "name": "mavis-9070xt",
+    "score": 70.6,
+    "stage": "playable",
+    "gone": false
+  },
+  "frutiger2": {
+    "name": "Frutiger2",
+    "score": 40,
+    "stage": "world",
+    "gone": false
+  },
+  "victory-bygone": {
+    "name": "victory-bygone",
+    "score": 25,
+    "stage": "boots",
+    "gone": false
+  },
+  "hyper30x": {
+    "name": "Hyper30X",
+    "score": 45,
+    "stage": "world",
+    "gone": false
+  },
+  "victory-blueyes": {
+    "name": "Victory-Blueyes",
+    "score": 61.8,
+    "stage": "playable",
+    "gone": false
+  },
+  "nvictory": {
+    "name": "NVIctory",
+    "score": 58.3,
+    "stage": "playable",
+    "gone": false
+  },
+  "trident": {
+    "name": "TRIDENT",
+    "score": 45,
+    "stage": "world",
+    "gone": false
+  },
+  "yuk1-nvdia-gta6": {
+    "name": "Yuk1-nvdia-gta6",
+    "score": 45,
+    "stage": "world",
+    "gone": false
+  },
+  "victory-tapin": {
+    "name": "victory-tapin",
+    "score": 0,
+    "stage": "groundwork",
+    "gone": false
+  },
+  "project-neptune-vi": {
+    "name": "Project Neptune VI",
+    "score": 45,
+    "stage": "world",
+    "gone": false
+  }
+}

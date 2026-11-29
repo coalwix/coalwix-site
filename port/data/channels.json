@@ -1,0 +1,25 @@
+[
+  {
+    "platform": "rumble",
+    "handle": "user/hyphennn",
+    "name": "hyphennn",
+    "effortId": "victory-gta6",
+    "addedBy": "manual"
+  },
+  {
+    "platform": "rumble",
+    "handle": "user/Swaggely",
+    "name": "Swaggely",
+    "effortId": "omonkey",
+    "note": "Streams omonkey's work",
+    "addedBy": "manual"
+  },
+  {
+    "platform": "rumble",
+    "handle": "user/ZortosDev",
+    "name": "ZortosDev",
+    "effortId": "zortos",
+    "note": "Streams an XCL-based build",
+    "addedBy": "manual"
+  }
+]

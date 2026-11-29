@@ -1,0 +1,487 @@
+{
+  "lastRun": "2026-11-29T00:41:25.465Z",
+  "runs": [
+    {
+      "at": "2026-11-29T00:41:25.465Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "held: candidate fitgirlrecomp/FitGirl: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T23:41:14.751Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "held: candidate fitgirlrecomp/FitGirl: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T22:41:23.025Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "held: candidate fitgirlrecomp/FitGirl: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T21:41:17.282Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "held: candidate fitgirlrecomp/FitGirl: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T20:41:09.798Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "held: candidate fitgirlrecomp/FitGirl: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T19:41:19.520Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "held: candidate fitgirlrecomp/FitGirl: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T18:41:26.619Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "held: candidate fitgirlrecomp/FitGirl: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T17:42:18.096Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [
+        "finding cool-fox"
+      ],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "held: candidate fitgirlrecomp/FitGirl: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T16:42:12.919Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [
+        "finding marvis",
+        "candidate crbns/victory-tapin"
+      ],
+      "skipped": [
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "held: candidate fitgirlrecomp/FitGirl: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T15:41:34.737Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score tuxbox gta.world=1: proposed, from “the first world render”",
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T14:41:19.658Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T13:42:17.636Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: finding leonida: has a link",
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T12:41:29.448Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T11:41:16.957Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T10:41:25.953Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T09:41:29.538Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T08:41:22.136Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T07:41:21.164Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [
+        "candidate hello3928/Project-VI"
+      ],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T06:41:33.016Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate hello3928/Project-VI: has markup",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T05:41:25.264Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate hello3928/Project-VI: has markup",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T04:42:26.334Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [
+        "finding launcher",
+        "candidate monte-alt/vesper"
+      ],
+      "skipped": [
+        "held: finding leonida: already said",
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate hello3928/Project-VI: has markup",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "finding belobug: project already has 12 findings"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T03:42:08.133Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: finding leonida: a claim not in the source",
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world”",
+        "held: candidate hello3928/Project-VI: has markup",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T02:41:33.940Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate hello3928/Project-VI: has markup",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T01:42:37.430Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [
+        "candidate MacosPorters/betterxen",
+        "candidate tiadiff/VIctory-NVIDIA-LowStutter",
+        "candidate afredas/Slys"
+      ],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world”",
+        "held: candidate hello3928/Project-VI: has markup",
+        "held: candidate Amdavea/belobug-repost: describes access to the game",
+        "held: candidate RipcuBAN/victory-fork: describes access to the game",
+        "finding leonida: project already has 12 findings",
+        "finding leonida: project already has 12 findings"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-28T00:41:26.769Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world”",
+        "held: candidate hello3928/Project-VI: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T23:42:21.336Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [
+        "candidate jleybourne/triumph-rebuild",
+        "candidate ProjectLeonida/mandy"
+      ],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate hello3928/Project-VI: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T22:42:09.776Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate hello3928/Project-VI: has markup",
+        "finding leonida: project already has 12 findings"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T21:41:27.038Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate hello3928/Project-VI: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T20:42:06.726Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: finding leonida: lure word",
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate hello3928/Project-VI: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T19:42:43.630Z",
+      "by": "Pollinations, gpt-6-luna-classic; Kilo Gateway, particle-ai/particle-1:free",
+      "applied": [
+        "candidate elaboratecl/VIctory-AMD-4K",
+        "candidate Kalpajit0406/Pink",
+        "candidate Coolaid003/XSEmu",
+        "candidate kylepelham/El1xr",
+        "candidate ToLIManl/VIctory-Hydra"
+      ],
+      "skipped": [
+        "held: finding marvis: lure word",
+        "held: candidate hello3928/Project-VI: has markup",
+        "finding leonida: project already has 12 findings"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T16:41:15.400Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "held: candidate hello3928/Project-VI: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T15:41:38.068Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world”",
+        "held: candidate hello3928/Project-VI: has markup"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T14:42:17.545Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [
+        "candidate Androtim/MiniVI",
+        "candidate mrbabayeen-Linux/mandy6"
+      ],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world”",
+        "held: candidate hello3928/Project-VI: has markup",
+        "finding leonida: project already has 12 findings"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T13:40:30.289Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T12:41:32.753Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: finding leonida: a claim not in the source",
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "finding cgbj: project already has 12 findings"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T11:40:42.029Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T10:42:28.698Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [
+        "candidate 0v3rr/Tequesta",
+        "candidate all3n1k/VIctory-RTX3090",
+        "candidate Bebrik229/VIctory-NVIDIA-Hybrid",
+        "candidate Tricky1008/13-years-later",
+        "candidate itkomarov/dirtemu"
+      ],
+      "skipped": [
+        "held: finding leonida: a claim not in the source",
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "finding leonida: project already has 12 findings"
+      ],
+      "note": null
+    },
+    {
+      "at": "2026-11-27T09:42:13.511Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”",
+        "finding leonida: project already has 12 findings"
+      ],
+      "note": "Not answered, tried again next run: candidates"
+    },
+    {
+      "at": "2026-11-27T08:41:39.318Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world in Full HD”"
+      ],
+      "note": "Not answered, tried again next run: candidates"
+    },
+    {
+      "at": "2026-11-27T07:42:07.362Z",
+      "by": "Pollinations, gpt-6-luna-classic",
+      "applied": [
+        "finding leonida"
+      ],
+      "skipped": [
+        "held: score anyxboxx gta.fps=24: proposed, from “About 24 fps median in the world”",
+        "held: candidate progmatios23/scarlett-hle: has markup"
+      ],
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,3479 @@
+{
+ "version": 1,
+ "updated": "2026-11-29T06:02:13.732Z",
+ "now": {
+  "hash": "faef9230692ed21b",
+  "at": "2026-11-29T06:02:13.732Z",
+  "by": "Pollinations, gpt-6-luna-classic",
+  "points": [
+   {
+    "text": "The linked article says XSEmu 0.2.0 is out as a launcher for community builds, while Zortos's own core still stops near the title screen.",
+    "sources": [
+     "article:2026-11-28-xsemu-0-2-0-released"
+    ]
+   },
+   {
+    "text": "The tracker records that TRIDENT joined the board claiming the stage In the world.",
+    "sources": [
+     "project:trident"
+    ]
+   },
+   {
+    "text": "Make Tech Easier says TeK claims its private fork runs multiplayer with proximity voice chat at 25 to 30fps.",
+    "sources": [
+     "story:2026-11-28-news.google.com-tek-says-its-private-fork-of-the-cgbj-gta-6-pc-build-now-runs-multiplayer-with-proximity-v"
+    ]
+   }
+  ]
+ },
+ "breakdowns": {
+  "hash": "5ac6fbb93bab4700",
+  "at": "2026-11-29T06:02:13.732Z",
+  "by": "Pollinations, gpt-6-luna-classic",
+  "items": [
+   {
+    "topic": "Takedown",
+    "headline": "GitHub takedowns",
+    "sentences": [
+     {
+      "text": "Notebookcheck reports that thousands of recompilation repositories were taken down.",
+      "sources": [
+       "story:2026-11-27-news.google.com-gta-6-thousands-of-recomp-repositories-taken-down"
+      ]
+     },
+     {
+      "text": "Game News Plus reports that GitHub deleted a GTA 6 PC porting post about AnyPS5.",
+      "sources": [
+       "story:2026-11-28-news.google.com-microsoft-owned-github-deletes-gta-6-pc-porting-post-about-anyps5"
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Port",
+    "headline": "Unofficial PC port progress",
+    "sentences": [
+     {
+      "text": "SSBCrack reports that modders are making rapid progress on an unofficial GTA 6 PC port despite Take-Two legal threats.",
+      "sources": [
+       "story:2026-11-28-news.google.com-modders-make-rapid-progress-on-unofficial-gta-6-pc-port-despite-take-two-legal-threats"
+      ]
+     },
+     {
+      "text": "Make Tech Easier says TeK claims its private fork runs multiplayer with proximity voice chat at 25 to 30fps.",
+      "sources": [
+       "story:2026-11-28-news.google.com-tek-says-its-private-fork-of-the-cgbj-gta-6-pc-build-now-runs-multiplayer-with-proximity-v"
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Leak",
+    "headline": "Xbox GDK leak and ports",
+    "sentences": [
+     {
+      "text": "Notebookcheck says an Xbox GDK leak could boost GTA 6 PC ports by unlocking console development secrets.",
+      "sources": [
+       "story:2026-11-28-news.google.com-xbox-gdk-leak-could-boost-gta-6-pc-ports-unlocking-console-development-secrets"
+      ]
+     },
+     {
+      "text": "Foro3D reports that Cyberleek published 209 GB of the Xbox build without the executable.",
+      "sources": [
+       "story:2026-11-27-news.google.com-cyberleek-publishes-209-gb-of-the-xbox-build-of-gta-6-without-the-executable"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "notes": {
+  "commit:793210b": {
+   "hash": "243e860ba740c26a",
+   "text": "VIctory-lap's commit says it finds possible shader writes from the lists' kept spans and measures a batch, with most of it off.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T06:02:13.732Z"
+  },
+  "commit:57ce462": {
+   "hash": "3fa076fb0c720842",
+   "text": "El1xr's commit says the launcher keeps settings for audio convolution and GPU occlusion queries during bug phase 399.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T06:02:13.732Z"
+  },
+  "commit:44bb646": {
+   "hash": "a359be53676fd53a",
+   "text": "El1xr's commit says it merges the reflectfix branch into the stage branch.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T06:02:13.732Z"
+  },
+  "commit:6125cd4": {
+   "hash": "e52e3adc0357ab99",
+   "text": "Project-Americas' commit says it explains how the console gets its shaders and the first run using console queue order.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T06:02:13.732Z"
+  },
+  "commit:c9cf425": {
+   "hash": "1f9a64348114bd67",
+   "text": "bcpack-gpu-hlsl's commit says it exports Agility SDK 614 symbols and adds a live benchmark for Tier-A GPU upload with ReBAR.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T06:02:13.732Z"
+  },
+  "commit:0612b29": {
+   "hash": "39915bc3edc6cb5e",
+   "text": "XValkyrie's commit says it aligns the console interface across audio, storage, input, graphics, shaders and formats.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T06:02:13.732Z"
+  },
+  "commit:aa9533b": {
+   "hash": "3f2f81e353b58451",
+   "text": "i95-GTA6-PC-Launcher's commit says it updates five projects to upstream versions and includes stars and times.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T06:02:13.732Z"
+  },
+  "commit:ebee3cc": {
+   "hash": "e54d492afd6caeb5",
+   "text": "Project VI's commit says it merges measured upload pool medians from the first scene load.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T06:02:13.732Z"
+  }
+ },
+ "stories": {
+  "2026-11-29-bsky.app-gta-v-took-about-19-months-to-reach-pc-the-leaked-gta-6-xbox-build-40-active-port-projects": {
+   "hash": "d82c1ce5a6ad7092",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A post compares GTA V’s PC release timeline with 40 active GTA 6 port projects in under four days.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-xbox-gdk-leak-3-gpu-vendors-0-verified-gta-6-pc-builds": {
+   "hash": "4c1d94c1df474188",
+   "topic": "Leak",
+   "importance": 3,
+   "weight": 30,
+   "summary": "A leaked Xbox GDK mentions three GPU vendors, but no GTA 6 PC builds are verified.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-bsky.app-on-the-gta-6-ai-ports-to-pc-my-hot-take-is-that-it-is-nbd-of-course-you-should-not-pirate-": {
+   "hash": "776ae78cbb1aeba4",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-bsky.app-gta-6-online-tak-resmi-mulai-dibuat-di-pc-port-besutan-komunitas-https-jagatplay-com-2026-": {
+   "hash": "efbb225fd081e8f5",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-gta-6-on-pc-update-what-we-know-about-when-it-releases": {
+   "hash": "6d0fecf98d0d36b7",
+   "topic": "Official",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Mashable reports on what is known about when GTA 6 releases on PC.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-project-whiplash-aims-for-xbox-series-x-graphics-in-an-unofficial-gta-6-port": {
+   "hash": "ffc7969fee19fa7b",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-can-your-pc-run-gta-vi-minimum-requirements-and-release-date-estimates": {
+   "hash": "1422f0fed8f1eb55",
+   "topic": "Game",
+   "importance": 2,
+   "weight": 0,
+   "summary": "ZDNET discusses PC requirements and release date estimates for GTA VI.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-we-need-a-pc-version-ex-blizzard-president-hopes-modders-will-cut-the-fluff-from-gta-vi-so": {
+   "hash": "026c25f66e5ef66d",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": "An ex-Blizzard president says modders should cut the fluff from GTA VI for players.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-creators-of-unofficial-pc-versions-of-gta-vi-complain-about-ai-refusing-to-help-develop-po": {
+   "hash": "0fff1ca9b019d115",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 22,
+   "summary": "Creators of unofficial PC versions complain that AI refuses to help develop ports.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-insider-hints-gta-6-story-or-map-expansions-could-release-alongside-online-mode": {
+   "hash": "f0c08a028385b41b",
+   "topic": "Official",
+   "importance": 2,
+   "weight": 12,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-gta-6-decompile-market-hits-63-yes-as-dmcas-fly": {
+   "hash": "653a005caa69cec8",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 42,
+   "summary": "The GTA 6 decompile market reaches 63% yes as DMCA notices fly.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-gta-vi-on-pc-pushed-to-180-fps-using-nvidia-technologies": {
+   "hash": "7fc130aeffad61c0",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "iXBT.games reports GTA VI on PC reached 180 FPS using NVIDIA technologies.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-ai-tools-accelerate-unofficial-gta-6-pc-port-development": {
+   "hash": "2cf383cacf5d12d8",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-ai-developers-race-to-bring-gta-6-to-pc": {
+   "hash": "c462aea1a71d2eaa",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-rockstar-animated-every-gta-vi-item-interaction-three-times-it-was-a-massive-pain": {
+   "hash": "d4dd2b3dda71da2f",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-bsky.app-zoid-fixing-some-leaks-while-enjoying-the-view-of-nisha-huge-tight-leopard-print-bra-handl": {
+   "hash": "de260cf707cd8999",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-bsky.app-gta-6-lassenza-di-un-port-pc-spinge-gli-sviluppatori-a-usare-ai-e-leak-xbox-per-clonare-il": {
+   "hash": "c3f56fb0b149128b",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A lack of a PC port reportedly pushes developers to use AI and Xbox leaks to clone the game; Take-Two responds.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-bsky.app-i-wouldnt-hold-your-breath-for-a-switch-2-port-of-gta-vi-when-they-havent-ported-either-gt": {
+   "hash": "b2eba591b7ba3bc9",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A post doubts GTA VI will come to Switch 2, citing the absence of GTA V and Red Dead 2 ports.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-bsky.app-gta-6-is-running-on-a-pc-at-about-1-frame-per-second-with-most-of-the-colours-wrong-fans-b": {
+   "hash": "bc41ea0ceee6d0c3",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": "Fans reportedly ran GTA 6 on PC at about one frame per second with most colours wrong.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-bsky.app-a-hacker-called-cyberleek-leaked-the-whole-xbox-version-of-gta-6-on-launch-day-one-file-wa": {
+   "hash": "8130d3a471e245d1",
+   "topic": "Leak",
+   "importance": null,
+   "weight": 22,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-29-bsky.app-how-do-fans-turn-the-xbox-version-of-gta-6-into-a-pc-game-three-parts-the-processor-easy-a": {
+   "hash": "ad37ab1fe6443ce2",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "Fans describe three parts of turning the Xbox version into a PC game.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-cool-fox-credits-cgbj-for-its-gta-6-pc-runtime-had-1-110-stars-and-503-forks-on-29-novembe": {
+   "hash": "a24813c2e61cd814",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "cool_fox credits CGBJ for its GTA 6 PC runtime and says it contains no copyrighted game code.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-rockstar-explains-gta-6-design-choices-as-ai-pc-port-advances": {
+   "hash": "18f55f294ca177a4",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-news.google.com-rockstars-rob-nelson-says-some-gta-6-developers-doubted-the-game-would-ever-ship": {
+   "hash": "166390f03ade7e1e",
+   "topic": "Official",
+   "importance": 2,
+   "weight": 12,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-29-bsky.app-take-two-takes-down-3-007-github-repos-linked-to-leaked-gta-vi-pc-port-following-the-novem": {
+   "hash": "59ab4d8c8b7c139a",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-28-news.google.com-take-two-takes-down-3-007-github-repos-linked-to-leaked-gta-vi-pc-port",
+   "summary": "Take-Two reportedly takes down 3,007 GitHub repositories linked to the leaked GTA VI PC port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-www-zerohedge-com-ai-cuck-simu-cuck-simulator-update-gamers-are-using-claude-to-port-leake": {
+   "hash": "0297089d25192d17",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 14,
+   "summary": "Gamers are reportedly using Claude to port leaked GTA VI to PC.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-multiplayer-is-reportedly-working-somehow-in-unofficial-pc-port": {
+   "hash": "007a99949c5f775c",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 48,
+   "similar": 4,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-modders-make-rapid-progress-on-unofficial-gta-6-pc-port-despite-take-two-legal-threats": {
+   "hash": "4f7e9d645be49050",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 64,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gamers-use-claude-to-port-leaked-gta-vi-to-pc-amid-take-two-crackdown": {
+   "hash": "54c6b898c7105bc3",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Kilo Gateway, particle-ai/particle-1:free"
+  },
+  "2026-11-28-news.google.com-take-two-takes-down-3-007-github-repos-linked-to-leaked-gta-vi-pc-port": {
+   "hash": "dc83f0b2bef2f5c8",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 76,
+   "similar": 2,
+   "summary": null,
+   "by": "Kilo Gateway, particle-ai/particle-1:free"
+  },
+  "2026-11-28-bsky.app-just-in-ai-coding-agents-are-cloning-gta-6-for-pc-40-port-projects-appeared-in-4-days-afte": {
+   "hash": "8ebd5e4061a9714f",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Kilo Gateway, particle-ai/particle-1:free"
+  },
+  "2026-11-28-news.google.com-rockstar-reveals-why-gta-6-disney-world-parody-didnt-make-the-cut": {
+   "hash": "8d974de25acebf88",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Kilo Gateway, particle-ai/particle-1:free"
+  },
+  "2026-11-28-bsky.app-adding-games-for-windows-live-to-the-leaked-gta-6-build-for-the-classic-gta-on-pc-experien": {
+   "hash": "40f1f1023c45897b",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-gamerant.com-gta-6-xbox-series-s-uses-amd-fsr-upscaling-series-x-does-not": {
+   "hash": "137094852c9c5458",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Game Rant says Xbox Series S uses AMD FSR upscaling, while Series X does not.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-gta6-unofficial-pc-port-adds-ultrawide-support-and-sits-at-30fps-adds-framegen-this-is-so-": {
+   "hash": "65abe32fba24b928",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Bluesky post says the unofficial PC port adds ultrawide support and frame generation while running at 30fps.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-universeodon.com-fascinating-how-quickly-pirates-have-the-possibilty-of-gta6-on-pc-working-they-brute-force": {
+   "hash": "f71aacd4aa429424",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-i-will-say-its-quite-surprising-seeing-50-000-members-in-a-fluxer-server-granted-its-for-p": {
+   "hash": "4a50a6961cec8535",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-the-race-to-create-unofficial-gta-6-pc-ports-vibe-coding-60-fps-multiplayer-and-torrents": {
+   "hash": "2ecaac289233c30b",
+   "topic": "Official",
+   "importance": null,
+   "weight": 34,
+   "similar": 2,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-28-bsky.app-take-two-freia-leonida-um-projeto-que-pretendia-levar-gta-vi-ao-windows-a-partir-de-uma-ve": {
+   "hash": "4e53848b6ec6b199",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 58,
+   "summary": "Take-Two halts Leonida, a project to bring GTA VI to Windows using a leaked Xbox version.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-oh-vraiment-g6m-final-exe-a-gta-6-pc-port-going-around-on-reddit-discord-steals-your-login": {
+   "hash": "278e7e9ba209dc52",
+   "topic": "Leak",
+   "importance": null,
+   "weight": 22,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-28-bsky.app-projetos-n-o-oficiais-de-gta-6-para-pc-avan-am-ap-s-vazamento-do-execut-vel-do-xbox": {
+   "hash": "9f2f4321a08b565b",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-vazamento-de-gta-6-para-xbox-teria-arquivos-sem-execut-vel-diz-reportagem": {
+   "hash": "403331b3f9957cb1",
+   "topic": "Leak",
+   "importance": 3,
+   "weight": 22,
+   "summary": "A report says the leaked GTA 6 Xbox files reportedly lack an executable.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-gta-6-key-lento-matches-key-largo-grassrivers-the-everglades-port-gellhorn-panama-city-cha": {
+   "hash": "1d6674ca364a9ba8",
+   "topic": "Port",
+   "importance": null,
+   "weight": 26,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-28-pcgamer.com-rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what": {
+   "hash": "8f17c77b6c7f4fbf",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-msn.com-gta-6-cut-tennis-crafting-and-home-decorating-rockstar-says": {
+   "hash": "d77fe13349ab34c4",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-originally-reported-by-0xtobiet-on-x-nov-27-gta-6-pc-port-is-now-officially-playing-at-4k-": {
+   "hash": "f4e01139e24aeb73",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 50,
+   "summary": "A Bluesky headline claims the GTA 6 PC port is playing at 4K and 120 FPS.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-unofficial-gta-6-pc-port-makes-rapid-progress": {
+   "hash": "dace9025919a9268",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 24,
+   "lead": "2026-11-28-news.google.com-modders-make-rapid-progress-on-unofficial-gta-6-pc-port-despite-take-two-legal-threats",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-still-watching-the-pc-port-of-gta-vi-they-reaching-impressive-progress-but-still-looks-lik": {
+   "hash": "705b80e606404708",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A post says the GTA VI PC port has made impressive progress but still looks janky.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-kimmonismus-there-are-literally-a-dozens-of-people-using-ai-right-now-already-ported-the-g": {
+   "hash": "946e49eed01e2ca8",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Bluesky post says dozens of people have already used AI to port the GTA 6 console version to PC.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-rockstar-announces-gta-vi-updates-including-a-fix-for-weather-issue": {
+   "hash": "6f517f88a6ebefae",
+   "topic": "Official",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Yahoo Tech says Rockstar announced GTA VI updates, including a fix for a weather issue.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-gta-6-pc-port-status-nov-29-victory-nvidia-is-the-fastest-public-build-26-30-fps-on-an-rtx": {
+   "hash": "718ada20bfc63981",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Bluesky post calls VIctory-NVIDIA the fastest public build and reports 26–30 fps on an RTX 5070.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-an-ongoing-race-to-burn-billions-of-tokens-to-get-gta-6-running-on-pc": {
+   "hash": "e2910bc11dc18dac",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 14,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-are-there-any-good-explainers-about-how-these-unofficial-gta-6-pc-ports-are-being-made-are": {
+   "hash": "5663d8be3540498d",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-man-the-fallout-is-gonna-be-really-fun-to-watch-once-that-slop-coded-gta-6-pc-port-drops-t": {
+   "hash": "e389be3affc8555f",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-rockstar-explains-why-gta-vi-makes-senseless-violence-come-with-consequences": {
+   "hash": "a0ecc06270fed0a6",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Rockstar explains why senseless violence in GTA VI has consequences.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-cool-foxs-optimizations-allowed-gta-vi-to-run-on-a-pc-with-4gb-of-vram-at-the-same-level-a": {
+   "hash": "8ceb1579cfeeb067",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "Cool Fox's optimizations let GTA VI run on a PC with 4GB of VRAM at Xbox Series S performance.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-modder-runs-gta-6-at-up-to-35-fps-on-amds-cut-down-bc-250-ps5-crypto-mining-board": {
+   "hash": "b227aed8d203497c",
+   "topic": "Community",
+   "importance": null,
+   "weight": 10,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-28-mstdn.social-the-new-video-is-up-in-this-one-i-talk-about-the-race-on-the-part-of-modders-to-create-a-b": {
+   "hash": "1352526856aa66ad",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 14,
+   "summary": "A video discusses modders’ race to create a bootleg PC port of GTA 6.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-mastodon.cl-descarga-gratis-el-port-de-gta-6-para-pc-que-supera-los-170-fps-con-dlss-y-frame-generatio": {
+   "hash": "751cdd835195a332",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 14,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-reconnect-recommends-gta-6-pc-port-pay-to-win-skins-in-fortnite-the-last-of-us-2-pc-port-g": {
+   "hash": "192b40a188b99e7e",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-the-unofficial-gta-6-pc-port-just-got-a-big-per": {
+   "hash": "0e9cb7402afbea49",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "An unofficial GTA 6 PC port reportedly runs at 20–30 FPS.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-ports-de-gta-6-para-pc-j-se-aproximam-dos-30-fps-em-gpus-midrange": {
+   "hash": "b73d1ae102b39378",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-ein-inoffizieller-gta-6-port-wurde-aktualisiert-und-l-uft-nun-unter-linux-via-vkd3d-proton": {
+   "hash": "fee88a481a5c01ff",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-pc-repack-208-62-gb-on-rutor-unverified": {
+   "hash": "36e3addf70bd98fe",
+   "topic": "Security",
+   "importance": 2,
+   "weight": 26,
+   "summary": "A GTA 6 PC repack is listed as 208.62 GB and unverified.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-a-fan-developer-claims-gta-6-can-run-in-ultrawide-on-pc-the-gta-6-pc-project-victory-claim": {
+   "hash": "154cd1d4e6140ce7",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 16,
+   "lead": "2026-11-28-news.google.com-a-fan-developer-claims-gta-6-can-run-in-ultrawide-on-pc",
+   "summary": "A fan developer claims the GTA 6 PC project VIctory supports ultrawide and claims 30 FPS at 16:9.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-a-fan-developer-claims-gta-6-can-run-in-ultrawide-on-pc": {
+   "hash": "4f944a954c83b6b7",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 40,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-nvidia-dlss-5-may-be-coming-soon-to-the-unofficial-pc-version-of-gta-6": {
+   "hash": "63c45ffd1656813c",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 22,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-grand-theft-auto-vi-pc-port-with-intel-core-i9-13900k-and-rtx-5060-ti-showed-unstable-20-f": {
+   "hash": "4bb99712ae6eb2b0",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-pc-port-at-60-fps-manifold-traders-put-the-odds-at-65-percent": {
+   "hash": "20a8d08ea05b51b2",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-microsoft-owned-github-deletes-gta-6-pc-porting-post-about-anyps5": {
+   "hash": "24e45be387764e59",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 48,
+   "similar": 1,
+   "summary": "Game News Plus reports that GitHub deleted a GTA 6 PC porting post about AnyPS5.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-dev-says-rockstar-specially-curated-every-store-across-leonida-to-give-players-the-f": {
+   "hash": "c6a02ff8715669c2",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "similar": 1,
+   "summary": "A GTA 6 developer says Leonida’s stores were specially curated to let players shape Jason and Lucia while preserving their core traits.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-ut-bbi-k-t-napban-gta-6-pc-port-online-co-op-siker-lt-elind-tani-egy-ray-tracing-n-lk-li-1": {
+   "hash": "db38d10ac5bab2ed",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-an-unofficial-gta-6-port-has-been-updated-to-run-on-linux-via-vkd3d-proton": {
+   "hash": "07f7adf33965213e",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-fans-use-ai-to-chase-a-pc-release": {
+   "hash": "140d659e0917c197",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-mastodon.social-ps5-ve-xboxta-gta-6-save-dosyas-nereye-kaydedilir-ve-nas-l-yedeklenir-kay-t-ve-aktarma-reh": {
+   "hash": "404d32ceed7db28f",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A Mastodon post announces a guide to saving and backing up GTA 6 save files on PS5 and Xbox.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-how-to-fix-gta-6s-weather-glitch-without-waiting-for-another-rockstar-update": {
+   "hash": "3a46b2c286593595",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "VICE offers a way to fix a GTA 6 weather glitch without waiting for a Rockstar update.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-was-gta-6-pc-port-tech-leaked-in-microsofts-xbox-gdk-heres-what-we-know": {
+   "hash": "31cc23da663657fa",
+   "topic": "Leak",
+   "importance": 3,
+   "weight": 30,
+   "summary": "Sportskeeda Tech asks whether GTA 6 PC port technology leaked in Microsoft's Xbox GDK.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-gta-6-modders-are-trying-to-vibe-code-a-pc-port-and-its-not-going-well-pc-modders-are-raci": {
+   "hash": "1fcec9b5a7e812ab",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "Modders are trying to create a PC port using vibe coding, but it is not going well.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-mastodon.cl-gta-6-en-pc-se-queda-sin-belobug-el-port-que-super-los-60-fps-despu-s-de-que-github-borrar": {
+   "hash": "6a5667fa76bd58a5",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 46,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-mastodon.cl-gta-6-en-pc-tendr-un-emulador-gratuito-de-xbox-series-pensado-para-computadores-normales-c": {
+   "hash": "f8b5284826dfd946",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-windows-11-required-for-gta-6-port-windows-10-is-hit-or-miss-allegedly-i-might-be-cooked-u": {
+   "hash": "db745e86a68fae84",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 14,
+   "summary": "The post says the GTA 6 port reportedly requires Windows 11, while Windows 10 support is unreliable.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-all-my-gta-6-pc-port-mirrors-are-also-mirrored-on-onion-dark-forest": {
+   "hash": "482ed6f86d4c20df",
+   "topic": "Port",
+   "importance": null,
+   "weight": 26,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-28-news.google.com-project-leonida-teen-vows-to-continue-after-3-007-repo-dmca": {
+   "hash": "5f7a6dd1cc068362",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 42,
+   "summary": "Project Leonida says it will continue after a DMCA involving 3,007 repositories.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-vi-unofficial-pc-port-goes-ultrawide-reaches-180-fps-with-frame-generation": {
+   "hash": "0fb265e91c28420b",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-want-more-full-story-https-gamerminimap-com-en-gta-6-news-gta-6-guide-chapter-2-port-gellh": {
+   "hash": "d7e46cf852d7b3f2",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-for-pc-delivered-7-fps-on-a-laptop-with-a-ryzen-5-8645hs-and-rtx-4060": {
+   "hash": "4cf5f72256856eb9",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "A headline reports GTA 6 running at 7 FPS on a laptop with a Ryzen 5 8645HS and RTX 4060.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-rockstarintel.com-gta-vi-gets-special-treatment-from-xbox-when-cloud-streamed": {
+   "hash": "41fc7340935a6321",
+   "topic": "Official",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A headline says Xbox gives GTA VI special treatment when streamed through the cloud.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-techradar-tech-how-unofficial-gta-6-pc-ports-are-giving-rockstar-its-toughest-mission-yet-": {
+   "hash": "30556cfda741bf9c",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "lead": "2026-11-28-msn.com-how-unofficial-gta-6-pc-ports-are-giving-rockstar-its-toughest-mission-yet",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-build-with-ryzen-9-9950x3d-and-rx-9070-xt-delivered-up-to-48-fps-in-the-pc-version-of-gta-": {
+   "hash": "0acd3be9866401a7",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-gamesradar.com-even-gta-6-devs-felt-like-the-day-would-never-come-that-it-launches-rockstars-rob-nelson-s": {
+   "hash": "1374f618bc031652",
+   "topic": "Official",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Rockstar's Rob Nelson says developers felt the game's launch day would never come.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-optimizing-the-pc-port-of-gta-vi-radeon-rx-7900-xtx-increased-productivity-by-10": {
+   "hash": "2f8f933d419ffe9e",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-cyberleek-libera-execut-vel-do-build-de-xbox-de-gta-6-vazado-e-mira-projetos-open-source": {
+   "hash": "3f811e704f8bd5f3",
+   "topic": "Leak",
+   "importance": 3,
+   "weight": 22,
+   "summary": "Cyberleek releases an executable from the leaked Xbox build of GTA 6 and targets open-source projects.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-everything-you-need-to-know-about-unofficial-gta-6-pc-ports-including-how-theyre-happening": {
+   "hash": "49a62ce4d2e892b0",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "TechRadar covers unofficial GTA 6 PC ports, how they are happening, Rockstar’s response, and possible effects on the official release.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-me-gusta-mucho-seguir-el-proceso-del-port-de-gta-6-a-pc-por-parte-de-la-comunidad-de-pc-po": {
+   "hash": "6932319db9a0da52",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-han-filtrado-el-gdk-de-xbox-esto-significa-que-ahora-para-portear-gta-6-a-pc-ya-no-tienen-": {
+   "hash": "7ab394165cfcb0a2",
+   "topic": "Leak",
+   "importance": 4,
+   "weight": 34,
+   "summary": "The poster says the Xbox GDK leak means PC porters no longer have to work blindly.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-3-007-gel-schte-github-eintr-ge-zeigen-wie-realistisch-ein-inoffizieller-gta-6-pc-port-wir": {
+   "hash": "b3f52805199856a4",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-gta-6-su-pc-i-video-a-60-fps-sono-falsi-derivano-da-un-bug-xbox-il-multiplayer-attuale-gir": {
+   "hash": "a424aaa2c9504de2",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Bluesky post says 60 FPS videos are fake and current multiplayer runs at 25 to 30 FPS.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-digital-foundry-tests-gta-6-streaming-on-xbox-one": {
+   "hash": "098feb6aa532ce0a",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-coders-are-leveraging-leaked-files-and-ai-tools-in-an-attempt-to-build-an-unofficial-gta-6": {
+   "hash": "1b41baf1c68cc6e8",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-en.dailypakistan.com.pk-gta-6-is-finally-running-on-pc-check-unofficial-port-min-requirements-rtx-benchmarks-and-m": {
+   "hash": "daeca696a4b6a97a",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "The headline claims GTA 6 is running on PC and mentions an unofficial port and RTX benchmarks.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-rockstar-takedown-wipes-3-007-github-repos-of-unofficial-gta-6-pc-port": {
+   "hash": "509d558cbe68d328",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 76,
+   "similar": 2,
+   "summary": "A Rockstar takedown removed 3,007 GitHub repositories for an unofficial GTA 6 PC port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-msn.com-gta-6-gamers-race-to-bring-the-game-to-pc-using-ai-and-allegedly-leaked-files": {
+   "hash": "c5e6cd1130799b8a",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 40,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gamers-use-ai-and-leaked-files-to-build-unofficial-gta-6-clones": {
+   "hash": "ccf8a3eea5b307c2",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-mastodon.social-gta-6-r-clame-212-go-sur-une-xbox-series-s-cest-plus-de-la-moiti-de-lespace-pr-vu-pour-les": {
+   "hash": "edc4b9007614b96c",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-a-week-after-gta-6-launched-coders-are-using-ai-and-leaked-xbox-files-to-chase-an-unoffici": {
+   "hash": "94c80f7d1faf4707",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-rockstar-spent-years-making-gta-vi-its-leaked-xbox-build-was-running-on-pc-within-three-da": {
+   "hash": "b4cea830818b6290",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": "A leaked Xbox build was running on PC within three days.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-gta-6-on-pc-the-ai-built-ports-the-leaked-files-and-take-twos-takedowns-explained-gta6-cla": {
+   "hash": "63b165cd0bf8d8e7",
+   "topic": "Community",
+   "importance": 2,
+   "weight": 0,
+   "summary": "An explainer covers AI-built ports, leaked files and Take-Two takedowns.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-msn.com-gta-6-dev-says-rockstar-specially-curated-every-store-across-leonida": {
+   "hash": "56322a830bfdf767",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "lead": "2026-11-28-news.google.com-gta-6-dev-says-rockstar-specially-curated-every-store-across-leonida-to-give-players-the-f",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-gta-6-am-pc-xbox-gdk-leak-soll-fan-portierung-erleichtern-ein-geleaktes-xbox-gdk-k-nnte-fa": {
+   "hash": "56a5527f797c3fb5",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Bluesky headline says a leaked Xbox GDK could make fan ports of GTA 6 easier.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-www-youtube-com-watch-v-j8yo-evidently-gta-6-is-multiplayer-on-pc-the-15-year-old-got-his-": {
+   "hash": "e592ceac76517a49",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 14,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-theres-an-irony-that-grand-theft-auto-6-is-being-grand-theft-ported-to-pc-by-a-15-year-old": {
+   "hash": "df994b0b7f04fd99",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-how-gamers-are-using-ai-and-leaked-files-to-clone-grand-theft-auto-6-www-bbc-co-uk-news-ar": {
+   "hash": "eea24c1b33ff031a",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 20,
+   "similar": 1,
+   "summary": "A Bluesky headline discusses gamers using AI and leaked files to clone Grand Theft Auto 6.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-github-deletes-x-post-linking-gta-6-to-anyps5-emulator-push": {
+   "hash": "1e46848525c273c2",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "similar": 1,
+   "summary": "GitHub deleted a post linking GTA 6 to an AnyPS5 emulator push.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-gets-multiplayer-on-pc-before-rockstar-ships-a-pc-version": {
+   "hash": "549ff70c9e9525e2",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 58,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-um-port-pirata-de-gta-6-no-pc-j-tem-chat-de-voz-por-proximidade-e-a-take-two-respondeu-end": {
+   "hash": "69793efac6874c57",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Bluesky post says a pirated GTA 6 PC port has proximity voice chat and Take-Two responded with tougher legal action.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-spent-the-day-watching-a-fan-made-gta-6-pc-port-run-multiplayer-with-proximity-voice-chat-": {
+   "hash": "78dc929e89c401c7",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A fan-made GTA 6 PC port ran multiplayer with proximity voice chat as Take-Two stepped up legal action.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-over-40-unofficial-gta-vi-pc-port-projects-emerged-within-four-days-of-an-xbox-build-leak-": {
+   "hash": "40ff7bee6cb3e245",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-a-leaked-xbox-gdk-gives-modders-tools-to-port-the-gta-6-xbox-build-to-pc-potentially-speed": {
+   "hash": "dba8f0cb87a22081",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-take-two-dmca-github-3000-gta-6-pc-bepinex-dll": {
+   "hash": "e5b1909ed6b17c53",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 58,
+   "summary": "Take-Two used DMCA to remove over 3,000 GTA 6 PC port repositories from GitHub, but porting continued.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-xbox-gdk-leak-could-boost-gta-6-pc-ports-unlocking-console-development-secrets-https-www-n": {
+   "hash": "0ed2a73f8dbea598",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 28,
+   "lead": "2026-11-28-news.google.com-xbox-gdk-leak-could-boost-gta-6-pc-ports-unlocking-console-development-secrets",
+   "summary": "An Xbox GDK leak could boost GTA 6 PC ports by revealing console development tools.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-xbox-gdk-leak-could-boost-gta-6-pc-ports-unlocking-console-development-secrets": {
+   "hash": "c49f7ce94b7ed98e",
+   "topic": "Leak",
+   "importance": 4,
+   "weight": 48,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-music-leak-reportedly-features-drake-nicki-minaj-and-frank-ocean": {
+   "hash": "f639c65fea63e169",
+   "topic": "Leak",
+   "importance": 1,
+   "weight": 6,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-techjuice.pk-unofficial-gta-6-pc-port-gets-its-own-launcher-but-can-it-run-the-full-game": {
+   "hash": "2a396f2c1c2e07a3",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "The unofficial GTA 6 PC port has a launcher, but whether it runs the full game is questioned.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-unofficial-gta-6-pc-port-scarlettport-is-now-available-with-its-own-launcher-gamingpromax-": {
+   "hash": "e47b092cb6f923fa",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": "An unofficial GTA 6 PC port called ScarlettPort is reportedly available with its own launcher.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-leonida-is-way-more-than-vice-city-gta-6-has-6-regions-vice-city-the-leonida-keys-grassriv": {
+   "hash": "1482c6cf0afdf0d8",
+   "topic": "Port",
+   "importance": null,
+   "weight": 32,
+   "similar": 1,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-28-news.google.com-the-unofficial-gta-vi-port-received-the-klbf-lab-launcher-with-amd-fsr-4-support": {
+   "hash": "8aed153f236a5445",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-o-leonida-port-pirata-de-gta-6-para-pc-perdeu-3-007-reposit-rios-no-github-os-rivais-conti": {
+   "hash": "df43f81f0e76b57c",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 46,
+   "summary": "The Leonida GTA 6 PC port reportedly lost 3,007 GitHub repositories, while rivals continue.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-mastodon.social-fan-made-gta-6-pc-ports-now-render-in-game-graphics-despite-take-two-crackdown-decrypt-rep": {
+   "hash": "6c608889104364a4",
+   "topic": "Official",
+   "importance": null,
+   "weight": 6,
+   "lead": "2026-11-27-news.google.com-unofficial-gta-6-pc-ports-render-graphics-despite-take-two-takedowns",
+   "summary": null,
+   "by": null
+  },
+  "2026-11-28-bsky.app-fan-made-gta-6-pc-ports-now-render-in-game-graphics-despite-take-two-crackdown-https-newis": {
+   "hash": "1353c114162d7a28",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 28,
+   "lead": "2026-11-27-news.google.com-unofficial-gta-6-pc-ports-render-graphics-despite-take-two-takedowns",
+   "summary": "Fan-made GTA 6 PC ports reportedly render in-game graphics despite a Take-Two crackdown.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-mastodon.social-ai-powered-gta-6-pc-ports-reportedly-gain-multiplayer-as-modders-unlock-higher-frame-rates": {
+   "hash": "802469731c370633",
+   "topic": "Port",
+   "importance": null,
+   "weight": 16,
+   "lead": "2026-11-27-news.google.com-ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps",
+   "summary": null,
+   "by": null
+  },
+  "2026-11-28-news.google.com-tek-says-its-private-fork-of-the-cgbj-gta-6-pc-build-now-runs-multiplayer-with-proximity-v": {
+   "hash": "fc3b32a860923303",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 64,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-msn.com-how-unofficial-gta-6-pc-ports-are-giving-rockstar-its-toughest-mission-yet": {
+   "hash": "b25efd628b7eb26c",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 44,
+   "similar": 2,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-techradar.com-how-unofficial-gta-6-pc-ports-are-giving-rockstar-its-toughest-mission-yet-and-what-these-": {
+   "hash": "4920fe5dc145d572",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 24,
+   "lead": "2026-11-28-msn.com-how-unofficial-gta-6-pc-ports-are-giving-rockstar-its-toughest-mission-yet",
+   "summary": "TechRadar says unofficial GTA 6 PC ports pose a challenge for Rockstar and examines AI-powered heists.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-the-verge-s-zd-r-lan-bir-xbox-derlemesini-windowsa-uyarlamay-ama-layan-leonida-adl-hayran-": {
+   "hash": "68e5c415ade7cb6e",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-rockstar-chief-prays-gta-6-twist-stays-secret-0-plans": {
+   "hash": "3e707b0db0e4b7f2",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-players-attempt-to-run-gta-6-on-pc-after-file-leaks": {
+   "hash": "c7dbaef9525600ef",
+   "topic": "Leak",
+   "importance": 2,
+   "weight": 18,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-an-unofficial-gta-6-pc-port-has-reportedly-reached-24-fps-in-gameplay-while-using-10-gb-of": {
+   "hash": "2cd59fb05dde3e0e",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-gta-6-gamers-clone-game-using-ai-and-leaked-assets-news-breakingnews-tech": {
+   "hash": "0ecd3875e1130b85",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "lead": "2026-11-28-bsky.app-how-gamers-are-using-ai-and-leaked-files-to-clone-grand-theft-auto-6-www-bbc-co-uk-news-ar",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-rockstar-is-fighting-to-take-down-the-pc-version-of-gta-6-sending-out-over-3-000-dmca-take": {
+   "hash": "46c141b603b762d7",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 58,
+   "summary": "Rockstar is reportedly sending over 3,000 DMCA takedowns to GitHub pages attempting a PC version of GTA 6.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-coders-use-ai-to-attempt-gta-vi-pc-ports-as-take-two-targets-github-projects": {
+   "hash": "39181153b88cec73",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-take-two-gta-6-takedown-githubs-3-007-repos": {
+   "hash": "2faffb59312f8ecd",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 44,
+   "lead": "2026-11-28-news.google.com-take-two-takes-down-3-007-github-repos-linked-to-leaked-gta-vi-pc-port",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-ai-coding-tools-and-leaked-xbox-build-files-enable-rapid-unofficial-pc-recreations-of-gta-": {
+   "hash": "84c8e33c40992a35",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 50,
+   "summary": "AI tools and leaked Xbox build files enable unofficial PC recreations and reduce developer control.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-is-finally-running-on-pc-thanks-to-scarelttport-but-its-not-all-sunshine-and-gunfigh": {
+   "hash": "16e88d7acf91c581",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 58,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-how-gamers-are-using-ai-and-leaked-files-to-clone-grand-theft-auto-6-with-an-official-pc-v": {
+   "hash": "e29723488bfeeb78",
+   "topic": "Leak",
+   "importance": 3,
+   "weight": 22,
+   "summary": "Gamers use AI and leaked files to clone GTA 6, while an official PC version may be delayed.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-the-ai-race-to-clone-the-worlds-biggest-video-game-for-pc": {
+   "hash": "ec91f3475a3686ff",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": "The BBC reports on efforts to use AI to clone GTA 6 for PC.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-reported-modders-have-added-two-player-online-to-the-unofficial-gta-vi-pc-port-rockstarint": {
+   "hash": "ce776be56af0439b",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "Modders reportedly added two-player online to the unofficial GTA VI PC port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-vi-pc-port-github-promoted-anyps5-with-58-000-stars-then-deleted-the-post": {
+   "hash": "403f2e9452117caa",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 40,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-gta-6-online-am-pc-ein-modder-zeigt-multiplayer-mit-voice-chat-im-inoffiziellen-pc-port-wa": {
+   "hash": "dcb791c1f35d897e",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-anyps5-gta-6-pc-github-x-take-two-leonida-dmca": {
+   "hash": "ad08598ab459fced",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 58,
+   "summary": "A GitHub post connecting AnyPS5 to a GTA 6 PC port was deleted, and Take-Two issued a DMCA notice targeting the Leonida port project and related repositories.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-bsky.app-gta-6-pc-ports-defy-odds-with-ai-help-amid-legal-storm": {
+   "hash": "ba474794b3e52cd0",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "GTA 6 PC ports are reportedly using AI amid legal challenges.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-mastodon.social-um-vazamento-de-arquivos-do-gta-6-mostrou-as-configura-es-gr-ficas-usadas-em-cada-console-": {
+   "hash": "118242c3c60d74b1",
+   "topic": "Leak",
+   "importance": 3,
+   "weight": 22,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-ai-pc-port-race-bbc-on-leaks-and-dmca": {
+   "hash": "2d40164e3ade0f66",
+   "topic": "Official",
+   "importance": 3,
+   "weight": 24,
+   "summary": "BBC reports on GTA 6 PC port efforts, leaks and DMCA.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-28-news.google.com-gta-6-mod-adds-proximity-voice-chat-in-unofficial-multiplayer-build": {
+   "hash": "890a579fafea5fe1",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 24,
+   "lead": "2026-11-28-news.google.com-tek-says-its-private-fork-of-the-cgbj-gta-6-pc-build-now-runs-multiplayer-with-proximity-v",
+   "summary": "An unofficial multiplayer build adds proximity voice chat.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-os-melhores-headsets-para-jogar-gta-6-no-ps5-xbox-e-pc": {
+   "hash": "a07bda2e63272fba",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "The headline lists the best headsets for playing GTA 6 on PS5, Xbox, and PC.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-faux-gta-6-sur-pc-attention-cette-commande-mortelle-https-korben-info-faux-gta-vi-pc-githu": {
+   "hash": "e58491fe6cd7cc41",
+   "topic": "Security",
+   "importance": 3,
+   "weight": 30,
+   "summary": "A warning says to beware of a fake GTA 6 PC version and a dangerous command.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6s-headphone-feature-was-originally-planned-for-gta-vice-city-back-in-2002-former-rock": {
+   "hash": "2af0c54d22a423d2",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-a-take-two-derrubou-no-github-o-leonida-projeto-que-prometia-rodar-gta-vi-no-pc-e-mais-de-": {
+   "hash": "06baca988738005c",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 58,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-gamerant.com-rockstar-defends-gta-6s-most-controversial-feature": {
+   "hash": "9422531efaa308f2",
+   "topic": "Official",
+   "importance": 2,
+   "weight": 12,
+   "summary": "Game Rant says Rockstar defended GTA 6's most controversial feature.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-why-not-gtavi-s-pc-port-is-now-playable-at-60fps-new-updates-www-youtube-com-watch-v-erqa": {
+   "hash": "17161c732836adb4",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 50,
+   "summary": "A Bluesky post claims a GTA VI PC port is now playable at 60FPS.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-well-decided-i-cant-wait-for-pc-version-of-gta-6-so-downloaded-the-xbox-version": {
+   "hash": "730638ddfd5478fc",
+   "topic": "Community",
+   "importance": null,
+   "weight": 2,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-bsky.app-according-to-the-notice-stolen-game-files-from-an-xbox-series-build-of-grand-theft-auto-vi": {
+   "hash": "0dce2a98aa41c633",
+   "topic": "Leak",
+   "importance": 4,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-take-two-interactive-has-asked-github-to-remove-itsnotrexeds-leonida-repository-and-the-29": {
+   "hash": "bf57b168f450f681",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 58,
+   "summary": "A Bluesky post says Take-Two asked GitHub to remove ItsNotRexed's Leonida repository and its forks.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.social-gta-6-multiplayer-got-running-on-pc-at-25-30-fps-dev-tek-posted-footage-showing-players-ve": {
+   "hash": "29a055cb9ede19fc",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-unofficial-gta-6-pc-ports-with-multiplayer-and-console-60fps-mods-are-already-here-the-com": {
+   "hash": "429604543a4cc1ba",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 16,
+   "lead": "2026-11-27-news.google.com-the-unofficial-gta-vi-pc-port-already-has-a-multiplayer-mod",
+   "summary": "A post claims unofficial GTA 6 PC ports with multiplayer and console 60 FPS mods are available.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-rockstarintel.com-rockstar-explains-why-gta-vi-left-some-classic-features-behind": {
+   "hash": "ed82f2287e9da12a",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-opa-vou-a-jogar-gta-vi-apesar-que-j-t-quase-pronto-o-port-pra-pc-e-rodando-a-60fps": {
+   "hash": "63ec5e72f75ebf4e",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-theres-already-unauthorized-gta-6-pc-ports-running-at-60fps-theres-ports-with-multiplayer-": {
+   "hash": "27943c774eae4ff6",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "The post claims unauthorized GTA 6 PC ports run at 60fps, with some multiplayer active.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-is-finally-here-microsofts-github-hyped-a-tool-that-turns-ps5-games-into-windows-11-": {
+   "hash": "fb13186f8646aa1e",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 48,
+   "similar": 1,
+   "summary": "Microsoft's GitHub promoted a PS5-to-Windows tool after removing 3,007 GTA 6 port repositories, then deleted the post.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-github-deleted-a-post-that-cheered-a-ps5-to-pc-tool-with-happy-gta-vimas-a-week-after-gta-": {
+   "hash": "731a92a0663f8126",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 34,
+   "summary": "GitHub deleted a post celebrating a PS5-to-PC tool after GTA 6 launched.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-is-gta-6-pushing-the-ps5-xbox-series-s-x-consoles-beyond-their-limits": {
+   "hash": "f07f9faaab535cae",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "The headline asks whether GTA 6 is pushing PS5 and Xbox Series consoles beyond their limits.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-cuidado-com-o-port-de-gta-vi-para-pc-muita-gente-no-hype-vai-sair-baixando-qualquer-coisa-": {
+   "hash": "c62e3d6f5f611902",
+   "topic": "Security",
+   "importance": 2,
+   "weight": 18,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-there-is-no-gta-6-pc-download-and-theres-no-free-gta-money-either-gta-6-pegi-18-is-only-on": {
+   "hash": "11548be563cd69a5",
+   "topic": "Community",
+   "importance": null,
+   "weight": 2,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-news.google.com-gta-6-port-takedown-3-007-github-repositories": {
+   "hash": "ff8e8ca17e617fab",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 44,
+   "lead": "2026-11-28-news.google.com-rockstar-takedown-wipes-3-007-github-repos-of-unofficial-gta-6-pc-port",
+   "summary": "A takedown affected 3,007 GTA 6 repositories on GitHub.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-rank-the-gta-6-regions-for-a-lazy-weekend-drive-1-vice-city-2-leonida-keys-3-grassrivers-4": {
+   "hash": "a5cfba7037eba78e",
+   "topic": "Port",
+   "importance": null,
+   "weight": 16,
+   "lead": "2026-11-28-bsky.app-leonida-is-way-more-than-vice-city-gta-6-has-6-regions-vice-city-the-leonida-keys-grassriv",
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-news.google.com-github-deletes-anyps5-post-days-after-wiping-3-007-gta-vi-port-repos": {
+   "hash": "c86795d8e93a76a1",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 44,
+   "lead": "2026-11-27-news.google.com-gta-6-is-finally-here-microsofts-github-hyped-a-tool-that-turns-ps5-games-into-windows-11-",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-a-fan-made-gta-6-pc-port-project-reaches-an-impressive-new-milestone-although-there-are-a-": {
+   "hash": "9badaae2ed895638",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A fan-made GTA 6 PC port project reached a new milestone.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-vi-is-a-disgrace-design-wise-30fps-in-2026-no-pc-port-no-online-content-in-game-and-st": {
+   "hash": "ccaa06ec0e51af27",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-a-15-year-olds-ai-assisted-gta-6-pc-port-survived-a-take-two-takedown": {
+   "hash": "3cc0455866a005ca",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 42,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-github-deletes-post-promoting-ps5-to-pc-project-anyps5-days-after-axing-3-000-gta-6-pc-por": {
+   "hash": "794dd6405f31cf39",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 42,
+   "summary": "GitHub deleted its AnyPS5 post days after removing 3,000 GTA 6 PC port repositories.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-rockstars-gta-6-food-scenes-draw-criticism-for-looking-too-simple": {
+   "hash": "68d2fd202654b259",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-we-got-gta-6-online-before-gta-6-online-progress-on-gta-6-pc-ports-is-being-made-at-an-ast": {
+   "hash": "a3fa6531f6c5da4d",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A headline says GTA 6 Online arrived early as progress on PC ports continues.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-take-two-nuked-3-007-gta-6-github-repos-heres-what-happened-and-what-it-means-for-the-pc-p": {
+   "hash": "859f3efb818a9d01",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 58,
+   "summary": "Take-Two reportedly removed 3,007 GTA 6 GitHub repositories.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.social-hackers-have-vibe-ported-a-playable-version-of-gta-vi-to-the-browser-https-grandtheftgta-c": {
+   "hash": "89f1bc3e37d06a16",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A headline claims hackers made a playable GTA VI browser port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-someone-already-made-a-multiplayer-mod-for-an-unofficial-gta-6-pc-port-and-it-seems-to-run": {
+   "hash": "317ea0cbc6377817",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 28,
+   "lead": "2026-11-27-news.google.com-the-unofficial-gta-vi-pc-port-already-has-a-multiplayer-mod",
+   "summary": "An unofficial GTA 6 PC port reportedly has a multiplayer mod that runs smoothly.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-on-pc-the-port-the-performance-and-the-leonida-shutdown-screen-explained-www-iplaygt": {
+   "hash": "5d535bc42f6c1636",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A headline explains the GTA 6 PC port, its performance, and the Leonida shutdown screen.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-while-gta-vi-keeps-us-waiting-for-a-pc-port-im-back-in-red-dead-redemption-ii-best-possibl": {
+   "hash": "d33c869596a22699",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": "The writer says they are playing Red Dead Redemption II while waiting for a GTA VI PC port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-unofficial-gta-6-pc-ports-are-rendering-graphics-characters-and-environments-achieving-up-": {
+   "hash": "b51033d04bd7c98b",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 28,
+   "lead": "2026-11-27-news.google.com-unofficial-gta-6-pc-ports-render-graphics-despite-take-two-takedowns",
+   "summary": "Unofficial GTA 6 PC ports reportedly render graphics, characters, and environments at up to 23 FPS.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-port-de-gta-6-para-pc-saiba-como-est-o-progresso-e-como-funciona-www-techtudo-com-br-notic": {
+   "hash": "45fcabda7bcd9f3e",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 32,
+   "similar": 1,
+   "summary": "A report discusses the progress of a GTA 6 PC port and how it works.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-all-missable-content-in-story-mode": {
+   "hash": "86d579f0cb3134af",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A guide lists missable content in GTA 6 story mode.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-a-208-62gb-gta-6-repack-has-appeared-on-a-russian-torrent-site-using-the-victory-compatibi": {
+   "hash": "af3c96b11f6683ef",
+   "topic": "Leak",
+   "importance": null,
+   "weight": 22,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-news.google.com-209gb-gta-6-pc-version-appears-on-russian-torrent-site": {
+   "hash": "07304e822dee1962",
+   "topic": "Community",
+   "importance": null,
+   "weight": 10,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-bsky.app-i-dont-even-care-about-people-getting-gta-6-to-work-on-pc-its-more-of-the-fact-that-people": {
+   "hash": "78f102d9961aae89",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-pc-port-takes-a-massive-leap-forward-in-just-days-gta-6s-ongoing-pc-port-progress-is": {
+   "hash": "01d41ec8a59f87ce",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 16,
+   "lead": "2026-11-27-news.google.com-gta-6-pc-port-takes-a-massive-leap-forward-in-just-days",
+   "summary": "A post says the GTA 6 PC port made major progress in just days.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-port-de-gta-6-para-pc-saiba-como-est-o-progresso-e-como-funciona": {
+   "hash": "1c90683350660a46",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 16,
+   "lead": "2026-11-27-bsky.app-port-de-gta-6-para-pc-saiba-como-est-o-progresso-e-como-funciona-www-techtudo-com-br-notic",
+   "summary": "A post discusses the GTA 6 PC port’s progress and how it works.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-vi-multiplayer-is-running-on-pc-the-unofficial-pc-port-just-got-modded-multiplayer-wor": {
+   "hash": "a3ab83ae509e1315",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 28,
+   "lead": "2026-11-28-news.google.com-gta-6-multiplayer-is-reportedly-working-somehow-in-unofficial-pc-port",
+   "summary": "A post claims modded multiplayer is running at 30 FPS in an unofficial GTA 6 PC port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-port-takes-a-massive-leap-forward-in-just-days": {
+   "hash": "a40b81d9f7abc088",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 52,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mas.to-gta-6-unofficial-pc-port-makes-major-progress-https-www-heise-de-en-news-gta-6-unoffic-ial": {
+   "hash": "99e550eb83e2a8c0",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 16,
+   "lead": "2026-11-27-news.google.com-gta-6-pc-port-makes-major-progress-in-just-days",
+   "summary": "A headline reports major progress on an unofficial GTA 6 PC port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-explained-why-gta-6-doesnt-reference-2002s-vice-city-and-rockstars-strict-parallel-univers": {
+   "hash": "6594e9cacd5331f8",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "The headline explains why GTA 6 does not reference 2002’s Vice City and Rockstar’s parallel-universe rule.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-gamesradar.com-gta-6-lucia-actor-dedicated-almost-a-decade-to-bringing-rockstars-new-protagonist-to-life": {
+   "hash": "72e80075a3975529",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "The actor for Lucia says she dedicated almost a decade to bringing Rockstar’s protagonist to life.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-is-already-running-on-pc-the-first-unofficial-port-scarlettport-is-available-to-down": {
+   "hash": "45b638d288653b9d",
+   "topic": "Official",
+   "importance": null,
+   "weight": 6,
+   "lead": "2026-11-27-news.google.com-first-unofficial-gta-vi-port-available-for-download-on-pc",
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-msn.com-how-gamers-are-using-ai-and-leaked-files-to-clone-grand-theft-auto-6": {
+   "hash": "64b1d994e4e6e360",
+   "topic": "Leak",
+   "importance": 4,
+   "weight": 32,
+   "lead": "2026-11-28-msn.com-gta-6-gamers-race-to-bring-the-game-to-pc-using-ai-and-allegedly-leaked-files",
+   "summary": "Gamers use AI and leaked files to clone GTA 6.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-rockstars-rob-nelson-was-praying-gta-6s-early-twist-would-not-leak": {
+   "hash": "c0d67a41fb72b1ea",
+   "topic": "Leak",
+   "importance": 1,
+   "weight": 6,
+   "summary": "Rockstar’s Rob Nelson reportedly hoped an early GTA 6 twist would not leak.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-take-twos-gta-6-pc-port-crackdown-has-already-taken-down-over-3-000-repositories-take-two-": {
+   "hash": "1ddfc3c18eba2317",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 48,
+   "lead": "2026-11-27-news.google.com-gta-6-thousands-of-recomp-repositories-taken-down",
+   "summary": "Take-Two has taken down more than 3,000 repositories in a GTA 6 PC port crackdown.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.social-take-two-interactive-j-removeu-mais-de-3-mil-reposit-rios-do-github-dedicados-a-portar-gta": {
+   "hash": "a310ecba6e19a441",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-unofficial-gta-6-pc-port-is-now-live-no-building-required": {
+   "hash": "380c09bf7bb6ab0e",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": "An unofficial GTA 6 PC port is live without requiring a build.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-modder-de-15-anos-retoma-project-leonida-port-n-o-oficial-de-gta-6-para-pc": {
+   "hash": "c505d495832fc991",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-pcgamesn.com-gta-6-mods": {
+   "hash": "60cf2aae433d94fd",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-6-essential-gta-6-car-mods-you-should-pay-for-to-make-racing-and-heists-easier": {
+   "hash": "9bdbd4897ffa622a",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A headline recommends six paid GTA 6 car mods for racing and heists.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-modders-create-multiplayer-mode-for-grand-theft-auto-6-in-an-unofficial-pc-port-allowing-u": {
+   "hash": "f4a70993ba3d0053",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 56,
+   "similar": 2,
+   "summary": "Modders created a two-player mode for an unofficial PC port, letting players explore Vice City together.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-rockstar-games-shuts-down-an-unofficial-gta-5-port-for-phones-and-mobile-devices-while-mod": {
+   "hash": "0b33550c949eec18",
+   "topic": "Takedown",
+   "importance": 2,
+   "weight": 30,
+   "summary": "Rockstar shut down an unofficial GTA 5 mobile port while modders continue trying to pirate GTA 6.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-bettors-wager-on-gta-6-pc-date-as-hackers-hit-25-fps-port-explore-the-latest-updates-on-gt": {
+   "hash": "4a993e245aa22533",
+   "topic": "Port",
+   "importance": 1,
+   "weight": 2,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-modders-bring-gta-6-multiplayer-to-unofficial-pc-ports": {
+   "hash": "dbf4345e5a96136e",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 48,
+   "lead": "2026-11-27-news.google.com-modders-create-multiplayer-mode-for-grand-theft-auto-6-in-an-unofficial-pc-port-allowing-u",
+   "summary": "Limapagi says modders brought multiplayer to unofficial PC ports.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-seeing-someone-post-about-the-gta-6-genai-pc-port-in-the-same-chat-as-the-video-of-a-data-": {
+   "hash": "c2dbc424da38df71",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-cgbj-gta-6-pc-project-goes-public-then-disappears-minutes-later": {
+   "hash": "05d50a7a8855a961",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 42,
+   "summary": "OpenCritic says the CGBJ GTA 6 PC project went public and disappeared minutes later.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-gamesradar.com-ex-rockstar-dev-says-gta-6-looks-almost-flawless-but-loses-to-red-dead-redemption-2-in-a-f": {
+   "hash": "8982c976ef1c9ff5",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A former Rockstar developer says GTA 6 looks almost flawless but falls short of Red Dead Redemption 2 in a few areas.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-the-15-year-old-vibecoder-behind-a-gta-6-pc-port-project-take-two-recently-shut-down-has-v": {
+   "hash": "ece5d0e6f087a99b",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 34,
+   "summary": "Bluesky says the creator of a PC port project recently shut down by Take-Two vowed to continue working.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-new-intelligence-gta-6-leak-exposes-hidden-crypto-mining-threat-modders-unlock-multiplayer": {
+   "hash": "8437dda3c99bb8c1",
+   "topic": "Leak",
+   "importance": null,
+   "weight": 12,
+   "lead": "2026-11-27-news.google.com-ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps",
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-news.google.com-ai-powered-gta-6-pc-ports-now-have-multiplayer-as-modders-unlock-30-and-60-fps": {
+   "hash": "7ef7228c941897ec",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 68,
+   "similar": 2,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-tech.lgbt-gta-vi-multiplayer-folks-working-with-the-pirated-pc-port-have-added-multiplayer-https-vid": {
+   "hash": "671152abec13a722",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": "A Mastodon post says people working with the pirated PC port added multiplayer.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-vi-pc-port-release-status-pc-gaming-expectations-and-latest-developments-gta-vi-pc-rel": {
+   "hash": "1bb811bfcd4f7836",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 14,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-trending-rockstar-games-kills-unauthorized-gta-6-pc-port-for-obvious-reasons": {
+   "hash": "7b9c5bfe70ea9fd3",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 58,
+   "summary": "A Bluesky post claims Rockstar shut down an unauthorized GTA 6 PC port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-gamesradar.com-gta-6-dev-defends-rockstar-after-vote-against-union-deal-says-its-best-place-ive-ever-work": {
+   "hash": "9a4a4bb195b77ed6",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": "GamesRadar says a GTA 6 developer defended Rockstar after a vote against a union deal.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.social-unauthorized-gta-6-pc-port-shut-down-by-rockstar-games-what-does-this-mean-for-fans-read-m": {
+   "hash": "edb78454aa1322a1",
+   "topic": "Takedown",
+   "importance": 5,
+   "weight": 58,
+   "summary": "A Mastodon post claims Rockstar shut down an unauthorized GTA 6 PC port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-port-gets-a-major-multiplayer-upgrade-before-rockstars-official-pc-release": {
+   "hash": "18ad42b41159aa99",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": "Analytics Insight reports a major multiplayer upgrade to the GTA 6 PC port before Rockstar's official PC release.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-thedroidguy.com-gta-6-story-mode-what-rockstar-has-confirmed-and-how-to-get-ready": {
+   "hash": "941056462ab681d8",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "The headline covers Rockstar’s confirmed details about GTA 6 Story Mode and how to prepare.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-techjuice.pk-rockstar-defends-gta-6-criminal-profile-system-its-impact-on-the-ending": {
+   "hash": "8c3cb9c64eff614e",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-github-promoted-a-ps5-to-pc-tool-during-gta-vis-launch-week-then-deleted-the-post": {
+   "hash": "0ec6922be9e4ad95",
+   "topic": "Official",
+   "importance": 2,
+   "weight": 2,
+   "lead": "2026-11-28-news.google.com-gta-vi-pc-port-github-promoted-anyps5-with-58-000-stars-then-deleted-the-post",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-modders-colocam-multiplayer-e-menu-de-mods-em-port-n-o-oficial-de-gta-6-para-pc-canaltech-": {
+   "hash": "e24b612a2173f91b",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-on-pc-could-come-sooner-ex-rockstar-director-says": {
+   "hash": "0c9a40ff2b06140e",
+   "topic": "Official",
+   "importance": 3,
+   "weight": 24,
+   "summary": "A former Rockstar director says GTA 6 on PC could arrive sooner.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents": {
+   "hash": "ba0f37365fa7ac7d",
+   "topic": "Official",
+   "importance": 2,
+   "weight": 12,
+   "summary": "The Decoder examines whether Rockstar's staggered release model can survive coding agents.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-leaked-gta-6-xbox-build-boots-on-windows-at-about-1-fps": {
+   "hash": "376beee076a8d8df",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "A leaked GTA 6 Xbox build reportedly boots on Windows at about one frame per second.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-gets-unofficial-co-op-mode-with-proximity-voice-chat": {
+   "hash": "ab428ac0fe2d1039",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 52,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-vi-pc-port-multiplayer-2-players-run-leonida-at-25-to-30fps-on-an-unofficial-build": {
+   "hash": "b5b2283c2d7404ac",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": "Two players reportedly run Leonida at 25 to 30 FPS in an unofficial PC build.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-a-15-year-old-ai-developer-refuses-to-abandon-his-unofficial-gta-6-pc-port-despite-take-tw": {
+   "hash": "3254cec05059a79b",
+   "topic": "Legal",
+   "importance": 4,
+   "weight": 44,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.social-10-coisas-que-voc-precisa-saber-sobre-gta-6-saiu-em-19-11-s-ps5-e-xbox-series-pc-sem-data-": {
+   "hash": "a7f404f5f2734880",
+   "topic": "Official",
+   "importance": 3,
+   "weight": 16,
+   "summary": "A list says GTA 6 releases November 19 on PS5 and Xbox Series, with no PC date and a standard price of R$ 449.90.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-two-different-gaming-insiders-have-different-views-as-to-whether-gta-6-could-run-a-consist": {
+   "hash": "f32ee7a6f8ee66b0",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 14,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-rockstar-workers-vote-75-against-union-recognition-after-gta-6-launch": {
+   "hash": "4ce3366473a0a017",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Rockstar workers reportedly voted against union recognition after GTA 6 launch.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-when-it-comes-to-gta-6s-pirate-pc-ports-take-two-can-play-whack-a-mole-on-github-but-ubiqu": {
+   "hash": "94ec2cb89937a9f3",
+   "topic": "Community",
+   "importance": 2,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-fivem-warns-it-will-suspend-servers-using-other-rockstar-games-content-a-week-after-gta-6-": {
+   "hash": "5d7e23f050a62afc",
+   "topic": "Community",
+   "importance": 2,
+   "weight": 0,
+   "summary": "FiveM warns it will suspend servers using content from other Rockstar games.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6s-pirate-pc-ports-new-tools-old-problem": {
+   "hash": "eef570b69d729e78",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "A headline discusses new tools and old problems for GTA 6 pirate PC ports.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-vi-50-million-copies-by-year-end-analysts-say-the-console-cap-makes-pc-the-next-lever": {
+   "hash": "132775388cd94525",
+   "topic": "Official",
+   "importance": 3,
+   "weight": 24,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.cl-gta-6-en-pc-tiene-cuatro-ports-gratuitos-para-tarjetas-gr-ficas-nvidia-de-8-gb-que-trabaja": {
+   "hash": "ec81a4fe7df36087",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-is-the-game-planned-for-pc": {
+   "hash": "e1411f34117ca0ca",
+   "topic": "Official",
+   "importance": 2,
+   "weight": 12,
+   "summary": "The headline asks whether GTA 6 is planned for PC.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-port-makes-major-progress-in-just-days": {
+   "hash": "3f7d0a19efbc08d5",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 48,
+   "similar": 4,
+   "summary": "The headline says the GTA 6 PC port made major progress in just days.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-is-hiding-a-diablo-and-a-demon-in-its-garages-and-rockstar-clearly-has-a-type": {
+   "hash": "19cd3995c45ed428",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "GTA 6 garages reportedly hide a Diablo and a Demon.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-boards.4chan.org-people-are-so-focused-on-gta6-that-they-fail-to-realize-the-momentum-this-situation-is-giv": {
+   "hash": "5258f12f4932f10e",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A commenter says attention on GTA 6 is boosting momentum for emulation overall.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-multiplayer-shown-off-in-an-unofficial-pc-port-with-characters-vehicles-and-proximit": {
+   "hash": "787f53c2c9a6b84d",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": "An unofficial PC port reportedly shows multiplayer with characters, vehicles, and proximity chat.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-gamerant.com-theburntpeanuts-gta-6-review-questions-rockstars-vision": {
+   "hash": "cb36cb16fea39748",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-playstationlifestyle.net-gta-6-rockstar-explains-controversial-decision-not-to-include-a-disney-world-parody": {
+   "hash": "60ad9f8eccdcb98e",
+   "topic": "Official",
+   "importance": 2,
+   "weight": 12,
+   "summary": "PlayStation LifeStyle says Rockstar explained why GTA 6 will not include a Disney World parody.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-first-ps5-now-xbox-why-gta-6-is-raising-questions-about-console-failures": {
+   "hash": "79a798aee28ebe6e",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "GTA 6 is raising questions about console failures on PS5 and Xbox.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-plus-bulgaria-discovers-hackers-have-been-inside-its-government-for-five-years-a-gta-6-lea": {
+   "hash": "9aed67360262cbbd",
+   "topic": "Leak",
+   "importance": 2,
+   "weight": 10,
+   "summary": "A roundup says a GTA 6 leak has grown.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.cl-gta-6-en-pc-ya-tiene-multijugador-antes-que-gta-online-con-chat-de-voz-y-a-30-fps-en-un-po": {
+   "hash": "d7ed752d1cb35afc",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.cl-gta-6-en-pc-supera-por-primera-vez-los-60-fps-en-una-escena-con-luc-a-y-el-port-m-s-avanza": {
+   "hash": "a1b5ef35ff1825a2",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-unofficial-port-of-gta-vi-delivered-12-fps-on-pc-with-ryzen-5-4500-and-rx-6600": {
+   "hash": "e46ed7e3e6a47233",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "An unofficial GTA VI port reportedly ran at 12 FPS on a Ryzen 5 4500 and RX 6600.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-github-briefly-promoted-anyps5-around-the-gta-6-launch-and-deleted-the-praise-after-backla": {
+   "hash": "0803149eee7fb7bb",
+   "topic": "Security",
+   "importance": 1,
+   "weight": 6,
+   "summary": "GitHub briefly praised AnyPS5 around the GTA 6 launch, then deleted the praise after backlash.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.social-a-full-gta-6-dump-for-ps5-has-leaked-user-sventek-posted-build-ppsa38500-with-decrypted-eb": {
+   "hash": "6d31ba6e54458835",
+   "topic": "Leak",
+   "importance": null,
+   "weight": 22,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-bsky.app-techradar-tech-gta-6-multiplayer-is-reportedly-working-somehow-in-unofficial-pc-port-https": {
+   "hash": "e0f23b8cfa817bdd",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 16,
+   "lead": "2026-11-28-news.google.com-gta-6-multiplayer-is-reportedly-working-somehow-in-unofficial-pc-port",
+   "summary": "GTA 6 multiplayer is reportedly working in an unofficial PC port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-port-achieves-multiplayer-gameplay-before-gta-6-online": {
+   "hash": "905c48357e081d29",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-microsoft-gta-6-pc-github-gta6-microsoft-news": {
+   "hash": "ff601b1e9e861179",
+   "topic": "Legal",
+   "importance": 4,
+   "weight": 44,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-the-unofficial-port-now-has-features-the-official-game-doesnt-video-shows-fudged-gta-6-mul": {
+   "hash": "a81414d6bb1997ce",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-28-news.google.com-gta-6-multiplayer-is-reportedly-working-somehow-in-unofficial-pc-port",
+   "summary": "A video shows unofficial-port multiplayer with voice chat running at 30fps.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-leak-l-st-wettrennen-mit-rockstar-games-aus-und-k-nnte-auswirkungen-auf-pc-release-h": {
+   "hash": "b7807a35e4b106dc",
+   "topic": "Leak",
+   "importance": 3,
+   "weight": 22,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-is-worth-the-wait-this-is-next-level-gaming": {
+   "hash": "a3de99ad5cbfdfab",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-price-leak-eases-fan-concerns": {
+   "hash": "1498ba803a6f29cc",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "TechJuice says a GTA 6 price leak eased fan concerns.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-viral-gta-6-truck-clip-revives-the-theory-that-rockstar-crashes-traffic-on-purpose": {
+   "hash": "e21a42587bf30beb",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A viral GTA 6 truck clip revives a theory that Rockstar deliberately crashes traffic.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-the-unofficial-port-of-gta-vi-on-pc-showed-up-to-53-fps-with-frame-generation-at-rx-7900-x": {
+   "hash": "6508453da398ac5f",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "An unofficial PC port reportedly reached up to 53 FPS with frame generation on an RX 7900 XTX.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-leakers-clash-about-speculated-ps6-and-xbox-project-helix-performance": {
+   "hash": "1d90e0457ae78faf",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Leakers disagree over rumored PS6 and Xbox Project Helix performance.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-is-already-running-on-pc-and-apple-silicon-macs-through-unofficial-ports": {
+   "hash": "43bb548144348f63",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": "Unofficial ports are reportedly running GTA 6 on PC and Apple Silicon Macs.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-github-promotes-anyps5-after-removing-gta-6-pc-projects": {
+   "hash": "7aa7788ce50e52d1",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 42,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-fake-gta-vi-pc-ports-found-on-github-scammers-are-spreading-malware-instead-of-the-game-gt": {
+   "hash": "f84b3d6c9be6678a",
+   "topic": "Security",
+   "importance": 3,
+   "weight": 20,
+   "lead": "2026-11-27-news.google.com-fake-gta-vi-pc-ports-found-on-github-scammers-are-spreading-malware-instead-of-the-game",
+   "summary": "Fake GTA VI PC ports on GitHub reportedly spread malware.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-fake-gta-vi-pc-ports-found-on-github-scammers-are-spreading-malware-instead-of-the-game": {
+   "hash": "c696452f7272f7a6",
+   "topic": "Security",
+   "importance": 3,
+   "weight": 44,
+   "similar": 1,
+   "summary": "Fake GTA VI PC ports on GitHub are reportedly spreading malware.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-auf-pc-mit-multiplayer-ein-privater-build-zeigt-mehrere-spieler-und-synchronisierte-": {
+   "hash": "e300f0c593711340",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": "A private build reportedly shows multiple players and synchronized vehicles.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-fake-gta-6-on-pc": {
+   "hash": "9c114cc0c364d7dc",
+   "topic": "Security",
+   "importance": 2,
+   "weight": 26,
+   "summary": "The headline reports a fake GTA 6 PC version.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-teen-behind-project-leonida-says-gta-6-pc-effort-is-not-dead": {
+   "hash": "37d9fd4a3aae9c58",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 40,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-rockstar-co-studio-head-expects-some-gta-6-players-to-reject-its-new-systems": {
+   "hash": "a4668f89780b3e78",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-rockstar-owns-5-of-the-top-25-games-gta-vi-at-no-1": {
+   "hash": "6b2088017f000fc4",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Rockstar reportedly owns five of the top 25 games, with GTA VI at number one.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-github-deletes-gta-6-post-celebrating-ps5-emulator-growth": {
+   "hash": "1a527de8828369ed",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 52,
+   "similar": 2,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-github-cheers-a-gta-6-linked-ps5-emulator-then-hits-delete-kotaku-reports": {
+   "hash": "18423f3de92269c3",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 42,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-rockstar-addresses-gta-6-leaks-as-developer-frustration-mounts": {
+   "hash": "43c13964ffe027a1",
+   "topic": "Leak",
+   "importance": 2,
+   "weight": 18,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-streamer-brasileiro-demonstra-launcher-de-gta-6-para-pc-enquanto-ports-n-o-oficiais-avan-a": {
+   "hash": "2199dea9ca18a28b",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-modders-test-multiplayer-with-vehicle-syncing-proximity-chat": {
+   "hash": "2dc5881bc9000f63",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-multiplayer-reportedly-running-on-pc-as-unofficial-ports-near-completion-there-are-a": {
+   "hash": "cb67349687601459",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 16,
+   "lead": "2026-11-27-tech.yahoo.com-gta-6-multiplayer-reportedly-running-on-pc-as-unofficial-ports-near-completion",
+   "summary": "GTA 6 multiplayer is reportedly running on PC as unofficial ports near completion.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6s-pc-port-by-cgbj-hit-a-stable-25-fps-and-91-5-completion-it-lets-you-play-80-of-the-": {
+   "hash": "28942225590f4a7e",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-multiplayer-reportedly-running-on-pc-as-unofficial-ports-near-completion-www-gamesra": {
+   "hash": "17a9a2fe0c26b822",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 40,
+   "lead": "2026-11-27-tech.yahoo.com-gta-6-multiplayer-reportedly-running-on-pc-as-unofficial-ports-near-completion",
+   "summary": "A Bluesky post says GTA VI multiplayer is reportedly running on PC as unofficial ports near completion.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-despite-take-two-takedown-vibecoding-teen-behind-nuked-gta-6-pc-port-project-leonida-vows-": {
+   "hash": "a51d23db0ab9c83d",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 44,
+   "lead": "2026-11-27-news.google.com-teen-behind-project-leonida-says-gta-6-pc-effort-is-not-dead",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-fraudsters-are-spreading-viruses-disguised-as-gta-vi-pc-ports-on-github": {
+   "hash": "1047e0242bcc4ee1",
+   "topic": "Security",
+   "importance": 3,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-i-also-mirrored-some-gta-6-pc-port-projects-to-the-onion-git-dot-dkforestseeaaq2dqz2uflmls": {
+   "hash": "aa685beed525256f",
+   "topic": "Port",
+   "importance": null,
+   "weight": 26,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-news.google.com-githubs-deleted-gta-6-post-raises-questions-about-its-stance-on-game-emulation": {
+   "hash": "d48326b734573359",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 42,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-legal-risks-of-moving-console-games-to-pc-gta-6-emulation-debate-when-a-highly-anticipated": {
+   "hash": "dd3c3061a97e88bd",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A Bluesky post discusses legal risks of moving console games to PC in a GTA VI emulation debate.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-eurogamer.net-rockstar-boss-so-grateful-to-have-kept-gta-6s-big-prologue-twist-a-secret-and-reveals-tom-": {
+   "hash": "aa56c8d5ef81a4a7",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Eurogamer reports Rockstar's boss is grateful a major prologue twist stayed secret and says Tomás' story could have differed.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-github-feiert-anyps5-projekt-auf-x-und-l-scht-den-heiklen-post-blitzschnell-wieder-w": {
+   "hash": "0bedf956143559c8",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 34,
+   "summary": "Bluesky says GitHub celebrated the AnyPS5 project on X, then quickly deleted the post.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-msn.com-gta-6-pc-port-makes-significant-progress-in-just-days": {
+   "hash": "ad4bf8f0216451a5",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 24,
+   "lead": "2026-11-27-news.google.com-gta-6-pc-port-makes-major-progress-in-just-days",
+   "summary": "Skoar! on MSN says the GTA 6 PC port made significant progress in just days.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-does-changing-where-games-run-cross-a-legal-line-microsoft-owned-github-ask-in-now-deleted": {
+   "hash": "f0ffe5248c39279b",
+   "topic": "Community",
+   "importance": 2,
+   "weight": 0,
+   "lead": "2026-11-27-news.google.com-github-deletes-gta-6-post-celebrating-ps5-emulator-growth",
+   "summary": "Rock Paper Shotgun reports GitHub asked whether changing where games run crosses a legal line in a deleted post about a PS5 emulator.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-unofficial-pc-port-makes-major-progress-www-heise-de-en-news-gta-posted-into-heise-o": {
+   "hash": "de12f4eea7578d66",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 16,
+   "lead": "2026-11-27-news.google.com-gta-6-pc-port-makes-major-progress-in-just-days",
+   "summary": "Bluesky says an unofficial GTA VI PC port has made major progress.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-github-deletes-post-celebrating-gta-6-ps5-emulator": {
+   "hash": "95d13384ef1228b4",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 32,
+   "lead": "2026-11-28-news.google.com-github-deletes-x-post-linking-gta-6-to-anyps5-emulator-push",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-cyberleek-pushes-gta-6-github-windows-run-rockstar-moves-in": {
+   "hash": "aac8557920138e3b",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 42,
+   "summary": "Cyberleek promotes running GTA 6 on Windows through GitHub, and Rockstar responds.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-running-on-pc-at-4k-120-fps-labeled-a-fake-as-modders-rush-to-improve-performance": {
+   "hash": "61c2f2e5c06e07ab",
+   "topic": "Security",
+   "importance": 2,
+   "weight": 26,
+   "summary": "PC Guide says a GTA 6 video claiming 4K at 120 FPS was labeled fake as modders worked on performance.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-the-cyberleek-executable-finally-dropped-and-gta-6-still-is-not-playable-on-pc-https-daily": {
+   "hash": "e1641784e481c724",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "Bluesky says the Cyberleek executable was released, but GTA 6 still is not playable on PC.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-viral-video-reignites-old-rockstar-theory": {
+   "hash": "c774fff8c33156b4",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-fan-ports-climb-to-20-fps-on-pc-still-rough-around-the-edges-the-race-to-get-gta-6-w": {
+   "hash": "edabd8e287e251d4",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 32,
+   "similar": 1,
+   "summary": "A Bluesky post says fan ports reached 20 FPS on PC and remain rough.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-port-shows-gameplay-at-up-to-23-fps-with-ai-coding": {
+   "hash": "f1d3d1efd7443b06",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "Sam Lover says a GTA 6 PC port shows gameplay at up to 23 FPS using AI coding.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-msn.com-rockstar-explains-why-gta-6-is-missing-one-of-the-series-most-iconic-weapons": {
+   "hash": "fc9e383880444ecf",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-rockstar-north-boss-knew-some-gta-6-players-would-reject-new-systems-like-criminal-profile": {
+   "hash": "becdd35a07585041",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Rockstar North’s boss says some players may reject criminal profiles but can still play as before.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-ai-ports-takedowns-and-take-two-stock": {
+   "hash": "9ec02da694feafc7",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 22,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-grand-theft-auto-vi-can-hit-stable-40-fps-on-playstation-5-with-unlocked-framerate-mod-yet": {
+   "hash": "847cd2ca03641611",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "An unlocked-framerate mod reportedly reaches stable 40 FPS on PlayStation 5, with high temperatures risking system damage.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-multiplayer-no-pc-antes-dos-videogames-enquanto-os-projetos-de-ports-nativos-pra-com": {
+   "hash": "1a8ff99fbae4b20e",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-unofficial-gta-6-pc-build-shows-multiplayer-features-developer-reports-25-30-fps": {
+   "hash": "715a0220fa895149",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-rockstarintel.com-working-gta-vi-online-multiplayer-mod-even-includes-proximity-chat": {
+   "hash": "5809ef8d545ff42e",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-port-gets-working-multiplayer-but-the-4k-120-fps-ai-claims-are-fake": {
+   "hash": "e0fb988a08233834",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-unofficial-gta-6-pc-port-shows-multiplayer-and-proximity-voice-chat-at-25-30-fps": {
+   "hash": "41d2b035e5fe211c",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-27-news.google.com-gta-6-gets-unofficial-co-op-mode-with-proximity-voice-chat",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-ou-tiens-sur-les-discord-o-des-gosses-essaient-de-vibecoder-un-port-pc-de-gta-6-il-y-a-des": {
+   "hash": "11eb93a35764928f",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-unofficial-pc-port-now-has-multiplayer-running-at-up-to-30-fps": {
+   "hash": "eaaa3e825833ebaa",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-28-news.google.com-the-race-to-create-unofficial-gta-6-pc-ports-vibe-coding-60-fps-multiplayer-and-torrents",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-take-two-l-sst-tausende-code-archive-zur-pc-recomp-von-gta-6-l-schen-doch-der-erfolg-schei": {
+   "hash": "ed5a90017c221c1b",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 46,
+   "summary": "A Bluesky headline says thousands of GTA 6 PC recompilation code archives were removed, with limited apparent success.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-cybercriminals-are-taking-advantage-of-community-efforts-to-create-a-gta-vi-pc-port-by-cre": {
+   "hash": "db85e316cb4e8ea4",
+   "topic": "Security",
+   "importance": 3,
+   "weight": 30,
+   "summary": "The Bluesky headline says cybercriminals are exploiting GTA VI PC port efforts with GitHub repositories.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-black-friday-deals-2026-best-gta-6-gta-5-and-gta-trilogy-discounts-on-ps5-xbox-pc-and-": {
+   "hash": "b5ff8d4353ce4eb3",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Benzinga lists Black Friday discounts for GTA 6, GTA 5 and GTA Trilogy across several platforms.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-the-unofficial-gta-vi-pc-port-already-has-a-multiplayer-mod": {
+   "hash": "d5f966ccce23e775",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 44,
+   "similar": 2,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.cl-gta-6-tiene-su-primer-port-para-pc-disponible-para-descargar-https-www-tarreo-com-pc-gta-6": {
+   "hash": "0f0d83def971045b",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Mastodon headline says the first GTA 6 PC port is available.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-an-unofficial-gta-6-pc-build-now-has-online-multiplayer-with-footage-showing-two-players-s": {
+   "hash": "7fc4e8d2e412cafd",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": "A Bluesky post says an unofficial GTA 6 PC build has online multiplayer, with footage of two players sharing a game instance.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-take-two-has-had-thousands-of-gta-6-pc-recompilation-repositories-taken-down-but-the-impac": {
+   "hash": "6f8df8fc9c5a740c",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-27-news.google.com-gta-6-thousands-of-recomp-repositories-taken-down",
+   "summary": "A Bluesky headline says Take-Two removed thousands of GTA 6 PC recompilation repositories, with limited impact.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-thousands-of-recomp-repositories-taken-down": {
+   "hash": "52a411ef13a685a5",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 64,
+   "similar": 2,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-take-twos-takedown-hit-3-007-pc-port-repos-but-project-leonida-lives-on-through-forks-why-": {
+   "hash": "ccbb06f16fffa5db",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 38,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-github-anyps5-and-gta-6-post-deleted-after-criticism": {
+   "hash": "8885e87ed6d3eced",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 32,
+   "lead": "2026-11-28-news.google.com-microsoft-owned-github-deletes-gta-6-pc-porting-post-about-anyps5",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.gamedev.place-i-gotta-say-im-pretty-impressed-with-my-xbox-series-x-i-got-this-thing-at-launch-and-its-p": {
+   "hash": "01215ee594fa3fd2",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "The poster says their Xbox Series X is playing GTA VI.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-auf-github-wird-die-app-anyps5-hochgelobt-unterst-tzer-des-projekts-hoffen-dass-sich-gta-6": {
+   "hash": "bef2417c9310c0e7",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 14,
+   "summary": "The Bluesky headline says AnyPS5 supporters hope it may run GTA 6 on PC in the future.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-recompilation-brings-unofficial-pc-builds-into-focus": {
+   "hash": "a8816e8d6a5f1943",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-first-unofficial-gta-vi-port-available-for-download-on-pc": {
+   "hash": "1839cb3266fb2e41",
+   "topic": "Official",
+   "importance": null,
+   "weight": 34,
+   "similar": 2,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-news.google.com-grand-theft-auto-vi-modded-multiplayer-runs-at-25-to-30-fps-on-the-unofficial-pc-port-with": {
+   "hash": "37381e6889a8f4ea",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "Wccftech reports modded multiplayer on the unofficial PC port runs at 25 to 30 FPS.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-msn.com-can-your-pc-run-gta-vi-the-minimum-ram-gpu-and-cpu-requirements-to-expect": {
+   "hash": "4140e5acf6650b7e",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "ZDNET asks what minimum RAM, GPU, and CPU requirements to expect for running GTA VI on PC.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-on-pc-gta-6-is-now-running-at-more-than-30-fps-in-some-scenes-for-the-community-the-port-i": {
+   "hash": "ffdd41733b7bccba",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Bluesky post says GTA 6 runs above 30 FPS in some PC scenes and calls the port a community race.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-enthusiasts-get-gta-vi-running-on-pc-ahead-of-official-pc-release": {
+   "hash": "a4af42024436dc7b",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": "Kursiv Media reports enthusiasts got GTA VI running on PC ahead of its official PC release.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-unofficial-pc-port-makes-major-progress": {
+   "hash": "018c50bc18bed940",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-27-news.google.com-gta-6-pc-port-makes-major-progress-in-just-days",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-modders-add-multiplayer-to-unofficial-gta-vi-pc-port": {
+   "hash": "d276bbea7b278ba6",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-27-news.google.com-modders-create-multiplayer-mode-for-grand-theft-auto-6-in-an-unofficial-pc-port-allowing-u",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-github-deleted-a-post-celebrating-a-ps5-emulators-success-which-coincided-with-the-gta-6-l": {
+   "hash": "62f2a879b56116a9",
+   "topic": "Takedown",
+   "importance": 2,
+   "weight": 12,
+   "lead": "2026-11-27-news.google.com-github-deletes-gta-6-post-celebrating-ps5-emulator-growth",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-on-pc-before-rockstar-what-gamers-should-know": {
+   "hash": "7c23f55d3ef991d6",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 22,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-btw-i-dont-really-believe-there-is-a-60fps-vibe-coded-port-of-gta-vi-out-on-pc-that-sounds": {
+   "hash": "a9de5896a858cd1a",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 14,
+   "summary": "A Bluesky post doubts that a 60 FPS, vibe-coded GTA VI PC port exists.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-el-balad.com-cyberleek-triggers-gta-vi-pc-port-fears-with-exe-release": {
+   "hash": "bcc8510cc0b06c67",
+   "topic": "Leak",
+   "importance": null,
+   "weight": 30,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-bsky.app-gta-6-inoffizieller-pc-port-macht-gro-e-fortschritte-auf-dem-pc-l-uft-gta-6-nun-teilweise-": {
+   "hash": "09927deab1fe93ce",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-tbreak.com-rockstar-might-bring-gta-6-to-pc-sooner-than-we-think-according-to-former-dev": {
+   "hash": "1ca5e98cbcfe9238",
+   "topic": "Official",
+   "importance": 3,
+   "weight": 24,
+   "summary": "Tbreak says a former developer thinks Rockstar might bring GTA 6 to PC sooner than expected.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-rockstar-developers-detail-the-gta-vi-features-that-got-cut": {
+   "hash": "6120628c66862450",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Hypebeast reports Rockstar developers detailed features cut from GTA VI.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-mastodon.social-la-inteligencia-artificial-encarece-ps5-xbox-y-switch-2-sony-pone-fecha-al-fin-de-los-nuev": {
+   "hash": "0359a3095adaf299",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "A headline says AI is making PS5, Xbox, and Switch 2 more expensive, Sony set an end date for new disc games, and GTA VI.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-github-praised-developers-running-gta-6-on-pc-the-post-had-to-be-deleted": {
+   "hash": "c1afcf778afe7ec1",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 42,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-github-ps5-pc-anyps5-gta-6-pc-gadget-gate-https-www-playing-games-com-1134686-xb": {
+   "hash": "7c0d395221b365fe",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-pc-recompilation-leonida-dipadamkan-oleh-rockstar-games-https-jagatplay-com-2026-11-": {
+   "hash": "1c10319a08a8d3ec",
+   "topic": "Takedown",
+   "importance": 3,
+   "weight": 34,
+   "summary": "Bluesky says Rockstar Games deleted a GTA 6 PC recompilation project for Leonida.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-pc-port-fan-builds-hit-20-fps-but-heres-the-catch-earningonline-tech-en-gta-6-pc-gta": {
+   "hash": "0a28ba5f9d326634",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Bluesky post says fan builds hit 20 FPS.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-nearly-had-its-biggest-twist-spoiled-and-rockstar-was-praying-it-wouldnt": {
+   "hash": "1406760d803a325d",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Beebom says Rockstar was hoping GTA 6’s biggest twist would not be spoiled.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-per-esplorare-leonida-in-gta-vi-non-serve-necessariamente-una-console-di-ultima-generazion": {
+   "hash": "b65813cf3c24de23",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "The headline says Xbox streaming can let people explore Leonida in GTA VI without a latest-generation console.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-sportskeeda.com-make-no-mistakes-gta-6-pc-port-vibe-coding-prompt-from-modder-hyphennn-goes-viral-as-commu": {
+   "hash": "fe4c8af72a6c4efe",
+   "topic": "Port",
+   "importance": 2,
+   "weight": 22,
+   "summary": "A modder’s PC port prompt goes viral as the community claims locked 60 FPS.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-seeing-that-the-community-pc-port-of-gta-6-already-has-rudimentary-online-has-me-in-stitch": {
+   "hash": "ce4a24a0002226d4",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-chainsaws-would-have-been-too-much-even-for-gta-6-as-rockstar-explains-why-some-extra-viol": {
+   "hash": "3d97477ba330899f",
+   "topic": "Official",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Rockstar explains why some extra violent weapons are missing from GTA 6.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-xbox-series-x-is-missing-a-gta-6-upgrade-that-the-cheaper-series-s-already-has": {
+   "hash": "a9dd19f1f3a4462d",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-unofficial-gta-6-pc-ports-render-graphics-despite-take-two-takedowns": {
+   "hash": "c32a3f749eb0f2f3",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 62,
+   "similar": 5,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-vi-build-testing-on-core-i7-14700k-and-rtx-5080-showed-60-fps": {
+   "hash": "13b83a5a9dda30b1",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-trending-rockstar-squashes-leonida-the-biggest-gta-6-pc-recompilation-effort-https-usftb-b": {
+   "hash": "ed2bb11ff34212b1",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 52,
+   "similar": 1,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-unofficial-gta-6-pc-ports-reach-20-fps-despite-take-two-takedowns": {
+   "hash": "83b1001d032deb88",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-27-news.google.com-unofficial-gta-6-pc-ports-render-graphics-despite-take-two-takedowns",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-cyberleek-has-reportedly-made-good-on-their-promise-and-released-the-executable-file-for-t": {
+   "hash": "2a4accb8a7436654",
+   "topic": "Leak",
+   "importance": 4,
+   "weight": 34,
+   "summary": "Cyberleek reportedly followed through on a promise involving the leaked Xbox build.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-rockstar-squashes-leonida-the-biggest-gta-6-pc-recompilation-effort-just-days-after-its-in": {
+   "hash": "a321668a341ae319",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-27-bsky.app-trending-rockstar-squashes-leonida-the-biggest-gta-6-pc-recompilation-effort-https-usftb-b",
+   "summary": "The headline says Rockstar stopped Leonida, a GTA 6 PC recompilation effort.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-the-fan-port-of-gta-vi-for-pc-was-overclocked-to-22-fps-on-radeon-rx-9070-xt": {
+   "hash": "82841a0d761d0689",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-the-emulated-pc-version-of-gta-6-is-not-only-running-but-modders-got-multiplayer-working-t": {
+   "hash": "dbefe19e2e1e9e07",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Bluesky post says the emulated PC version runs and modders got multiplayer working.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-trending-gta-6-fan-ports-climb-to-20-fps-on-pc-still-rough-around-the-edges": {
+   "hash": "cbb28c8594495a84",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 16,
+   "lead": "2026-11-27-bsky.app-gta-6-fan-ports-climb-to-20-fps-on-pc-still-rough-around-the-edges-the-race-to-get-gta-6-w",
+   "summary": "Bluesky says GTA 6 fan ports have reached 20 FPS on PC but remain rough.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-as-the-inevitable-vibe-coded-pc-port-of-gta-vi-draws-nearer-im-wondering-if-take-two-will-": {
+   "hash": "52a715b792191c45",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-recompilation-runs-on-windows-at-around-20-fps-in-new-clip": {
+   "hash": "b4b6c95e8dd0d157",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-unofficial-pc-ports-advance-despite-github-takedowns": {
+   "hash": "72796120a3a51e1e",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 44,
+   "lead": "2026-11-27-news.google.com-unofficial-gta-6-pc-ports-render-graphics-despite-take-two-takedowns",
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-race-intensifies-as-30-community-projects-compete-one-reaches-91-3-completion": {
+   "hash": "01a8b92ecdd8f7c6",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-msn.com-gta-6-multiplayer-is-reportedly-working-somehow-at-30fps-in-unofficial-pc-port": {
+   "hash": "735e2d10da4b1e2a",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-28-news.google.com-gta-6-multiplayer-is-reportedly-working-somehow-in-unofficial-pc-port",
+   "summary": "GTA 6 multiplayer is reportedly running at 30 frames per second in an unofficial PC port.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-the-funny-thing-about-the-gta-6-situation-is-that-by-the-time-people-actually-finish-downl": {
+   "hash": "690cf766a252f22e",
+   "topic": "Leak",
+   "importance": null,
+   "weight": 22,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-news.google.com-viral-claim-that-ai-agents-patched-a-gta-6-pc-port-remains-unverified-spectacle": {
+   "hash": "6a114f2da1c02fd9",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-hackers-humiliate-rockstar-as-ai-modders-get-game-running-on-pc-just-days-after-laun": {
+   "hash": "f7f31c1b4ec3489b",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "The headline claims AI modders got GTA 6 running on PC days after launch.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-qu-tasa-de-fps-busca-gta-6-en-ps5-y-xbox-rockstargames-taketwo-leonida-vicecity-gta6quiz-t": {
+   "hash": "e290af1bf1378cbf",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-microsoft-which-owns-a-platform-that-actually-runs-gta-vi-xbox-also-owns-a-community-where": {
+   "hash": "79798b3202cff0b5",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-tech.yahoo.com-gta-6-multiplayer-reportedly-running-on-pc-as-unofficial-ports-near-completion": {
+   "hash": "a16adcb53055d5a5",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 68,
+   "similar": 2,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-enthusiasts-reported-achieving-4k-and-120-fps-in-the-gta-6-port-using-claude": {
+   "hash": "f9f7fc89fd4867be",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "GameGPU reports enthusiasts claim a GTA 6 port achieved 4K and 120 FPS using Claude.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-github-deleted-a-post-about-the-unofficial-gta-6-pc-port-gaining-traction-the-anyps5-proje": {
+   "hash": "65c0ed26f61ccf12",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 46,
+   "summary": "The headline says GitHub deleted a post about an unofficial GTA 6 PC port gaining traction.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-en.softonic.com-gta-6s-unofficial-pc-multiplayer-build-surfaces-at-25-30-fps": {
+   "hash": "863e80d67fcfdf64",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 24,
+   "lead": "2026-11-28-news.google.com-the-race-to-create-unofficial-gta-6-pc-ports-vibe-coding-60-fps-multiplayer-and-torrents",
+   "summary": "An unofficial GTA 6 PC multiplayer build reportedly runs at 25–30 FPS.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-3-days-after-the-exe-leak-and-they-got-gta-6-running-on-pc-at-10-15fps-its-also-been-dumpe": {
+   "hash": "815bde532c93198b",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 50,
+   "summary": "A Bluesky post claims GTA 6 runs on PC at 10–15fps and was dumped on PS5.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-graphics-settings-leak-4-consoles-0-confirmed": {
+   "hash": "fc1d38dd98792499",
+   "topic": "Leak",
+   "importance": 2,
+   "weight": 18,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-vient-de-sortir-sur-ps5-et-xbox-series-sans-aucune-date-officielle-sur-pc-et-la-situ": {
+   "hash": "f69b30b1f68c31ee",
+   "topic": "Official",
+   "importance": 3,
+   "weight": 16,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-techjuice.pk-rockstar-reveals-gta-6-cut-features-from-tennis-to-cinema-visits": {
+   "hash": "f5a3219b2f9492f4",
+   "topic": "Game",
+   "importance": 2,
+   "weight": 0,
+   "summary": "TechJuice says Rockstar revealed cut features including tennis and cinema visits.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-these-gta-recomps-are-getting-insane-theyve-successfully-gotten-gta-6-running-at-a-stable-": {
+   "hash": "ee062587f5314653",
+   "topic": "Port",
+   "importance": 5,
+   "weight": 50,
+   "summary": "Bluesky users claim recomps run GTA 6 at a stable 60-plus fps on PC.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-release-produces-rash-of-bricked-xbox-consoles-joining-failing-ps5s": {
+   "hash": "92a8404c5e7c0a4c",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Notebookcheck reports GTA 6’s release has bricked Xbox consoles, alongside failing PS5s.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-i-wonder-if-gta-6-is-what-will-get-ai-to-be-more-regulated-the-amount-of-progress-on-getti": {
+   "hash": "553e5154259e503d",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-claude-generate-me-gta-6-pc-port-make-no-mistakes": {
+   "hash": "d40ddd8be59651e7",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-neowin.net-fake-gta-vi-for-pc-ports-are-infecting-victims-with-clickfix-malware-on-github": {
+   "hash": "30429cbd41eeae32",
+   "topic": "Security",
+   "importance": 3,
+   "weight": 38,
+   "summary": "Neowin reports fake GTA VI PC ports on GitHub infecting users with ClickFix malware.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-that-same-week-github-disabled-3-007-repositories-of-an-unofficial-gta-6-pc-port-after-a-c": {
+   "hash": "00ca5ac4d6e4e519",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 36,
+   "lead": "2026-11-28-news.google.com-rockstar-takedown-wipes-3-007-github-repos-of-unofficial-gta-6-pc-port",
+   "summary": "A Bluesky post says GitHub disabled 3,007 unofficial GTA 6 PC port repositories after a copyright takedown notice.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-microsoft-owned-github-celebrated-a-ps5-emulator-on-x-during-gta-6s-launch-week-then-delet": {
+   "hash": "58a4544a8009c876",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "A Bluesky post says GitHub celebrated a PS5 emulator during GTA 6 launch week, then deleted the post.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-microsoft-owned-github-spotlighted-a-ps5-to-pc-translation-layer-amid-gta-6-dmca-strikes-t": {
+   "hash": "5461e5eb32cf1bc2",
+   "topic": "Takedown",
+   "importance": 4,
+   "weight": 46,
+   "summary": "GitHub deleted a post spotlighting a PS5-to-PC translation layer amid GTA 6 DMCA strikes.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-tweaktown.com-gta-6-pc-port-now-has-multiplayer-running-at-30fps": {
+   "hash": "e950faea129f71ac",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-gta-6-pc-port-creepypasta-when": {
+   "hash": "2d3a305f6bf3093a",
+   "topic": "Community",
+   "importance": 1,
+   "weight": 0,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-the-unofficial-gta-6-pc-port-cgbj-posted-a-windows-launcher-on-26-november-and-its-github-": {
+   "hash": "d674f16de68c938a",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 34,
+   "summary": "Make Tech Easier says CGBJ posted a Windows launcher, and its repository now returns 404 for unknown reasons.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-tennis-was-planned-for-gta-6-and-cut-two-rockstar-north-developers-told-pc-games-while-cra": {
+   "hash": "c7d870d9ebe1cc91",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "lead": "2026-11-28-msn.com-gta-6-cut-tennis-crafting-and-home-decorating-rockstar-says",
+   "summary": "Two Rockstar North developers told PC Games that tennis was planned but cut, while several other activities were considered and rejected.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-on-xbox-series-s-how-well-it-actually-runs": {
+   "hash": "05a9bf32bb6cc01b",
+   "topic": "Game",
+   "importance": 1,
+   "weight": 0,
+   "summary": "Mashable examines how well GTA 6 runs on Xbox Series S.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-hey-if-you-play-any-fucking-ai-generated-port-or-recomp-or-anything-you-are-a-bad-person-t": {
+   "hash": "d9dbc98c29ac8d15",
+   "topic": "Port",
+   "importance": null,
+   "weight": 26,
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-bsky.app-no-pc-gta-6-modders-said-hold-my-beer-the-game-linked-team-covered-how-a-leaked-xbox-build": {
+   "hash": "5bd08977f512722e",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "Modders claim a leaked Xbox build was recompiled for PC.",
+   "by": "Pollinations, openai/gpt-oss-20b"
+  },
+  "2026-11-27-news.google.com-unofficial-gta-vi-pc-port-hits-60-fps": {
+   "hash": "a7bbd27765bd2482",
+   "topic": "Port",
+   "importance": 4,
+   "weight": 46,
+   "summary": "An unofficial GTA VI PC port reportedly reaches 60 FPS.",
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-news.google.com-gta-6-pc-ports-via-ai-vibe-coding-spark-legal-crackdown": {
+   "hash": "351ca1ddcfeea17f",
+   "topic": "Legal",
+   "importance": 3,
+   "weight": 40,
+   "summary": null,
+   "by": "Pollinations, gpt-6-luna-classic"
+  },
+  "2026-11-27-bsky.app-a-fan-made-gta-6-port-runs-on-windows-at-about-19-to-23-fps-dropping-near-10-fps-in-town-w": {
+   "hash": "1c63d2ba68819612",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": null,
+   "by": "Pollinations, openai/gpt-oss-20b"
+  },
+  "2026-11-27-news.google.com-cyberleek-publishes-209-gb-of-the-xbox-build-of-gta-6-without-the-executable": {
+   "hash": "975bec288d599236",
+   "topic": "Leak",
+   "importance": 3,
+   "weight": 30,
+   "summary": null,
+   "by": "Pollinations, gpt-oss-20b"
+  },
+  "2026-11-27-dsogaming.com-first-unofficial-gta-6-pc-port-available-for-download": {
+   "hash": "84aa04e3eafd5ff5",
+   "topic": "Official",
+   "importance": null,
+   "weight": 14,
+   "lead": "2026-11-27-news.google.com-first-unofficial-gta-vi-port-available-for-download-on-pc",
+   "summary": null,
+   "by": null
+  },
+  "2026-11-27-bsky.app-gta-6-github-empresa-da-microsoft-faz-post-celebrando-ferramenta-que-reescreve-jogos-de-ps": {
+   "hash": "ccc13aaf48f86327",
+   "topic": "Port",
+   "importance": 3,
+   "weight": 26,
+   "summary": "GTA 6 GitHub, Microsoft company posts celebrating tool that rewrites PS5 games to PC",
+   "by": "Pollinations, gpt-oss-20b"
+  }
+ },
+ "projects": {
+  "victory-lap": {
+   "hash": "9e76c33da7fcc874",
+   "count": 15,
+   "summary": "VIctory-lap's recent commits mention thread wake behavior, processor-load diagnostics, address hashing, frame-length tuning, and a boat frame-rate measurement.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T05:02:07.244Z"
+  },
+  "project-americas": {
+   "hash": "ca47bacb22e3633f",
+   "count": 15,
+   "summary": "Project-Americas's recent commits mention GPU pipeline synchronization, dispatch timing, split-mode processing, frame logging, and prebuild memory use.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T05:31:57.913Z"
+  },
+  "xvalkyrie": {
+   "hash": "ac981c3c0ee962a5",
+   "count": 15,
+   "summary": "XValkyrie's recent commits and pull requests mention graphics backend selection, Vulkan changes, runtime DLL organization, device association, and build updates.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T05:31:57.913Z"
+  },
+  "i95-gta6-pc-launcher": {
+   "hash": "603199efd4ff6d13",
+   "count": 15,
+   "summary": "i95-GTA6-PC-Launcher's recent commits mention tracker rankings, upstream updates, fork analysis, runtime retagging, and site badge changes.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T05:31:57.913Z"
+  },
+  "project-vi": {
+   "hash": "f7203240ffb57db6",
+   "count": 15,
+   "summary": "Project VI's recent commits mention a GPU performance panel, frame-rate display, physical-page buffers, and documentation.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T04:01:59.895Z"
+  },
+  "tequesta": {
+   "hash": "76b556bb4666b944",
+   "count": 15,
+   "summary": "Tequesta's recent commits mention launcher updates, shader and pipeline preloading, DLSS detection, performance monitoring, and release packaging.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T04:01:59.895Z"
+  },
+  "victory-polaris": {
+   "hash": "5f8a4c05ec4fec15",
+   "count": 15,
+   "summary": "victory-polaris's recent commits and pull requests mention shader changes, D3D12 view and buffer tracking, bounded view storage, diagnostics, Vulkan compatibility, and GCN 3 support.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T04:31:49.977Z"
+  },
+  "victory-nvidia": {
+   "hash": "dbea6fc28ea3b7a4",
+   "count": 15,
+   "summary": "VIctory-NVIDIA's recent commits and pull requests mention README updates, merged branches, placed texture eviction, upload budgeting for 8 GB cards, and Clippy findings.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T04:31:49.977Z"
+  },
+  "leonida-continued": {
+   "hash": "c720f5d49d300760",
+   "count": 15,
+   "summary": "Leonida Continued's recent commits and pull requests mention safety fixes, tile argument guards, GLB inspection, shader LOD bias, CI tests, and Windows boot artifacts.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T04:01:59.895Z"
+  },
+  "el1xr": {
+   "hash": "5ee37c5b4b782e4d",
+   "count": 15,
+   "summary": "El1xr's recent commits and pull requests mention GPU, XG, and DSP runtime audits, host occlusion queries, BVH and descriptor fixes, reflection changes, and texture and shadow performance work.",
+   "by": "Pollinations, gpt-6-luna-classic",
+   "at": "2026-11-29T06:02:13.732Z"
+  }
+ }
+}

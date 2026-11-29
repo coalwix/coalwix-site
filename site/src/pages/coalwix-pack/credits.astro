@@ -1,0 +1,161 @@
+---
+// The credits come from content/pack-credits.md, a copy of the workspace's coalwix-pack-credits.md.
+// It's split into sections (##) and entries (###) so each entry stays together in the column layout.
+import raw from "../../content/pack-credits.md?raw"
+import Base from "../../layouts/Base.astro"
+
+const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+const NL = /\r?\n/
+/** The little markdown the credits use: bold, italics, links, and "-" lists. */
+function html(md: string) {
+  const inline = (t: string) =>
+    esc(t)
+      .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*([^*]+)\*/g, "<em>$1</em>")
+  let out = ""
+  let list = false
+  for (const line of md.split(NL)) {
+    const item = /^\s*-\s+(.*)/.exec(line)
+    if (item) {
+      if (!list) out += "<ul>"
+      list = true
+      out += `<li>${inline(item[1])}</li>`
+      continue
+    }
+    if (list) out += "</ul>"
+    list = false
+    if (line.trim()) out += `<p>${inline(line.trim())}</p>`
+  }
+  return list ? `${out}</ul>` : out
+}
+
+const sections = raw
+  .split(/^## /m)
+  .slice(1)
+  .map((block) => {
+    const [title, ...rest] = block.split(NL)
+    const [lead, ...entries] = rest.join("\n").split(/^### /m)
+    return {
+      title: title.trim(),
+      lead: html(lead),
+      entries: entries.map((e) => {
+        const [name, ...body] = e.split(NL)
+        return { name: name.trim(), body: html(body.join("\n")) }
+      }),
+    }
+  })
+---
+
+<Base
+  title="CoaLwiX Pack credits"
+  description="Credits for the Lua scripts, vehicle packs, constructs and collections inside the CoaLwiX Pack for Stand: Addict Script, Constructor, JinxScript, WiriScript and more."
+  image="/og-pack.jpg"
+  imageAlt="Preview tiles of the CoaLwiX Pack's collections"
+>
+  <div class="page">
+    <div class="bg" aria-hidden="true"><div class="tex-blueprint"></div></div>
+    <div class="wrap">
+      <a class="back" href="/coalwix-pack/">Back to the pack</a>
+      <h1>Credits</h1>
+      <p class="intro">
+        CoaLwiX couldn't have been made without these creators. Go give them a follow, a star, or a thank-you.
+      </p>
+      <div class="credits">
+        {sections.map((s) => (
+          <section>
+            <h2>{s.title}</h2>
+            {s.lead && <div class="lead" set:html={s.lead} />}
+            <div class="entries">
+              {s.entries.map((e) => (
+                <article>
+                  <h3>{e.name}</h3>
+                  <Fragment set:html={e.body} />
+                </article>
+              ))}
+            </div>
+          </section>
+        ))}
+      </div>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page {
+    position: relative;
+    padding-block: 8rem var(--space-5);
+    isolation: isolate;
+  }
+  .bg {
+    position: absolute;
+    inset: 0 0 30%;
+    z-index: -1;
+    mask: radial-gradient(70% 60% at 70% 20%, #000, transparent 80%);
+    opacity: 0.55;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  h1 {
+    font-size: var(--step-5);
+    text-shadow: var(--glow-violet);
+  }
+  .intro {
+    margin: var(--space-2) 0 var(--space-5);
+    font-size: var(--step-1);
+    color: var(--mist-dim);
+  }
+
+  /* Entries flow into columns, each one kept whole */
+  .entries {
+    columns: 3 18rem;
+    column-gap: var(--space-5);
+  }
+  .entries article {
+    break-inside: avoid;
+    padding-bottom: var(--space-2);
+  }
+  .lead {
+    columns: 3 18rem;
+    column-gap: var(--space-5);
+  }
+  .credits h2 {
+    margin: var(--space-5) 0 var(--space-3);
+    font-size: var(--step-3);
+    color: #dffaf8;
+    text-shadow: var(--glow-cyan);
+  }
+  .credits section:first-child h2 {
+    margin-top: 0;
+  }
+  .credits h3 {
+    margin: var(--space-2) 0 0.4rem;
+    font-size: var(--step-2);
+    color: var(--mist);
+  }
+  .credits :global(p) {
+    margin: 0.5rem 0 0.2rem;
+    color: var(--mist-dim);
+    font-size: var(--step--1);
+  }
+  .credits :global(p strong) {
+    color: var(--mist);
+    font-size: var(--step-0);
+  }
+  .credits :global(ul) {
+    margin: 0 0 0.5rem;
+    padding: 0;
+    list-style: none;
+  }
+  .credits :global(li) {
+    break-inside: avoid;
+    padding-block: 0.15rem;
+  }
+  .credits :global(li a) {
+    display: inline-block;
+    padding-block: 0.2rem;
+  }
+</style>

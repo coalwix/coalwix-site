@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url"
 import sitemap from "@astrojs/sitemap"
 import { defineConfig } from "astro/config"
 
-const site = process.env.SITE_URL ?? "https://coalwix-site.vercel.app"
+const site = process.env.SITE_URL ?? "https://coalwix.vercel.app"
 const mediaDir = fileURLToPath(new URL("../media/", import.meta.url))
 const types = { ".mp4": "video/mp4", ".webm": "video/webm", ".webp": "image/webp", ".avif": "image/avif", ".jpg": "image/jpeg", ".png": "image/png" }
 

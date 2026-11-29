@@ -1,0 +1,130 @@
+---
+/**
+ * The special download button. Adapted from "funny-rat-4" by Bodyhc on Uiverse (MIT): the laser sweep
+ * kept, recolored to cyan and violet.
+ *
+ * With `repo`, the visitor's browser asks GitHub for that repo's latest release and points the button at
+ * the first asset whose name matches `match`. `href` is the fallback if that fails, so the button always
+ * works. With `soon`, it's a disabled "Coming Soon" button.
+ */
+interface Props {
+  href?: string
+  repo?: string
+  /** Regular expression (as text) for the asset name. */
+  match?: string
+  soon?: boolean
+  class?: string
+}
+const { href, repo, match = ".", soon = false, class: className } = Astro.props
+---
+
+<div class:list={["dl", className]}>
+  {soon ? (
+    <span class="laser soon" role="link" aria-disabled="true">
+      <slot>Coming Soon</slot>
+    </span>
+  ) : (
+    <a class="laser" href={href} data-repo={repo} data-match={match}>
+      <slot />
+    </a>
+  )}
+  {!soon && repo && <span class="version" aria-live="polite"></span>}
+</div>
+
+<script>
+  import { latestAsset } from "../scripts/releases"
+
+  for (const a of document.querySelectorAll<HTMLAnchorElement>(".laser[data-repo]")) {
+    const version = a.parentElement?.querySelector<HTMLElement>(".version")
+    latestAsset(a.dataset.repo!, new RegExp(a.dataset.match ?? ".", "i")).then((found) => {
+      if (!found) return
+      a.href = found.url
+      if (version) version.textContent = `Latest: ${found.tag.replace(/^coalwix_/i, "")}, ${found.size}`
+    })
+  }
+</script>
+
+<style>
+  .dl {
+    display: inline-grid;
+    justify-items: center;
+    gap: 0.6rem;
+  }
+
+  .laser {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    padding: 0.9em 2.6em;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: 0.08em;
+    color: #fff;
+    text-decoration: none;
+    background: #0d0a24;
+    border-radius: 10px;
+    overflow: hidden;
+    isolation: isolate;
+    text-shadow:
+      0 0 5px var(--cyan-light),
+      0 0 15px var(--cyan),
+      0 0 25px var(--cyan);
+    box-shadow:
+      inset 0 0 15px var(--cyan),
+      0 0 20px rgb(32 178 173 / 0.6);
+    transition:
+      box-shadow 0.3s,
+      translate 0.3s var(--ease-out);
+  }
+  .laser::before,
+  .laser::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, transparent, rgb(80 192 188 / 0.55), transparent);
+    filter: blur(5px);
+    translate: -100% 0;
+    animation: laser 2.5s linear infinite;
+  }
+  .laser::after {
+    animation-delay: 1.25s;
+    background: linear-gradient(90deg, transparent, rgb(109 73 253 / 0.65), transparent);
+  }
+  a.laser:hover,
+  a.laser:focus-visible {
+    color: #fff;
+    translate: 0 -4px;
+  }
+  a.laser:active {
+    translate: 0 1px;
+    box-shadow:
+      inset 0 0 15px var(--cyan),
+      0 0 25px rgb(109 73 253 / 0.8);
+  }
+  .soon {
+    cursor: default;
+    opacity: 0.85;
+    text-shadow:
+      0 0 5px var(--violet-bright),
+      0 0 15px var(--violet);
+    box-shadow:
+      inset 0 0 15px var(--violet),
+      0 0 18px rgb(87 60 218 / 0.5);
+  }
+
+  .version {
+    min-height: 1.3em;
+    font-size: var(--step--1);
+    color: var(--mist-dim);
+  }
+
+  @keyframes laser {
+    to {
+      translate: 100% 0;
+    }
+  }
+</style>

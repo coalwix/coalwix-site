@@ -1,0 +1,279 @@
+---
+/**
+ * The pack's collection clips as a city skyline: each clip is a building of its own height and width,
+ * with a neon rooftop sign naming the collection, reflected in the wet street below.
+ * All clips play together once the skyline is near the screen, and pause when it leaves.
+ */
+import { media } from "../config"
+
+export interface Clip {
+  file: string
+  name: string
+  count?: string
+  /** Building height, 0–1 of the tallest. */
+  h: number
+  /** Relative width. */
+  w: number
+  antenna?: boolean
+}
+interface Props {
+  clips: Clip[]
+}
+const { clips } = Astro.props
+---
+
+<div class="skyline" data-skyline>
+  <div class="row" style={`grid-template-columns: ${clips.map((c) => `${c.w}fr`).join(" ")}`}>
+    {clips.map((c, i) => (
+      <figure class:list={["tower", { antenna: c.antenna }]} style={`--h:${c.h}; --i:${i}`}>
+        <figcaption class="roof">
+          <span class="name">{c.name}</span>
+          {c.count && <span class="count">{c.count}</span>}
+        </figcaption>
+        <button type="button" class="screen" aria-label={`Watch the ${c.name} clip larger`}>
+          <video
+            muted
+            loop
+            playsinline
+            preload="none"
+            poster={media(`pack-clips/${c.file}.webp`)}
+            data-src={media(`pack-clips/${c.file}.mp4`)}
+            aria-hidden="true"
+          ></video>
+        </button>
+      </figure>
+    ))}
+  </div>
+  <div class="street" aria-hidden="true"></div>
+  <dialog class="big" aria-label="Clip">
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <video muted loop playsinline controls></video>
+    <p class="big-name"></p>
+  </dialog>
+</div>
+
+<script>
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches
+  for (const sky of document.querySelectorAll<HTMLElement>("[data-skyline]")) {
+    const videos = [...sky.querySelectorAll<HTMLVideoElement>("video")]
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          sky.classList.add("lit")
+          if (reduce) return
+          for (const v of videos) {
+            if (!v.src) v.src = v.dataset.src!
+            v.play().catch(() => {})
+          }
+        } else {
+          for (const v of videos) v.pause()
+        }
+      },
+      { rootMargin: "200px 0px" },
+    )
+    io.observe(sky)
+
+    const dialog = sky.querySelector<HTMLDialogElement>("dialog.big")!
+    const big = dialog.querySelector("video")!
+    const bigName = dialog.querySelector(".big-name")!
+    for (const tower of sky.querySelectorAll<HTMLElement>(".tower")) {
+      tower.querySelector(".screen")!.addEventListener("click", () => {
+        const v = tower.querySelector("video")!
+        big.src = v.dataset.src!
+        big.poster = v.poster
+        bigName.textContent = tower.querySelector(".name")?.textContent ?? ""
+        dialog.showModal()
+        big.play().catch(() => {})
+      })
+    }
+    dialog.addEventListener("close", () => big.pause())
+    dialog.addEventListener("click", (e) => {
+      if (e.target === dialog) dialog.close()
+    })
+  }
+</script>
+
+<style>
+  .skyline {
+    --tall: clamp(15rem, 27vw, 24rem);
+    position: relative;
+  }
+
+  .row {
+    display: grid;
+    align-items: end;
+    gap: clamp(6px, 1vw, 14px);
+    min-height: calc(var(--tall) + 4rem);
+  }
+
+  .tower {
+    position: relative;
+    margin: 0;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    height: calc(var(--tall) * var(--h));
+    filter: brightness(0.18) saturate(0.4);
+    transition: filter 0.9s var(--ease-out) calc(var(--i) * 140ms);
+  }
+  .lit .tower {
+    filter: none;
+  }
+
+  .screen {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    cursor: zoom-in;
+    overflow: hidden;
+    border-radius: 3px 3px 0 0;
+    background: var(--night-raised);
+    box-shadow:
+      0 0 0 1px rgb(109 73 253 / 0.35),
+      0 0 28px rgb(87 60 218 / 0.35);
+    /* The building's mirror image on the wet street */
+    -webkit-box-reflect: below 3px linear-gradient(transparent 58%, rgb(0 0 0 / 0.32));
+  }
+  .screen video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  /* Window-grid shading over the screen, so it reads as a building facade */
+  .screen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(to bottom, rgb(7 5 26 / 0.35), transparent 30%),
+      repeating-linear-gradient(to right, transparent 0 34px, rgb(7 5 26 / 0.12) 34px 35px);
+  }
+
+  .screen:hover,
+  .screen:focus-visible {
+    box-shadow:
+      0 0 0 1px rgb(80 192 188 / 0.7),
+      0 0 34px rgb(80 192 188 / 0.45);
+  }
+
+  .big {
+    width: min(94vw, 1200px);
+    padding: 0;
+    color: var(--mist);
+    background: transparent;
+    border: 0;
+    overflow: visible;
+  }
+  .big::backdrop {
+    background: rgb(7 5 26 / 0.88);
+    backdrop-filter: blur(6px);
+  }
+  .big video {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 4px;
+    background: #000;
+    box-shadow: 0 0 60px rgb(87 60 218 / 0.45);
+  }
+  .big-name {
+    margin: 0.75rem auto 0;
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: var(--step-2);
+  }
+  .close {
+    position: absolute;
+    top: -3rem;
+    right: 0;
+    width: 44px;
+    height: 44px;
+    font-size: 2rem;
+    line-height: 1;
+    color: var(--mist);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .roof {
+    display: grid;
+    justify-items: center;
+    padding-bottom: 0.5rem;
+    text-align: center;
+    line-height: 1.05;
+  }
+  .name {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(0.85rem, 1.2vw, 1.15rem);
+    letter-spacing: 0.03em;
+    color: var(--mist);
+    text-shadow: var(--glow-violet);
+  }
+  .count {
+    font-size: clamp(0.72rem, 0.9vw, 0.85rem);
+    color: var(--cyan-light);
+  }
+
+  .antenna .roof::before {
+    content: "";
+    display: block;
+    width: 2px;
+    height: 1.6rem;
+    margin-bottom: 0.3rem;
+    background: linear-gradient(var(--cherry), rgb(204 11 50 / 0.2));
+    box-shadow: 0 -2px 8px 1px var(--cherry);
+    animation: beacon 2.4s steps(1) infinite calc(var(--i) * -0.7s);
+  }
+  @keyframes beacon {
+    50% {
+      box-shadow: none;
+    }
+  }
+
+  /* The wet street the skyline stands on */
+  .street {
+    position: relative;
+    height: clamp(6rem, 14vw, 11rem);
+    margin-top: 3px;
+    background:
+      radial-gradient(60% 50% at 50% 0, rgb(109 73 253 / 0.22), transparent 70%),
+      linear-gradient(to bottom, rgb(32 178 173 / 0.06), transparent);
+    mask: linear-gradient(to bottom, #000, transparent);
+  }
+  .street::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(to bottom, transparent 0 9px, rgb(230 225 255 / 0.05) 9px 10px);
+    animation: ripple 3s linear infinite;
+  }
+  @keyframes ripple {
+    to {
+      background-position: 0 10px;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .skyline {
+      --tall: 15rem;
+    }
+    .row {
+      grid-template-columns: 1fr 1fr !important;
+      align-items: end;
+      row-gap: 1.5rem;
+    }
+    .tower {
+      height: calc(var(--tall) * (0.55 + var(--h) * 0.45));
+    }
+    .screen {
+      -webkit-box-reflect: unset;
+    }
+    .street {
+      display: none;
+    }
+  }
+</style>

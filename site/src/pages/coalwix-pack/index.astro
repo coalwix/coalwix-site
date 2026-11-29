@@ -1,0 +1,360 @@
+---
+import { Image } from "astro:assets"
+import losSantos from "../../assets/backgrounds/los-santos.jpg"
+import landnthrn from "../../assets/people/landnthrn.webp"
+import ClipSkyline, { type Clip } from "../../components/ClipSkyline.astro"
+import DownloadButton from "../../components/DownloadButton.astro"
+import Gallery from "../../components/Gallery.astro"
+import SocialLink from "../../components/SocialLink.astro"
+import YouTube from "../../components/YouTube.astro"
+import { LINKS, media } from "../../config"
+import Base from "../../layouts/Base.astro"
+
+const PACK_ZIP = "https://github.com/coalwix/CoaLwiX-Pack/releases/download/CoaLwiX_v2.1.4/CoaLwiX.THE.ULTIMATE.SUPREME.PACKAGE.zip"
+
+const clips: Clip[] = [
+  { file: "headers-collection", name: "Menu headers", count: "80+", h: 0.52, w: 0.9 },
+  { file: "modded-vehicles-collection", name: "Modded vehicles", count: "7,200+", h: 1, w: 1.3, antenna: true },
+  { file: "outfits-collection", name: "Modded outfits", count: "142", h: 0.66, w: 0.95 },
+  { file: "map-spawns-collection", name: "Map spawns", count: "Part of 750+ spawns", h: 0.88, w: 1.2 },
+  { file: "lua-scripts-collection", name: "Lua scripts", count: "22", h: 0.58, w: 0.85 },
+  { file: "construct-vehicles-collection", name: "Vehicle constructs", count: "Part of 750+ spawns", h: 0.94, w: 1.15, antenna: true },
+  { file: "profile-collection", name: "Menu profiles", count: "40 + 6 alterations", h: 0.72, w: 1 },
+  { file: "teleport-locations-collection", name: "Teleport spots", count: "150", h: 0.62, w: 0.95 },
+  { file: "extras-included", name: "Extras", count: "Plenty", h: 0.46, w: 0.8 },
+]
+
+const groups = [
+  { key: "with-titles", label: "Collections" },
+  { key: "modded-vehicles", label: "Modded vehicles" },
+  { key: "construct-vehicles", label: "Vehicle constructs" },
+  { key: "map-spawns", label: "Map spawns" },
+  { key: "profiles", label: "Menu profiles" },
+  { key: "misc-gameplay", label: "Gameplay" },
+]
+
+const schema = [
+  {
+    "@type": "SoftwareApplication",
+    name: "CoaLwiX Pack",
+    description:
+      "An all-in-one pack of the best Stand mod menu add-ons for GTA V: modded vehicles, outfits, constructor spawns, Lua scripts, teleport locations, menu headers and profiles.",
+    applicationCategory: "GameApplication",
+    operatingSystem: "Windows",
+    downloadUrl: PACK_ZIP,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    author: { "@type": "Person", name: "landnthrn", url: "https://github.com/landnthrn" },
+  },
+]
+---
+
+<Base
+  title="CoaLwiX Pack: all the best Stand mod menu add-ons for GTA V, free"
+  description="Download the CoaLwiX Pack for Stand: 7,200+ modded vehicles, 142 modded outfits, 750+ constructor spawns, 22 Lua scripts, 150 teleport locations, 80+ menu headers and 40 profiles. Free, all in one, neatly organized."
+  image="/og-pack.jpg"
+  imageAlt="Preview tiles of the CoaLwiX Pack's collections"
+  schema={schema}
+>
+  <section class="intro drip-b" aria-labelledby="pack-title">
+    <div class="intro-bg" aria-hidden="true">
+      <Image src={losSantos} alt="" widths={[900, 1800]} sizes="100vw" loading="eager" />
+      <div class="tex-rain"></div>
+    </div>
+
+    <div class="wrap intro-inner">
+      <video class="banner" autoplay muted loop playsinline aria-label="Stand plus CoaLwiX animated banner" poster={media("pack-clips/stand-coalwix-header.webp")} width="800" height="218">
+        <source src={media("pack-clips/stand-coalwix-header.mp4")} type="video/mp4" />
+      </video>
+      <h1 id="pack-title">CoaLwiX Pack</h1>
+      <p class="lede">All the best GTA V mods for Stand, all in one place, and more. Free.</p>
+      <p>
+        CoaLwiX is most known for its wild, random fun-play mods, but it's also packed with every best Stand
+        add-on. Everything in one place, and plenty more, so you and your friends can enjoy Rockstar's Los
+        Santos in a whole other way.
+      </p>
+
+      <div class="actions">
+        <DownloadButton href={PACK_ZIP} repo="coalwix/CoaLwiX-Pack" match="\.zip$">Download free</DownloadButton>
+        <a class="how" href="#videos">How to install it</a>
+      </div>
+
+      <aside class="needs" aria-label="What you need">
+        <p>
+          <strong>You don't need to buy Stand.</strong> Every CoaLwiX feature works on Stand's free edition
+          and above.
+        </p>
+        <p>
+          <strong>Playing online with others?</strong> Official Stand stopped working online, so use
+          <a href="/stand-menu-reborn/">Stand-Reborn</a>, our fixed Stand that works online again.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="city" aria-labelledby="city-title">
+    <div class="city-bg" aria-hidden="true"><div class="tex-led"></div></div>
+    <div class="wrap">
+      <h2 id="city-title">Every collection, all at once</h2>
+      <p class="city-sub">
+        A giant collection, organized down to a T so it's simple to find your way around, and tested
+        heavily so it all works.
+      </p>
+      <ClipSkyline clips={clips} />
+    </div>
+  </section>
+
+  <section class="videos wrap" id="videos" aria-labelledby="videos-title">
+    <h2 id="videos-title" class="visually-hidden">Videos</h2>
+    <div class="vid main">
+      <YouTube id="6w-lV45EIHQ" title="CoaLwiX Pack: free to play craziest mods for GTA V" />
+      <h3>Just see what you can do</h3>
+      <p>The full showcase: every collection in action.</p>
+    </div>
+    <div class="vid side">
+      <YouTube id="yIvCCmym0Ow" title="How to install CoaLwiX for GTA V" />
+      <h3>How to install</h3>
+      <p>Setting up the pack with Stand, step by step.</p>
+    </div>
+  </section>
+
+  <section class="shots wrap" aria-labelledby="shots-title">
+    <h2 id="shots-title">In the game</h2>
+    <Gallery groups={groups} />
+  </section>
+
+  <section class="made wrap" aria-labelledby="made-title">
+    <div class="maker">
+      <img class="pfp" src={landnthrn.src} alt="" width="120" height="120" loading="lazy" decoding="async" />
+      <div>
+        <h2 id="made-title">Put together by landnthrn</h2>
+        <p>
+          Collected, organized and tested by landnthrn, with add-ons from a lot of creators in the Stand
+          and GTA modding scene.
+        </p>
+        <div class="socials">
+          <SocialLink kind="discord" href="https://discord.com/users/831735011588964392" name="landn.thrn" username="landn.thrn" avatar={landnthrn} />
+          <SocialLink kind="github" href="https://github.com/landnthrn" name="landnthrn" username="landnthrn" avatar={landnthrn} />
+        </div>
+      </div>
+    </div>
+    <div class="thanks">
+      <p>CoaLwiX couldn't have been made without the people behind the scripts, vehicles and constructs inside it.</p>
+      <a class="credits-link" href="/coalwix-pack/credits/">See the full credits</a>
+      <p class="star">
+        Like the pack? Leave a star on <a href={LINKS.packRepo} target="_blank" rel="noopener">GitHub</a>.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  /* ---------- Intro ---------- */
+  .intro {
+    position: relative;
+    z-index: 1;
+    padding-block: 8rem calc(var(--space-6) + 6rem);
+    overflow: hidden;
+  }
+  .intro-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+  }
+  .intro-bg img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 60% 40%;
+    filter: saturate(0.75) brightness(0.45) hue-rotate(-12deg);
+  }
+  .intro-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(70% 80% at 20% 40%, rgb(7 5 26 / 0.85), transparent 75%),
+      radial-gradient(50% 50% at 90% 90%, rgb(87 60 218 / 0.35), transparent 70%),
+      linear-gradient(to bottom, rgb(7 5 26 / 0.6), transparent 35%);
+  }
+
+  .intro-inner {
+    display: grid;
+    gap: var(--space-3);
+    justify-items: start;
+  }
+  .intro-inner > p {
+    max-width: 52ch;
+    text-shadow: 0 1px 14px rgb(7 5 26 / 0.95);
+  }
+  .banner {
+    width: min(100%, 36rem);
+    height: auto;
+    border-radius: 6px;
+    mask: radial-gradient(90% 100% at 50% 50%, #000 60%, transparent 100%);
+    box-shadow: 0 0 50px rgb(87 60 218 / 0.4);
+  }
+  h1 {
+    font-size: var(--step-5);
+    text-shadow:
+      0 0 0.3em rgb(51 145 108 / 0.55),
+      0 0 1em rgb(109 73 253 / 0.45);
+  }
+  .lede {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: var(--step-2);
+    line-height: 1.15;
+    color: #dffaf8;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    gap: var(--space-3) var(--space-4);
+    margin-top: var(--space-2);
+  }
+  .how {
+    display: inline-flex;
+    align-items: center;
+    min-height: 56px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.25rem;
+  }
+
+  .needs {
+    display: grid;
+    gap: 0.6rem;
+    max-width: 46rem;
+    margin-top: var(--space-3);
+    padding: var(--space-2) var(--space-3);
+    border-left: 3px solid var(--mint-light);
+    background: linear-gradient(to right, rgb(12 135 86 / 0.16), transparent);
+  }
+  .needs strong {
+    color: #fff;
+  }
+
+  /* ---------- Skyline ---------- */
+  .city {
+    position: relative;
+    margin-top: calc(-1 * clamp(90px, 13vw, 210px));
+    padding-block: calc(var(--space-6) + 3rem) var(--space-4);
+    isolation: isolate;
+  }
+  .city-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to bottom, var(--night-deep), transparent 340px);
+  }
+  /* The LED screen texture glows faintly behind the skyline, uneven and off-center */
+  .city-bg .tex-led {
+    opacity: 0.32;
+    mix-blend-mode: screen;
+    mask: radial-gradient(55% 45% at 58% 60%, #000, transparent 75%);
+  }
+  .city h2 {
+    font-size: var(--step-4);
+    text-shadow: var(--glow-violet);
+  }
+  .city-sub {
+    margin: var(--space-2) 0 var(--space-4);
+    color: var(--mist-dim);
+  }
+
+  /* ---------- Videos ---------- */
+  .videos {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    align-items: start;
+    gap: var(--space-4);
+    padding-block: var(--space-5);
+  }
+  .vid {
+    display: grid;
+    gap: 0.6rem;
+  }
+  .side {
+    margin-top: 18%;
+  }
+  .vid h3 {
+    margin-top: 0.6rem;
+    font-size: var(--step-2);
+  }
+  .vid p {
+    color: var(--mist-dim);
+  }
+
+  /* ---------- Gallery ---------- */
+  .shots {
+    padding-block: var(--space-5);
+  }
+  .shots h2 {
+    font-size: var(--step-4);
+    margin-bottom: var(--space-3);
+    text-shadow: var(--glow-cyan);
+  }
+
+  /* ---------- Made by ---------- */
+  .made {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: var(--space-5);
+    align-items: end;
+    padding-block: var(--space-6) var(--space-4);
+  }
+  .maker {
+    display: flex;
+    gap: var(--space-3);
+    align-items: start;
+  }
+  .pfp {
+    flex: none;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    mask: radial-gradient(closest-side, #000 82%, transparent);
+    box-shadow: 0 0 30px rgb(109 73 253 / 0.6);
+  }
+  .maker h2 {
+    font-size: var(--step-3);
+    margin-bottom: 0.6rem;
+  }
+  .socials {
+    display: flex;
+    gap: var(--space-4);
+    margin-top: var(--space-3);
+    padding-bottom: 1.6rem;
+  }
+  .thanks {
+    display: grid;
+    gap: 0.8rem;
+    justify-items: start;
+  }
+  .credits-link {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: var(--step-2);
+  }
+  .star {
+    color: var(--mist-dim);
+  }
+
+  @media (max-width: 860px) {
+    .videos,
+    .made {
+      grid-template-columns: 1fr;
+    }
+    .side {
+      margin-top: 0;
+    }
+    .maker {
+      flex-direction: column;
+    }
+  }
+</style>

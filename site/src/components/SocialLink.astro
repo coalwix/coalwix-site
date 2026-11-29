@@ -1,0 +1,185 @@
+---
+/**
+ * A person's Discord or GitHub link: a stacked icon that fans out on hover, with a profile card above it
+ * (picture, display name, @username). Adapted from "fuzzy-dragon-2" by imtausef on Uiverse (MIT); the
+ * connections count dropped, a GitHub variant added.
+ */
+import type { ImageMetadata } from "astro"
+
+interface Props {
+  kind: "discord" | "github"
+  href: string
+  name: string
+  username: string
+  avatar: ImageMetadata
+}
+const { kind, href, name, username, avatar } = Astro.props
+const label = kind === "discord" ? "Discord" : "GitHub"
+---
+
+<span class:list={["social", kind]}>
+  <span class="card" aria-hidden="true">
+    <span class="profile">
+      <img src={avatar.src} alt="" width="44" height="44" loading="lazy" decoding="async" />
+      <span class="who">
+        <span class="name">{name}</span>
+        <span class="user">@{username}</span>
+      </span>
+    </span>
+  </span>
+  <a class="icon" href={href} target="_blank" rel="noopener" aria-label={`${name} on ${label}`}>
+    <span class="layer">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span class="face">
+        {kind === "discord" ? (
+          <svg viewBox="0 -3.117 28 28" width="26" height="26" aria-hidden="true">
+            <path d="M23.719 1.815A22.8 22.8 0 0 0 17.942 0c-.249.45-.54 1.055-.74 1.536q-3.231-.486-6.402 0C10.6 1.055 10.302.45 10.051 0A22.7 22.7 0 0 0 4.27 1.82C.614 7.344-.377 12.731.119 18.042c2.425 1.811 4.775 2.911 7.085 3.63a17.6 17.6 0 0 0 1.517-2.499 15 15 0 0 1-2.389-1.163 12 12 0 0 0 .586-.463c4.607 2.155 9.613 2.155 14.165 0a14 14 0 0 0 .586.463 15 15 0 0 1-2.394 1.165c.438.877.945 1.714 1.517 2.499 2.312-.72 4.664-1.82 7.089-3.633.581-6.156-.993-11.494-4.162-16.227M9.349 14.776c-1.383 0-2.517-1.291-2.517-2.863s1.11-2.866 2.517-2.866 2.541 1.291 2.517 2.866c.002 1.572-1.11 2.863-2.517 2.863m9.302 0c-1.383 0-2.517-1.291-2.517-2.863s1.11-2.866 2.517-2.866 2.541 1.291 2.517 2.866c0 1.572-1.11 2.863-2.517 2.863" />
+          </svg>
+        ) : (
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+          </svg>
+        )}
+      </span>
+    </span>
+    <span class="text">{label}</span>
+  </a>
+</span>
+
+<style>
+  .social {
+    --c: #5865f2;
+    --c-glow: rgb(88 101 242 / 0.6);
+    position: relative;
+    display: inline-block;
+    font-size: 1rem;
+  }
+  .github {
+    --c: var(--cyan-light);
+    --c-glow: rgb(80 192 188 / 0.55);
+  }
+
+  .card {
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    translate: -50% 0;
+    width: max-content;
+    padding: 8px;
+    border-radius: 15px;
+    opacity: 0;
+    pointer-events: none;
+    transition:
+      opacity 0.3s,
+      bottom 0.3s var(--ease-out);
+    z-index: 20;
+    box-shadow:
+      5px 5px 15px rgb(0 0 0 / 0.4),
+      0 0 20px var(--c-glow);
+  }
+  .social:hover .card,
+  .social:focus-within .card {
+    opacity: 1;
+    bottom: calc(100% + 18px);
+  }
+  .profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px 8px 8px;
+    white-space: nowrap;
+    background: #1a1534;
+    border: 1px solid var(--c);
+    border-radius: 10px 15px;
+  }
+  .profile img {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    border: 1px solid var(--c);
+    object-fit: cover;
+  }
+  .who {
+    display: grid;
+    line-height: 1.25;
+  }
+  .name {
+    font-weight: 700;
+    color: var(--c);
+  }
+  .user {
+    font-size: 0.9em;
+    color: var(--mist-dim);
+  }
+
+  .icon {
+    position: relative;
+    display: block;
+    color: var(--c);
+    text-decoration: none;
+  }
+  .layer {
+    position: relative;
+    display: block;
+    width: 48px;
+    height: 48px;
+    transition: transform 0.3s;
+  }
+  .icon:hover .layer,
+  .icon:focus-visible .layer {
+    transform: rotate(-35deg) skew(20deg);
+  }
+  .layer > span {
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--c);
+    border-radius: 6px;
+    transition: all 0.3s;
+  }
+  .face {
+    display: grid;
+    place-items: center;
+    background: #0d0a24;
+    fill: var(--c);
+  }
+  .icon:hover .layer > span:nth-child(1) {
+    opacity: 0.2;
+  }
+  .icon:hover .layer > span:nth-child(2) {
+    opacity: 0.4;
+    translate: 5px -5px;
+  }
+  .icon:hover .layer > span:nth-child(3) {
+    opacity: 0.6;
+    translate: 10px -10px;
+  }
+  .icon:hover .layer > span:nth-child(4) {
+    opacity: 0.8;
+    translate: 15px -15px;
+  }
+  .icon:hover .layer > span:nth-child(5) {
+    opacity: 1;
+    translate: 20px -20px;
+    box-shadow: -1px 1px 6px var(--c-glow);
+  }
+  .text {
+    position: absolute;
+    left: 50%;
+    bottom: -4px;
+    translate: -50% 0;
+    font-size: 0.85rem;
+    font-weight: 600;
+    opacity: 0;
+    transition:
+      bottom 0.3s var(--ease-out),
+      opacity 0.3s;
+  }
+  .icon:hover .text,
+  .icon:focus-visible .text {
+    bottom: -28px;
+    opacity: 1;
+  }
+</style>

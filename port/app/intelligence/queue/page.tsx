@@ -6,7 +6,7 @@ import { IntelCard } from "@/components/intel/card"
 import { getIntel, queue } from "@/lib/intel"
 import { pageMeta } from "@/lib/seo"
 
-export const revalidate = 60
+export const revalidate = 120 // CoaLwiX: 60 upstream
 
 export const metadata: Metadata = {
   ...pageMeta({

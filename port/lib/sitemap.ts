@@ -30,9 +30,7 @@ export function sitemapEntries(sources: Sources, now = Date.now()): MetadataRout
     page("/", ...board, news.updated),
     page("/standings", ...board),
     page("/news", news.updated, activity.updated, ...tracker.news.map((n) => n.date)),
-    page("/verify"),
     page("/can-i-run-it"),
-    page("/projects/launcher"),
     page("/method"),
     page("/top-20"),
     ...tracker.efforts.map((e) => {

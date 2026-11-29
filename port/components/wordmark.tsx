@@ -7,8 +7,9 @@ export function Wordmark({ className }: { className?: string }) {
       dir="ltr"
       className={cn("inline-flex items-baseline text-xl leading-none", className)}
     >
-      <span className="font-extrabold tracking-tight">VIPort</span>
-      <span className="ml-0.5 font-script text-[1.3em] text-primary">Live</span>
+      {/* CoaLwiX: this app's own name on the CoaLwiX site */}
+      <span className="font-extrabold tracking-tight">GTA VI</span>
+      <span className="ml-1.5 font-script text-[1.3em] text-primary">on PC</span>
     </span>
   )
 }

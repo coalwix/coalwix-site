@@ -9,7 +9,7 @@ const CHECK = 60
 
 async function get(url: string, revalidate: number) {
   const res = await fetch(url, {
-    headers: { "User-Agent": "viportlive" },
+    headers: { "User-Agent": "coalwix-site" },
     next: { revalidate },
     signal: AbortSignal.timeout(8000),
   })

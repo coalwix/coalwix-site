@@ -1,7 +1,7 @@
 import { getBoard, isRecent } from "@/lib/board"
 
 export const dynamic = "force-static"
-export const revalidate = 60
+export const revalidate = 120 // CoaLwiX: 60 upstream
 
 /** What the site-wide notice may announce. */
 export async function GET() {

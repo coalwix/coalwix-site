@@ -23,7 +23,7 @@ import {
   getTracker,
 } from "@/lib/tracker"
 
-export const revalidate = 60
+export const revalidate = 120 // CoaLwiX: 60 upstream
 export const metadata = pageMeta({ ...HOME, path: "/" })
 
 const more = "text-sm text-muted-foreground underline underline-offset-4 hover:text-foreground"

@@ -3,7 +3,7 @@ import { getLiveCommits } from "@/lib/broadcast"
 // Rebuilt at most every ten seconds, however many people are watching. The feed itself is read
 // from GitHub on demand; no cron job and no branch sit in the path.
 export const dynamic = "force-static"
-export const revalidate = 10
+export const revalidate = 60 // CoaLwiX: 10 upstream
 
 export async function GET() {
   return Response.json(await getLiveCommits(), {

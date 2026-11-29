@@ -11,7 +11,7 @@ import { byNewest, confidenceLabel, getIntel, KIND_LABEL, reportOf } from "@/lib
 import { pageMeta, pageUrl } from "@/lib/seo"
 import { SITE } from "@/lib/site"
 
-export const revalidate = 60
+export const revalidate = 120 // CoaLwiX: 60 upstream
 
 type Props = { params: Promise<{ id: string }> }
 
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       canonical: `/intelligence/${item.id}`,
       types: {
         "application/rss+xml": [
-          { url: "/intelligence/feed.xml", title: "VIPortLive Intelligence" },
+          { url: "/intelligence/feed.xml", title: "CoaLwiX GTA VI PC intelligence" },
         ],
       },
     },
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ...meta.openGraph,
       images: [
         {
-          url: `/intelligence/${item.id}/opengraph-image`,
+          url: "/og-port.jpg",
           width: 1200,
           height: 630,
           alt: item.title,
@@ -55,7 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     twitter: {
       ...meta.twitter,
-      images: [`/intelligence/${item.id}/opengraph-image`],
+      images: ["/og-port.jpg"],
     },
   }
 }

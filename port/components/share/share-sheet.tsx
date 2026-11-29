@@ -50,7 +50,7 @@ function useImage(open: boolean) {
       .then((res) => (res.ok ? res.blob() : null))
       .then((blob) => {
         if (gone || !blob) return
-        const next = new File([blob], "viportlive-top-20.png", { type: "image/png" })
+        const next = new File([blob], "coalwix-gta-vi-pc-top-20.png", { type: "image/png" })
         if (canNativeShare({ files: [next] })) setFile(next)
       })
       .catch(() => {})
@@ -280,7 +280,7 @@ export function ShareSheet({ url }: { url: string }) {
               </p>
               <a
                 href={IMAGE}
-                download="viportlive-top-20.png"
+                download="coalwix-gta-vi-pc-top-20.png"
                 onClick={sent("download-image")}
                 className={cn(
                   "inline-flex w-fit items-center gap-1.5 text-sm font-medium underline-offset-4 hover:underline"

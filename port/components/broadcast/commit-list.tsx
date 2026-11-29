@@ -5,6 +5,7 @@ import useSWR from "swr"
 import { Button } from "@/components/ui/button"
 import type { Commit, Pulse } from "@/lib/broadcast"
 import { ago } from "@/lib/format"
+import { at as withBase } from "@/lib/base"
 
 const SHORT = 6
 
@@ -17,7 +18,7 @@ async function fetcher(url: string): Promise<Pulse> {
 export function CommitList({ commits, at }: { commits: Commit[]; at: string }) {
   const [all, setAll] = useState(false)
   // The list refreshes itself; the clock ticks separately so "12 s ago" stays honest.
-  const { data } = useSWR<Pulse>("/api/pulse", fetcher, {
+  const { data } = useSWR<Pulse>(withBase("/api/pulse"), fetcher, {
     fallbackData: { at, commits, feed: [] },
     refreshInterval: 15_000,
     keepPreviousData: true,

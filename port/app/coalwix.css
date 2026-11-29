@@ -1,0 +1,71 @@
+/*
+  CoaLwiX: the port app dressed as part of the CoaLwiX site. Loaded after globals.css, so upstream's
+  styles stay untouched (smaller merges) and these win. The brand tokens are the main site's own file.
+*/
+@import "@fontsource-variable/big-shoulders-display";
+@import "@fontsource-variable/hanken-grotesk";
+@import "../../shared/brand.css";
+@import "../../shared/textures.css";
+
+html {
+  --font-sans: var(--font-text);
+}
+
+/* Always dark, in CoaLwiX's colors. Holiday themes still layer on top. */
+.dark {
+  --background: #0c0920;
+  --foreground: #e6e1ff;
+  --card: #151032;
+  --card-foreground: #e6e1ff;
+  --popover: #1a1438;
+  --popover-foreground: #e6e1ff;
+  --primary: #8a6bff;
+  --primary-foreground: #0c0920;
+  --secondary: #20164c;
+  --secondary-foreground: #dffaf8;
+  --muted: #1b1540;
+  --muted-foreground: #b4abdc;
+  --accent: #20164c;
+  --accent-foreground: #dffaf8;
+  --border: rgb(109 73 253 / 22%);
+  --input: rgb(109 73 253 / 30%);
+  --ring: #50c0bc;
+  --live: #e0405f;
+  --stripe-1: #8a6bff;
+  --stripe-2: #50c0bc;
+  --stripe-3: #399d75;
+  --step-1: #50c0bc;
+  --step-2: #20b2ad;
+  --step-3: #399d75;
+  --step-4: #6d49fd;
+  --step-5: #8a6bff;
+  --step-6: #b49bff;
+  --step-7: #e0405f;
+  --ambient: url("/gta-vi-pc-port-news/video/ambient-dark.webp");
+  --ambient-veil: rgb(12 9 32 / 86%);
+  --glass: rgb(21 16 50 / 55%);
+  --glass-edge: rgb(109 73 253 / 22%);
+  --glass-rim: rgb(80 192 188 / 30%);
+  --pane: rgb(32 22 76 / 42%);
+  --sky-1: #20164c;
+  --sky-2: #3823a4;
+  --sky-3: #9d112d;
+  --sea: #261764;
+  --shade: #07051a;
+}
+
+h1,
+h2 {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+}
+
+/* The built-in soundtrack is dropped (components/broadcast/use-sound.ts); hide its controls. */
+[aria-label="Play music"],
+[aria-label^="Turn music"],
+[aria-label^="Turn sound"],
+[aria-label^="Next track"],
+[name^="Music:"],
+[title="Sound (M)"] ~ input[type="range"] {
+  display: none !important;
+}

@@ -1,0 +1,140 @@
+/* CoaLwiX header bar and footer. Mirrors site/src/components/Header.astro and Footer.astro. */
+
+.clx-bar {
+  position: relative;
+  z-index: 45;
+  background: linear-gradient(to bottom, rgb(7 5 26 / 0.92), rgb(7 5 26 / 0.6));
+}
+.clx-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 82rem;
+  margin-inline: auto;
+  padding: 0.4rem clamp(1rem, 4vw, 3rem);
+}
+.clx-home img {
+  width: 84px;
+  height: auto;
+  filter: drop-shadow(0 0 10px rgb(80 192 188 / 0.35));
+}
+.clx-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 2.5vw, 1.75rem);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.clx-nav a {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  color: var(--mist-dim);
+  text-decoration: none;
+}
+.clx-nav a:hover,
+.clx-nav a[aria-current="page"] {
+  color: var(--mist);
+  text-shadow: var(--glow-violet);
+}
+.clx-nav .clx-discord {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0.25em 1em;
+  color: #fff;
+  background: linear-gradient(135deg, var(--violet), var(--violet-deep));
+  border-radius: 999px;
+  box-shadow: 0 0 18px rgb(109 73 253 / 0.55);
+}
+@media (max-width: 760px) {
+  .clx-nav a:not(.clx-discord):not([aria-current]) {
+    display: none;
+  }
+}
+
+.clx-footer {
+  position: relative;
+  margin-top: 4rem;
+  padding-top: clamp(8rem, 18vw, 14rem);
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--mist-dim);
+  font-size: 0.9rem;
+}
+.clx-road {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  perspective: 260px;
+  perspective-origin: 50% 0%;
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 45%, #000 100%);
+}
+.clx-grid {
+  position: absolute;
+  left: -60%;
+  right: -60%;
+  top: 0;
+  height: 220%;
+  transform-origin: 50% 0;
+  transform: rotateX(62deg);
+  background:
+    repeating-linear-gradient(to bottom, transparent 0 38px, rgb(109 73 253 / 0.75) 38px 40px),
+    repeating-linear-gradient(to right, transparent 0 58px, rgb(80 192 188 / 0.55) 58px 60px);
+  animation: clx-roll 1.6s linear infinite;
+  filter: drop-shadow(0 0 4px rgb(109 73 253 / 0.9));
+}
+@keyframes clx-roll {
+  to {
+    background-position:
+      0 40px,
+      0 0;
+  }
+}
+.clx-footer-inner {
+  position: relative;
+  display: grid;
+  gap: 0.9rem;
+  max-width: 82rem;
+  margin-inline: auto;
+  padding: 2.5rem clamp(1rem, 4vw, 3rem) 4rem;
+  text-shadow: 0 1px 12px rgb(7 5 26 / 0.95);
+}
+.clx-footer-inner::before {
+  content: "";
+  position: absolute;
+  inset: -2rem -50vw;
+  z-index: -1;
+  background: radial-gradient(50% 70% at 50% 60%, rgb(7 5 26 / 0.85), rgb(7 5 26 / 0.35) 80%, transparent);
+}
+.clx-footer p {
+  max-width: 68ch;
+}
+.clx-line {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.875rem;
+  line-height: 1.1;
+  color: var(--mist);
+}
+.clx-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+.clx-footer a {
+  color: var(--cyan-light);
+  text-underline-offset: 0.2em;
+}
+.clx-footer nav a {
+  color: var(--mist);
+  padding-block: 0.3rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  .clx-grid {
+    animation: none;
+  }
+}

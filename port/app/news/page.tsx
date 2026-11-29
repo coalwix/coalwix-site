@@ -23,18 +23,18 @@ import {
 } from "@/lib/tracker"
 import { cn } from "@/lib/utils"
 
-export const revalidate = 60
+export const revalidate = 120 // CoaLwiX: 60 upstream
 export const metadata = {
   ...pageMeta(PAGES.news),
   alternates: {
     canonical: PAGES.news.path,
     types: {
       "application/rss+xml": [
-        { url: "/feed.xml", title: "VIPortLive: articles and board" },
-        { url: "/intelligence/feed.xml", title: "VIPortLive Intelligence" },
+        { url: "/feed.xml", title: "CoaLwiX GTA VI PC news" },
+        { url: "/intelligence/feed.xml", title: "CoaLwiX GTA VI PC intelligence" },
       ],
       "application/feed+json": [
-        { url: "/intelligence/feed.json", title: "VIPortLive Intelligence" },
+        { url: "/intelligence/feed.json", title: "CoaLwiX GTA VI PC intelligence" },
       ],
     },
   },

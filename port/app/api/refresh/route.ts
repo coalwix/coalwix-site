@@ -17,7 +17,7 @@ async function appears(sha: string, repo: NonNullable<typeof REPO>) {
   while (Date.now() < until) {
     try {
       const res = await fetch(dataFeed(repo), {
-        headers: { "User-Agent": "viportlive" },
+        headers: { "User-Agent": "coalwix-site" },
         cache: "no-store",
         signal: AbortSignal.timeout(2000),
       })

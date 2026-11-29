@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button"
 import { usePath } from "@/components/use-path"
 import type { BoardEvent } from "@/lib/board"
 import { cn } from "@/lib/utils"
+import { at } from "@/lib/base"
 
 const KEY = "board-seen"
 
@@ -28,7 +29,7 @@ function readSeen(): string[] {
 
 /** Says when a project joins or goes down, on every page, until it is opened or closed. */
 export function BoardNotice() {
-  const { data } = useSWR<BoardEvent[]>("/api/board", fetcher, { refreshInterval: 60_000 })
+  const { data } = useSWR<BoardEvent[]>(at("/api/board"), fetcher, { refreshInterval: 60_000 })
   // Null until the browser's own list has been read.
   const [seen, setSeen] = useState<string[] | null>(null)
   useEffect(() => setSeen(readSeen()), [])

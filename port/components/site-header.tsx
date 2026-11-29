@@ -4,7 +4,6 @@ import { HolidayToggle } from "@/components/holiday/toggle"
 import { LanguagePicker } from "@/components/language-picker"
 import { NavLink } from "@/components/nav-link"
 import { ShareButton } from "@/components/share/share-button"
-import { ThemeToggle } from "@/components/theme-toggle"
 import { Wordmark } from "@/components/wordmark"
 import { SITE } from "@/lib/site"
 
@@ -13,7 +12,6 @@ const NAV = [
   { href: "/standings", label: "Standings" },
   { href: "/news", label: "News" },
   { href: "/can-i-run-it", label: "Can I run it" },
-  { href: "/verify", label: "Verify" },
   { href: "/method", label: "Method" },
 ]
 
@@ -36,7 +34,6 @@ export function SiteHeader() {
           <LanguagePicker />
           <ShareButton />
           <HolidayToggle />
-          <ThemeToggle />
         </div>
       </div>
     </HeaderShell>

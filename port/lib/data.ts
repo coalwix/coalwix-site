@@ -4,13 +4,9 @@ import { newestCommit } from "@/lib/atom"
 export const DATA_TAG = "data"
 
 // On Vercel the data is read from the repo, so a commit there reaches the site without a deploy.
-const {
-  DATA_URL,
-  VERCEL_GIT_REPO_OWNER: owner,
-  VERCEL_GIT_REPO_SLUG: slug,
-  VERCEL_GIT_COMMIT_REF: ref,
-} = process.env
-export const REPO = owner && slug && ref ? { name: `${owner}/${slug}`, ref } : null
+// CoaLwiX: the data is always read from the fork's repo (we run none of their bots), not from ours.
+const { DATA_URL, DATA_REPO = "dazacode/portwatch-vi", DATA_REF = "main" } = process.env
+export const REPO = process.env.NODE_ENV === "test" ? null : { name: DATA_REPO, ref: DATA_REF }
 
 /** The commits that touched data/, newest first. */
 export const dataFeed = (repo: { name: string; ref: string }) =>
@@ -18,7 +14,7 @@ export const dataFeed = (repo: { name: string; ref: string }) =>
 
 async function get(url: string, revalidate: number) {
   const res = await fetch(url, {
-    headers: { "User-Agent": "viportlive" },
+    headers: { "User-Agent": "coalwix-site" },
     next: { revalidate, tags: [DATA_TAG] },
     signal: AbortSignal.timeout(8000),
   })
@@ -35,7 +31,7 @@ async function base(): Promise<{ url: string; fixed: boolean } | null> {
   if (!REPO) return null
   const raw = (at: string) => `https://raw.githubusercontent.com/${REPO.name}/${at}/data`
   try {
-    const sha = newestCommit(await (await get(dataFeed(REPO), 60)).text())
+    const sha = newestCommit(await (await get(dataFeed(REPO), 120)).text()) // CoaLwiX: 60 upstream
     if (sha) return { url: raw(sha), fixed: true }
   } catch (err) {
     console.error("[data] reading the branch:", err instanceof Error ? err.message : err)

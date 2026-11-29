@@ -27,13 +27,6 @@ export const revalidate = 300
 export async function generateMetadata(): Promise<Metadata> {
   return pageMeta({
     ...standingsMeta((await getTracker()).efforts.length),
-    // The race as it stands, drawn fresh from the board.
-    image: {
-      url: "/race/wide/image",
-      width: 1600,
-      height: 900,
-      alt: "GTA VI on PC, the race: the leader and the chasing pack by our score",
-    },
   })
 }
 
@@ -85,15 +78,11 @@ export default async function Page() {
         Fan projects trying to run the console game on PC, ranked by what we can check: their code,
         their posts and streams, and outside reports. We aren’t the official verifier. Behind a
         project?{" "}
-        <Link href="/verify" className="underline underline-offset-4 hover:text-stripe-1">
-          Prove it live
-        </Link>{" "}
-        or{" "}
         <a
           href={`https://github.com/${SITE.repo}/issues`}
           className="underline underline-offset-4 hover:text-stripe-1"
         >
-          open an issue
+          Open an issue with VIPortLive
         </a>
         .
       </p>

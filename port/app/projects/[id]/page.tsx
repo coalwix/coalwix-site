@@ -113,11 +113,6 @@ export default async function Page({ params }: Props) {
             Code on GitHub
           </a>
         )}
-        {!s.nuked && s.steps[2] > 0 && (
-          <Link href="/verify" className="underline underline-offset-4">
-            Prove a run live
-          </Link>
-        )}
       </p>
       {s.findings.length > 0 && (
         <section className="mt-10">

@@ -1,7 +1,7 @@
 import { getIntel, reportOf } from "@/lib/intel"
 
 export const dynamic = "force-static"
-export const revalidate = 60
+export const revalidate = 120 // CoaLwiX: 60 upstream
 
 export async function generateStaticParams() {
   return (await getIntel()).items.filter((i) => i.status === "published").map(({ id }) => ({ id }))

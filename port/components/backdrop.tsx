@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react"
 import { useIdle } from "@/components/use-idle"
 import { CLIPS, POSTERS } from "@/lib/footage"
 import { cn } from "@/lib/utils"
+import { VIDEO_BASE } from "@/lib/base"
 
 // How long before its end a clip starts to give way to the next.
 const FADE = 1.2
@@ -101,8 +102,8 @@ export function Backdrop({ paused = false, clip }: { paused?: boolean; clip?: nu
               else if (duration - currentTime < FADE + AHEAD) setDue(active)
             }}
           >
-            <source src={`/video/${clip}-1080.mp4`} type="video/mp4" media="(min-width: 48rem)" />
-            <source src={`/video/${clip}-720.mp4`} type="video/mp4" />
+            <source src={`${VIDEO_BASE}/${clip}-1080.mp4`} type="video/mp4" media="(min-width: 48rem)" />
+            <source src={`${VIDEO_BASE}/${clip}-720.mp4`} type="video/mp4" />
           </video>
         ))}
     </div>

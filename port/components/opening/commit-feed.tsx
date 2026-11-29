@@ -6,6 +6,7 @@ import useSWR from "swr"
 import type { Commit, Pulse } from "@/lib/broadcast"
 import { ago } from "@/lib/format"
 import { cn } from "@/lib/utils"
+import { at } from "@/lib/base"
 
 async function fetcher(url: string): Promise<Pulse> {
   const res = await fetch(url)
@@ -15,7 +16,7 @@ async function fetcher(url: string): Promise<Pulse> {
 
 /** Commits from every project as they land. Ones that arrive while you watch are marked. */
 export function CommitFeed({ initial }: { initial: Pulse }) {
-  const { data, error } = useSWR<Pulse>("/api/pulse", fetcher, {
+  const { data, error } = useSWR<Pulse>(at("/api/pulse"), fetcher, {
     fallbackData: initial,
     refreshInterval: 10_000,
     keepPreviousData: true,

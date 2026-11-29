@@ -73,4 +73,4 @@ async function takeSnapshot(): Promise<Snapshot> {
 }
 
 /** Shared by the page and the API, so the platforms see one check a minute between them. */
-export const getSnapshot = unstable_cache(takeSnapshot, ["live-snapshot"], { revalidate: 60 })
+export const getSnapshot = unstable_cache(takeSnapshot, ["live-snapshot"], { revalidate: 120 }) // CoaLwiX: 60 upstream

@@ -1,6 +1,6 @@
 import { byNewest, getIntel, published, reportOf, sourceCount } from "@/lib/intel"
 
-export const revalidate = 60
+export const revalidate = 120 // CoaLwiX: 60 upstream
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",

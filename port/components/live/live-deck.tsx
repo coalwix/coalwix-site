@@ -19,6 +19,7 @@ import { channelKey, type Snapshot, type Stream } from "@/lib/live/types"
 import type { Verdict } from "@/lib/tracker"
 import { TRAILERS } from "@/lib/trailers"
 import { scrollBehavior } from "@/lib/utils"
+import { at } from "@/lib/base"
 
 async function fetcher<T>(url: string): Promise<T> {
   const res = await fetch(url)
@@ -107,8 +108,8 @@ export function LiveDeck({
   answer: string
   verdict: Verdict
 }) {
-  const live = useSWR<Snapshot>("/api/live", fetcher, { ...REFRESH, fallbackData: initial })
-  const show = useSWR<Broadcast>("/api/broadcast", fetcher, { ...REFRESH, fallbackData: broadcast })
+  const live = useSWR<Snapshot>(at("/api/live"), fetcher, { ...REFRESH, fallbackData: initial })
+  const show = useSWR<Broadcast>(at("/api/broadcast"), fetcher, { ...REFRESH, fallbackData: broadcast })
   const snapshot = live.data ?? initial
   const onAir = show.data ?? broadcast
   const view = useView()

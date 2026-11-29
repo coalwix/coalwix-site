@@ -146,7 +146,7 @@ const liveCommits = unstable_cache(
     )
   },
   ["pulse-2"],
-  { revalidate: 15 }
+  { revalidate: 60 } // CoaLwiX: 15 upstream
 )
 
 async function getFeed(tracker: Tracker): Promise<Commit[]> {

@@ -51,7 +51,7 @@ export function pageMeta({
 }
 
 const OG_IMAGE = {
-  url: "/opengraph-image",
+  url: "/og-port.jpg",
   width: 1200,
   height: 630,
   alt: `${SITE.name}: ${SITE.description}`,

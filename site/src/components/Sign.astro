@@ -1,0 +1,191 @@
+---
+/**
+ * One of the four things CoaLwiX is, shown like a neon sign on a wet street: the picture bleeds into
+ * the dark through an uneven mask, the name glows over it, and its light pools below.
+ */
+import type { ImageMetadata } from "astro"
+import { Image } from "astro:assets"
+
+interface Props {
+  name: string
+  href: string
+  cta: string
+  image: ImageMetadata
+  imageAlt: string
+  /** Which side the picture leans to; the text sits on the other side. */
+  side?: "left" | "right"
+  /** Glow color of the name. */
+  tone?: "violet" | "cyan" | "mint" | "cherry"
+  external?: boolean
+  /** A logo laid over the picture. */
+  badge?: ImageMetadata
+  badgeAlt?: string
+  class?: string
+}
+
+const { name, href, cta, image, imageAlt, side = "left", tone = "violet", external = false, badge, badgeAlt = "", class: className } =
+  Astro.props
+---
+
+<article class:list={["sign", side, tone, className]}>
+  <div class="pic">
+    <Image src={image} alt={imageAlt} widths={[640, 960, 1280]} sizes="(max-width: 860px) 100vw, 60vw" loading="lazy" />
+    {badge && <Image class="badge" src={badge} alt={badgeAlt} width={360} loading="lazy" />}
+  </div>
+  <div class="copy">
+    <h2>{name}</h2>
+    <div class="text"><slot /></div>
+    <a class="go" href={href} {...(external ? { target: "_blank", rel: "noopener" } : {})}>{cta}</a>
+  </div>
+</article>
+
+<style>
+  .sign {
+    --tone: var(--violet-bright);
+    --tone-glow: rgb(109 73 253 / 0.6);
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    align-items: center;
+  }
+  .cyan {
+    --tone: var(--cyan-light);
+    --tone-glow: rgb(32 178 173 / 0.55);
+  }
+  .mint {
+    --tone: var(--mint-light);
+    --tone-glow: rgb(51 145 108 / 0.55);
+  }
+  .cherry {
+    --tone: #e0405f;
+    --tone-glow: rgb(204 11 50 / 0.5);
+  }
+
+  .pic {
+    grid-row: 1;
+    position: relative;
+  }
+  .left .pic {
+    grid-column: 1 / 9;
+  }
+  .right .pic {
+    grid-column: 5 / 13;
+  }
+  .pic img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    /* An uneven, off-center bleed: never a rectangle */
+    mask:
+      radial-gradient(50% 54% at var(--mx, 46%) 48%, #000 22%, #0008 48%, transparent 72%),
+      radial-gradient(34% 40% at var(--mx2, 70%) 66%, #0009 10%, transparent 70%),
+      radial-gradient(28% 30% at var(--mx3, 30%) 28%, #0007, transparent 70%);
+    mask-composite: add;
+    filter: saturate(0.9) brightness(0.85);
+    transition: filter 0.4s;
+  }
+  .right .pic img {
+    --mx: 56%;
+    --mx2: 30%;
+    --mx3: 74%;
+  }
+  .pic .badge {
+    position: absolute;
+    left: 50%;
+    top: 46%;
+    width: 38%;
+    aspect-ratio: auto;
+    translate: -50% -50%;
+    mask: none;
+    filter: drop-shadow(0 0 18px var(--tone-glow)) drop-shadow(0 4px 12px rgb(7 5 26 / 0.8));
+  }
+  /* Light pooling on the wet ground under the picture */
+  .pic::after {
+    content: "";
+    position: absolute;
+    left: 15%;
+    right: 15%;
+    bottom: 2%;
+    height: 22%;
+    background: radial-gradient(closest-side, var(--tone-glow), transparent);
+    filter: blur(22px);
+    opacity: 0.55;
+    z-index: -1;
+  }
+
+  .copy {
+    grid-row: 1;
+    position: relative;
+    z-index: 1;
+    display: grid;
+    gap: var(--space-2);
+    justify-items: start;
+  }
+  .left .copy {
+    grid-column: 7 / 13;
+  }
+  .right .copy {
+    grid-column: 1 / 7;
+  }
+
+  h2 {
+    font-size: var(--step-4);
+    color: var(--mist);
+    text-shadow:
+      0 0 0.35em var(--tone-glow),
+      0 0 1.2em var(--tone-glow),
+      0 2px 0 rgb(7 5 26 / 0.6);
+  }
+  .text {
+    display: grid;
+    gap: 0.7em;
+    color: var(--mist);
+    text-shadow: 0 1px 14px rgb(7 5 26 / 0.95);
+  }
+  .text :global(p) {
+    max-width: 40ch;
+  }
+
+  .go {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 0.04em;
+    color: var(--tone);
+    text-decoration: none;
+    border-bottom: 2px solid currentColor;
+    padding-top: 0.2em;
+    transition: text-shadow 0.25s;
+  }
+  .go:hover,
+  .go:focus-visible {
+    color: var(--tone);
+    text-shadow: 0 0 12px var(--tone-glow);
+  }
+  .sign:has(.go:hover) .pic img {
+    filter: saturate(1.05) brightness(1);
+  }
+
+  @media (max-width: 860px) {
+    .sign {
+      grid-template-columns: 1fr;
+    }
+    .left .pic,
+    .right .pic,
+    .left .copy,
+    .right .copy {
+      grid-column: 1;
+    }
+    .copy {
+      grid-row: 2;
+      margin-top: -18%;
+    }
+    .pic img {
+      --mx: 50%;
+    }
+  }
+</style>

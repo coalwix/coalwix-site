@@ -1,8 +1,17 @@
 ---
 import { getImage, Image } from "astro:assets"
+import neonAvenue from "../assets/backgrounds/neon-avenue.webp"
+import downtown from "../assets/backgrounds/rain-downtown.webp"
 import boulevard from "../assets/backgrounds/rain-boulevard.webp"
 import titleStill from "../assets/brand/coalwix-title-1024.webp"
+import clubNight from "../assets/home/club-night.webp"
+import packCollage from "../assets/home/pack-collage.webp"
+import purpleSky from "../assets/home/purple-sky-ride.webp"
+import gtaVi from "../assets/logos/gta-vi.webp"
+import rainCar from "../assets/stand/rain-car.webp"
 import Button from "../components/Button.astro"
+import HoloOrb from "../components/HoloOrb.astro"
+import Sign from "../components/Sign.astro"
 import { LINKS, media } from "../config"
 import Base from "../layouts/Base.astro"
 
@@ -18,7 +27,7 @@ const bgSmall = await getImage({ src: boulevard, width: 900, format: "webp", qua
     <link rel="preload" as="image" href={bg.src} imagesrcset={`${bgSmall.src} 900w, ${bg.src} 1920w`} imagesizes="100vw" />
   </Fragment>
 
-  <section class="hero tex-grain drip-a" aria-labelledby="hero-title">
+  <section class="hero drip-a" aria-labelledby="hero-title">
     <img
       class="hero-bg"
       src={bg.src}
@@ -28,6 +37,7 @@ const bgSmall = await getImage({ src: boulevard, width: 900, format: "webp", qua
       fetchpriority="high"
     />
     <div class="tex-rain" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
 
     <div class="hero-inner wrap">
       <h1 id="hero-title">
@@ -44,6 +54,63 @@ const bgSmall = await getImage({ src: boulevard, width: 900, format: "webp", qua
       <Button href={LINKS.discord} external size="lg" tip="discord.gg/J6jWpru9nS">Join the Discord</Button>
     </div>
   </section>
+
+  <section class="street" aria-label="What CoaLwiX is">
+    <div class="street-bg" aria-hidden="true">
+      <Image class="avenue" src={neonAvenue} alt="" widths={[900, 1600]} sizes="100vw" loading="lazy" />
+    </div>
+
+    <div class="wrap signs">
+      <Sign class="s1" name="The Discord" href={LINKS.discord} cta="Join the server" external image={clubNight} imageAlt="A crowd of modded GTA Online players at a neon club" side="left" tone="violet">
+        <p>
+          A hub for GTA modding that isn't tied to one menu. The VAULT holds menu addons, Lua scripts,
+          vehicles, outfits and all-in-one packs for the popular menus. Get help, check the FAQ, and keep up
+          with the news.
+        </p>
+      </Sign>
+
+      <Sign class="s2" name="Stand-Reborn" href="/stand-menu-reborn/" cta="See Stand-Reborn" image={rainCar} imageAlt="A sports car under neon rain" side="right" tone="cyan">
+        <p>
+          Official Stand stopped working with other players online a long time ago. We built the fix from
+          Stand's published source, and keep it updated with new Stand versions.
+        </p>
+      </Sign>
+
+      <Sign class="s3" name="CoaLwiX Pack" href="/coalwix-pack/" cta="See the pack" image={packCollage} imageAlt="Preview tiles of the CoaLwiX Pack's collections: outfits, map spawns, vehicle constructs, profiles and more" side="left" tone="mint">
+        <p>
+          All the best Stand add-ons and more, in one neatly organized pack: 7,200+ modded vehicles, 750+
+          constructor spawns, 142 outfits, 22 Lua scripts, 150 teleport spots. Free.
+        </p>
+      </Sign>
+
+      <Sign class="s4" name="GTA VI on PC?" href="/gta-vi-pc-port-news/" cta="Follow the port" image={purpleSky} imageAlt="A purple sunset over the water in GTA" badge={gtaVi} badgeAlt="GTA VI logo" side="right" tone="cherry">
+        <p>
+          Live tracking of the community efforts to run GTA VI on PC: who's closest, who's streaming it, and
+          what changed today.
+        </p>
+      </Sign>
+    </div>
+  </section>
+
+  <section class="join drip-c" aria-labelledby="join-title">
+    <div class="join-bg" aria-hidden="true">
+      <Image class="downtown" src={downtown} alt="" widths={[900, 1600]} sizes="100vw" loading="lazy" />
+      <div class="tex-neon-rain"></div>
+    </div>
+    <div class="wrap join-inner">
+      <HoloOrb />
+      <div class="join-copy">
+        <h2 id="join-title">Pull up to the server</h2>
+        <ul>
+          <li><strong>The VAULT.</strong> Find, collect and share addons for the most popular mod menus.</li>
+          <li><strong>Help.</strong> Mod support for whatever you run, not just one menu.</li>
+          <li><strong>The FAQ.</strong> How-tos for the things everyone wants to know.</li>
+          <li><strong>News.</strong> GTA V mod menus, FSL WINMM.dll, and GTA VI on PC.</li>
+        </ul>
+        <Button href={LINKS.discord} external size="lg" tip="Free, always">Join the Discord</Button>
+      </div>
+    </div>
+  </section>
 </Base>
 
 <script>
@@ -55,8 +122,10 @@ const bgSmall = await getImage({ src: boulevard, width: 900, format: "webp", qua
 </script>
 
 <style>
+  /* ---------- Hero ---------- */
   .hero {
     position: relative;
+    z-index: 1;
     min-height: min(100svh, 62rem);
     display: grid;
     align-items: end;
@@ -82,8 +151,21 @@ const bgSmall = await getImage({ src: boulevard, width: 900, format: "webp", qua
     background:
       radial-gradient(70% 60% at 12% 85%, rgb(7 5 26 / 0.92), transparent 70%),
       radial-gradient(50% 40% at 80% 10%, rgb(32 22 76 / 0.55), transparent 80%),
-      radial-gradient(60% 22% at 70% 100%, rgb(7 5 26 / 0.75), transparent),
-      linear-gradient(to bottom, rgb(7 5 26 / 0.55), transparent 30%, transparent 72%, rgb(12 9 32 / 0.6));
+      linear-gradient(to bottom, rgb(7 5 26 / 0.55), transparent 30%);
+  }
+
+  /* Neon light pooling on the wet road, so the drips carry light down into the night */
+  .hero-glow {
+    position: absolute;
+    inset: auto 0 0;
+    height: 32%;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(55% 90% at 24% 100%, rgb(109 73 253 / 0.55), transparent 70%),
+      radial-gradient(45% 80% at 78% 100%, rgb(80 192 188 / 0.3), transparent 70%),
+      linear-gradient(to top, rgb(87 60 218 / 0.35), transparent);
+    mix-blend-mode: screen;
   }
 
   .hero-inner {
@@ -121,5 +203,149 @@ const bgSmall = await getImage({ src: boulevard, width: 900, format: "webp", qua
     color: var(--mist);
     text-shadow: 0 2px 18px rgb(7 5 26 / 0.9);
     margin-bottom: var(--space-2);
+  }
+
+  /* ---------- The street of signs ---------- */
+  .street {
+    position: relative;
+    margin-top: calc(-1 * clamp(90px, 13vw, 210px));
+    padding-block: calc(var(--space-6) + 4rem) var(--space-6);
+    isolation: isolate;
+  }
+  .street-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    /* Deep night where the hero drips in, so its light reads against the dark */
+    background:
+      radial-gradient(70% 220px at 30% 0, var(--night-deep), transparent),
+      linear-gradient(to bottom, var(--night-deep) 0, rgb(7 5 26 / 0.85) 140px, transparent 420px);
+  }
+  /* A second city photo washes in behind the middle of the street, off-center, and fades out unevenly */
+  .avenue {
+    position: absolute;
+    width: 115%;
+    height: 72%;
+    left: -10%;
+    top: 22%;
+    object-fit: cover;
+    opacity: 0.32;
+    filter: saturate(0.7) blur(1.5px);
+    mask: radial-gradient(48% 46% at 62% 48%, #000, #0006 55%, transparent 80%);
+    mix-blend-mode: screen;
+  }
+
+  .signs {
+    display: grid;
+    gap: clamp(3rem, 8vw, 6rem);
+  }
+  /* Uneven rhythm: each sign sits a little differently, like storefronts down a street */
+  .signs :global(.s1) {
+    margin-right: 4%;
+  }
+  .signs :global(.s2) {
+    margin-left: 9%;
+    margin-top: -3%;
+  }
+  .signs :global(.s3) {
+    margin-left: -3%;
+    margin-right: 10%;
+  }
+  .signs :global(.s4) {
+    margin-left: 5%;
+    margin-top: -2%;
+  }
+
+  /* ---------- Join ---------- */
+  .join {
+    position: relative;
+    padding-block: var(--space-6) calc(var(--space-6) + 6rem);
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .join-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+  }
+  .downtown {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.4;
+    filter: saturate(0.8) brightness(0.7);
+    mask: linear-gradient(to bottom, transparent, #000 35%, #000 70%, transparent),
+      radial-gradient(80% 70% at 30% 55%, #000, transparent);
+    mask-composite: intersect;
+  }
+  .join-bg .tex-neon-rain {
+    opacity: 0.55;
+    mask: linear-gradient(to bottom, transparent, #000 25%);
+  }
+
+  .join-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    align-items: center;
+    gap: var(--space-5);
+  }
+  .join-copy {
+    display: grid;
+    gap: var(--space-3);
+    justify-items: start;
+  }
+  .join-copy h2 {
+    font-size: var(--step-4);
+    text-shadow: var(--glow-violet);
+  }
+  .join-copy ul {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0 0 var(--space-2);
+    padding: 0;
+    list-style: none;
+  }
+  .join-copy li {
+    position: relative;
+    padding-left: 1.4rem;
+    max-width: 48ch;
+    text-shadow: 0 1px 12px rgb(7 5 26 / 0.9);
+  }
+  /* A small drip in place of a bullet */
+  .join-copy li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.45em;
+    width: 0.5rem;
+    height: 0.75rem;
+    border-radius: 50% 50% 50% 50% / 35% 35% 65% 65%;
+    background: linear-gradient(var(--cyan-light), var(--violet-bright));
+    box-shadow: 0 0 8px rgb(80 192 188 / 0.7);
+  }
+  .join-copy strong {
+    font-family: var(--font-display);
+    font-size: 1.2em;
+    letter-spacing: 0.03em;
+    color: #fff;
+  }
+
+  @media (max-width: 860px) {
+    .signs :global(.s1),
+    .signs :global(.s2),
+    .signs :global(.s3),
+    .signs :global(.s4) {
+      margin: 0;
+    }
+    .join-inner {
+      grid-template-columns: 1fr;
+      justify-items: center;
+    }
+    .join-copy {
+      justify-self: stretch;
+    }
   }
 </style>

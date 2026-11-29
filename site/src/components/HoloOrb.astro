@@ -1,0 +1,204 @@
+---
+/**
+ * The CoaLwiX title as a hologram, turning slowly inside rotating rings above a glowing platform.
+ * Idea from "warm-deer-37" by reglobby on Uiverse (MIT): rings, platform and beams kept, text dropped,
+ * recolored, and the title layered in depth so it reads as 3D.
+ */
+import { getImage } from "astro:assets"
+import title from "../assets/brand/coalwix-title.png"
+
+const t = await getImage({ src: title, width: 360, format: "webp" })
+const layers = [-18, -12, -6, 0]
+---
+
+<div class="orb" aria-hidden="true">
+  <div class="platform"></div>
+  <div class="beams"><i></i><i></i><i></i></div>
+  <div class="sphere">
+    <div class="ring r1"></div>
+    <div class="ring r2"></div>
+    <div class="ring r3"></div>
+    <div class="ring r4"></div>
+  </div>
+  <div class="holo">
+    {layers.map((z) => <img src={t.src} alt="" width="360" height={Math.round((360 * 302) / 444)} style={`--z:${z}px`} loading="lazy" decoding="async" />)}
+  </div>
+</div>
+
+<style>
+  .orb {
+    position: relative;
+    width: min(100%, 32rem);
+    aspect-ratio: 1;
+    perspective: 900px;
+    transform-style: preserve-3d;
+  }
+
+  .platform {
+    position: absolute;
+    left: 18%;
+    right: 18%;
+    bottom: 4%;
+    height: 12%;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgb(80 192 188 / 0.55), rgb(87 60 218 / 0.35) 55%, transparent);
+    box-shadow: 0 0 60px rgb(87 60 218 / 0.5);
+    animation: pulse 4s ease-in-out infinite;
+  }
+
+  .beams {
+    position: absolute;
+    inset: 20% 30% 9%;
+  }
+  .beams i {
+    position: absolute;
+    bottom: 0;
+    width: 2px;
+    height: 100%;
+    background: linear-gradient(to top, rgb(80 192 188 / 0.6), transparent);
+    filter: blur(1px);
+    animation: beam 3s ease-in-out infinite;
+  }
+  .beams i:nth-child(1) {
+    left: 8%;
+    rotate: -12deg;
+  }
+  .beams i:nth-child(2) {
+    left: 50%;
+    animation-delay: -1s;
+  }
+  .beams i:nth-child(3) {
+    right: 8%;
+    rotate: 12deg;
+    animation-delay: -2s;
+  }
+
+  .sphere {
+    position: absolute;
+    inset: 8% 8% 16%;
+    transform-style: preserve-3d;
+  }
+  .ring {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 2px solid rgb(129 98 255 / 0.9);
+    box-shadow:
+      0 0 18px rgb(109 73 253 / 0.65),
+      inset 0 0 18px rgb(109 73 253 / 0.4);
+  }
+  .r1 {
+    animation: spin-a 14s linear infinite;
+  }
+  .r2 {
+    border-color: rgb(80 192 188 / 0.9);
+    box-shadow: 0 0 14px rgb(32 178 173 / 0.45);
+    animation: spin-b 18s linear infinite;
+  }
+  .r3 {
+    inset: 9%;
+    border-style: dashed;
+    animation: spin-c 22s linear infinite;
+  }
+  .r4 {
+    inset: -4%;
+    border-color: rgb(204 11 50 / 0.5);
+    box-shadow: none;
+    animation: spin-d 30s linear infinite;
+  }
+
+  .holo {
+    position: absolute;
+    inset: 22% 14% 30%;
+    display: grid;
+    place-items: center;
+    transform-style: preserve-3d;
+    animation: turn 9s ease-in-out infinite;
+  }
+  .holo img {
+    grid-area: 1 / 1;
+    width: 100%;
+    height: auto;
+    transform: translateZ(var(--z));
+    opacity: 0.35;
+    filter: drop-shadow(0 0 10px rgb(80 192 188 / 0.7)) hue-rotate(-8deg);
+  }
+  .holo img:last-child {
+    opacity: 0.92;
+    mask: repeating-linear-gradient(to bottom, #000 0 2px, #0008 2px 4px);
+    animation: flicker 6s steps(1) infinite;
+  }
+
+  @keyframes spin-a {
+    from {
+      transform: rotateX(72deg) rotateZ(0);
+    }
+    to {
+      transform: rotateX(72deg) rotateZ(360deg);
+    }
+  }
+  @keyframes spin-b {
+    from {
+      transform: rotateY(68deg) rotateZ(0);
+    }
+    to {
+      transform: rotateY(68deg) rotateZ(-360deg);
+    }
+  }
+  @keyframes spin-c {
+    from {
+      transform: rotateX(40deg) rotateY(-30deg) rotateZ(0);
+    }
+    to {
+      transform: rotateX(40deg) rotateY(-30deg) rotateZ(360deg);
+    }
+  }
+  @keyframes spin-d {
+    from {
+      transform: rotateX(-60deg) rotateY(20deg) rotateZ(0);
+    }
+    to {
+      transform: rotateX(-60deg) rotateY(20deg) rotateZ(-360deg);
+    }
+  }
+  @keyframes turn {
+    0%,
+    100% {
+      transform: translateY(0) rotateY(-24deg);
+    }
+    50% {
+      transform: translateY(-6%) rotateY(24deg);
+    }
+  }
+  @keyframes pulse {
+    50% {
+      opacity: 0.65;
+    }
+  }
+  @keyframes beam {
+    50% {
+      opacity: 0.25;
+    }
+  }
+  @keyframes flicker {
+    0%,
+    100% {
+      opacity: 0.92;
+    }
+    47% {
+      opacity: 0.92;
+    }
+    48% {
+      opacity: 0.4;
+    }
+    49% {
+      opacity: 0.92;
+    }
+    83% {
+      opacity: 0.6;
+    }
+    84% {
+      opacity: 0.92;
+    }
+  }
+</style>

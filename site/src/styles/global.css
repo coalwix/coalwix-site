@@ -1,6 +1,7 @@
 @import "@fontsource-variable/big-shoulders-display";
 @import "@fontsource-variable/hanken-grotesk";
 @import "../../../shared/brand.css";
+@import "../../../shared/textures.css";
 
 *,
 *::before,
@@ -26,6 +27,18 @@ body {
     radial-gradient(110% 60% at 30% 100%, var(--violet-ink) 0%, transparent 70%),
     var(--night-deep);
   overflow-x: hidden;
+}
+
+/* One film-grain layer over the whole page, so sections never show a seam where a texture stops */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  pointer-events: none;
+  opacity: 0.09;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 img,

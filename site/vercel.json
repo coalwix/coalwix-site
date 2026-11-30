@@ -22,12 +22,8 @@
   "ignoreCommand": "git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- . ../shared",
   "rewrites": [
     {
-      "source": "/gta-vi-pc-port-news/",
-      "destination": "https://coalwix-port.vercel.app/gta-vi-pc-port-news/"
-    },
-    {
-      "source": "/gta-vi-pc-port-news/:path*",
-      "destination": "https://coalwix-port.vercel.app/gta-vi-pc-port-news/:path*"
+      "source": "/gta-vi-pc-port-news/(.*)",
+      "destination": "https://coalwix-port.vercel.app/gta-vi-pc-port-news/$1"
     }
   ]
 }

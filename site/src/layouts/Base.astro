@@ -3,6 +3,9 @@ import "../styles/global.css"
 import Footer from "../components/Footer.astro"
 import Header from "../components/Header.astro"
 import { LINKS, SITE_NAME } from "../config"
+// Preloaded so text doesn't jump when the fonts arrive
+import displayFont from "@fontsource-variable/big-shoulders-display/files/big-shoulders-display-latin-wght-normal.woff2?url"
+import bodyFont from "@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url"
 
 interface Props {
   /** Full page title. Lead with what the page is about; the site name is added. */
@@ -59,6 +62,8 @@ const graph = {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />

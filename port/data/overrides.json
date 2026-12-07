@@ -2015,12 +2015,12 @@
         "stats": {
           "archived": false,
           "createdAt": "2026-11-25T02:50:22Z",
-          "forks": 22,
+          "forks": 21,
           "openIssues": 0,
           "pushedAt": "2026-11-26T15:17:36Z",
           "stars": 136,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         }
       },
       "changes": [
@@ -2239,11 +2239,11 @@
         ],
         "findingsSource": "Video title and the thread describing it, 28 Nov.",
         "stats": {
-          "stars": 1557,
-          "forks": 110,
-          "openIssues": 54,
+          "stars": 1656,
+          "forks": 132,
+          "openIssues": 64,
           "createdAt": "2026-11-23T12:57:17Z",
-          "pushedAt": "2026-12-02T02:18:48Z",
+          "pushedAt": "2026-12-06T21:25:00Z",
           "archived": false,
           "missing": false,
           "commits7d": 100
@@ -2374,12 +2374,12 @@
         "stats": {
           "stars": 8,
           "createdAt": "2026-11-24T10:35:42Z",
-          "pushedAt": "2026-11-29T13:58:38Z",
+          "pushedAt": "2026-12-05T14:20:55Z",
           "forks": 0,
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 33
         }
       },
       "changes": [
@@ -2423,11 +2423,11 @@
           "stars": 27,
           "createdAt": "2026-11-25T14:54:09Z",
           "pushedAt": "2026-11-26T22:45:01Z",
-          "forks": 1,
+          "forks": 2,
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         }
       },
       "changes": []
@@ -2470,7 +2470,7 @@
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 19
+          "commits7d": 0
         }
       },
       "changes": []
@@ -2506,12 +2506,13 @@
         "stats": {
           "stars": 0,
           "createdAt": "2026-11-25T14:52:25Z",
-          "pushedAt": "2026-11-26T05:45:23Z",
+          "pushedAt": "2026-12-02T10:07:50Z",
           "forks": 0,
-          "openIssues": 1,
+          "openIssues": 2,
           "archived": false,
-          "missing": false,
-          "commits7d": 100
+          "missing": true,
+          "commits7d": 0,
+          "missingStatus": 404
         }
       },
       "changes": []
@@ -2544,12 +2545,12 @@
         "stats": {
           "stars": 2,
           "createdAt": "2026-11-24T14:49:14Z",
-          "pushedAt": "2026-12-01T16:04:45Z",
+          "pushedAt": "2026-12-04T11:59:07Z",
           "forks": 0,
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 81
+          "commits7d": 33
         }
       },
       "changes": []
@@ -2618,14 +2619,14 @@
         "id": "lnx-victory",
         "repo": "Linox-IDK/LNX-victory",
         "stats": {
-          "stars": 24,
+          "stars": 25,
           "createdAt": "2026-11-24T21:56:08Z",
-          "pushedAt": "2026-12-02T01:07:46Z",
-          "forks": 0,
+          "pushedAt": "2026-12-05T12:29:06Z",
+          "forks": 3,
           "openIssues": 1,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 5
         }
       },
       "changes": []
@@ -2695,14 +2696,14 @@
         "id": "bcpack-gpu-hlsl",
         "repo": "POMXARK/bcpack-gpu-hlsl",
         "stats": {
-          "stars": 4,
+          "stars": 6,
           "createdAt": "2026-11-25T13:02:18Z",
           "pushedAt": "2026-11-29T06:53:12Z",
           "forks": 0,
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 51
+          "commits7d": 0
         }
       },
       "changes": []
@@ -3000,12 +3001,13 @@
         "stats": {
           "archived": false,
           "createdAt": "2026-11-23T23:54:39Z",
-          "forks": 996,
-          "openIssues": 266,
-          "pushedAt": "2026-12-02T06:25:24Z",
-          "stars": 4635,
-          "missing": false,
-          "commits7d": 100
+          "forks": 1173,
+          "openIssues": 370,
+          "pushedAt": "2026-12-03T15:21:59Z",
+          "stars": 5330,
+          "missing": true,
+          "commits7d": 100,
+          "missingStatus": 451
         },
         "assessedAt": "2026-12-01",
         "assessedBy": "claude",
@@ -3096,7 +3098,7 @@
           "openIssues": 3,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         }
       },
       "changes": []
@@ -3140,8 +3142,9 @@
           "forks": 7,
           "openIssues": 3,
           "archived": false,
-          "missing": false,
-          "commits7d": 19
+          "missing": true,
+          "commits7d": 2,
+          "missingStatus": 404
         }
       },
       "changes": []
@@ -3252,12 +3255,12 @@
         "stats": {
           "stars": 2,
           "createdAt": "2026-11-26T01:35:29Z",
-          "pushedAt": "2026-11-30T14:39:46Z",
+          "pushedAt": "2026-12-04T18:34:15Z",
           "forks": 1,
           "openIssues": 2,
           "archived": false,
           "missing": false,
-          "commits7d": 12
+          "commits7d": 2
         }
       },
       "changes": []
@@ -3334,7 +3337,7 @@
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 1
+          "commits7d": 0
         }
       },
       "changes": []
@@ -3365,14 +3368,14 @@
         "id": "viper",
         "repo": "viper-community/viper",
         "stats": {
-          "stars": 40,
+          "stars": 50,
           "createdAt": "2026-11-25T15:56:31Z",
-          "pushedAt": "2026-12-02T01:47:18Z",
-          "forks": 11,
-          "openIssues": 1,
+          "pushedAt": "2026-12-03T16:05:04Z",
+          "forks": 13,
+          "openIssues": 3,
           "archived": false,
           "missing": false,
-          "commits7d": 8
+          "commits7d": 4
         }
       },
       "changes": []
@@ -3408,7 +3411,7 @@
         "stats": {
           "stars": 2,
           "createdAt": "2026-11-26T11:15:28Z",
-          "pushedAt": "2026-12-02T03:26:23Z",
+          "pushedAt": "2026-12-05T00:10:32Z",
           "forks": 0,
           "openIssues": 0,
           "archived": false,
@@ -3495,14 +3498,14 @@
         "id": "scripthook-vi",
         "repo": "modpapi/scripthook-vi",
         "stats": {
-          "stars": 32,
+          "stars": 61,
           "createdAt": "2026-11-26T07:08:30Z",
-          "pushedAt": "2026-11-30T10:52:56Z",
-          "forks": 11,
-          "openIssues": 3,
+          "pushedAt": "2026-12-07T00:00:41Z",
+          "forks": 17,
+          "openIssues": 2,
           "archived": false,
           "missing": false,
-          "commits7d": 9
+          "commits7d": 11
         }
       },
       "changes": []
@@ -3574,14 +3577,14 @@
         "id": "gmac",
         "repo": "Zarexdevs/GMAC",
         "stats": {
-          "stars": 4,
+          "stars": 10,
           "createdAt": "2026-11-25T22:23:10Z",
-          "pushedAt": "2026-11-26T21:53:33Z",
+          "pushedAt": "2026-12-07T01:31:46Z",
           "forks": 1,
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 7
+          "commits7d": 4
         }
       },
       "changes": []
@@ -3651,11 +3654,11 @@
         "id": "americaslauncher",
         "repo": "isaac-btw/AmericasLauncher",
         "stats": {
-          "stars": 441,
+          "stars": 2286,
           "createdAt": "2026-11-25T11:02:41Z",
-          "pushedAt": "2026-12-02T02:11:23Z",
-          "forks": 39,
-          "openIssues": 6,
+          "pushedAt": "2026-12-06T23:22:32Z",
+          "forks": 173,
+          "openIssues": 11,
           "archived": false,
           "missing": false,
           "commits7d": 100
@@ -3696,7 +3699,7 @@
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 7
+          "commits7d": 0
         }
       },
       "changes": []
@@ -3729,14 +3732,14 @@
         "id": "gabegta6",
         "repo": "GabrieelDuart/GabeGTA6",
         "stats": {
-          "stars": 3,
+          "stars": 4,
           "createdAt": "2026-11-26T09:52:11Z",
           "pushedAt": "2026-11-27T12:31:46Z",
-          "forks": 3,
+          "forks": 4,
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         }
       },
       "changes": []
@@ -3769,14 +3772,14 @@
         "id": "i95-gta6-pc-launcher",
         "repo": "DesignWithTommy/i95-GTA6-PC-Launcher",
         "stats": {
-          "stars": 58,
+          "stars": 62,
           "createdAt": "2026-11-23T23:52:16Z",
           "pushedAt": "2026-12-01T03:05:06Z",
-          "forks": 7,
+          "forks": 6,
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 82
         }
       },
       "changes": []
@@ -3938,14 +3941,14 @@
         "id": "victory-polaris",
         "repo": "kalinizer/victory-polaris",
         "stats": {
-          "stars": 12,
+          "stars": 13,
           "createdAt": "2026-11-26T17:02:33Z",
           "pushedAt": "2026-11-30T12:36:17Z",
           "forks": 3,
           "openIssues": 7,
           "archived": false,
           "missing": false,
-          "commits7d": 92
+          "commits7d": 8
         }
       },
       "changes": []
@@ -3985,12 +3988,12 @@
         "stats": {
           "archived": false,
           "createdAt": "2026-11-26T09:55:37Z",
-          "forks": 18,
+          "forks": 15,
           "openIssues": 0,
           "pushedAt": "2026-11-27T14:01:25Z",
-          "stars": 40,
+          "stars": 38,
           "missing": false,
-          "commits7d": 48
+          "commits7d": 0
         },
         "assessedAt": "2026-11-26",
         "assessedBy": "claude",
@@ -4106,12 +4109,12 @@
         "stats": {
           "stars": 23,
           "createdAt": "2026-11-26T23:47:22Z",
-          "pushedAt": "2026-12-02T01:10:23Z",
+          "pushedAt": "2026-12-02T18:08:49Z",
           "forks": 1,
-          "openIssues": 9,
+          "openIssues": 10,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 47
         }
       },
       "changes": []
@@ -4151,7 +4154,7 @@
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         }
       },
       "changes": []
@@ -4193,7 +4196,7 @@
           "openIssues": 60,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         }
       },
       "changes": []
@@ -4273,14 +4276,14 @@
         "id": "mandy6",
         "repo": "mrbabayeen-Linux/mandy6",
         "stats": {
-          "stars": 1,
+          "stars": 2,
           "createdAt": "2026-11-27T11:18:29Z",
           "pushedAt": "2026-11-27T11:41:08Z",
           "forks": 0,
           "openIssues": 1,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         }
       },
       "changes": []
@@ -4316,14 +4319,14 @@
         "id": "victory-amd-4k",
         "repo": "elaboratecl/VIctory-AMD-4K",
         "stats": {
-          "stars": 11,
+          "stars": 12,
           "createdAt": "2026-11-26T21:55:53Z",
-          "pushedAt": "2026-12-01T09:41:26Z",
-          "forks": 2,
-          "openIssues": 2,
+          "pushedAt": "2026-12-06T00:09:12Z",
+          "forks": 5,
+          "openIssues": 3,
           "archived": false,
           "missing": false,
-          "commits7d": 21
+          "commits7d": 43
         }
       },
       "changes": []
@@ -4357,14 +4360,14 @@
         "id": "pink",
         "repo": "Kalpajit0406/Pink",
         "stats": {
-          "stars": 3,
+          "stars": 4,
           "createdAt": "2026-11-26T20:30:19Z",
-          "pushedAt": "2026-11-29T20:24:06Z",
+          "pushedAt": "2026-12-03T08:48:49Z",
           "forks": 0,
           "openIssues": 1,
           "archived": false,
           "missing": false,
-          "commits7d": 38
+          "commits7d": 2
         }
       },
       "changes": []
@@ -4400,11 +4403,11 @@
         "id": "el1xr",
         "repo": "kylepelham/El1xr",
         "stats": {
-          "stars": 39,
+          "stars": 41,
           "createdAt": "2026-11-27T14:39:35Z",
           "pushedAt": "2026-12-01T06:29:41Z",
-          "forks": 12,
-          "openIssues": 215,
+          "forks": 13,
+          "openIssues": 216,
           "archived": false,
           "missing": false,
           "commits7d": 100
@@ -4441,14 +4444,14 @@
         "id": "victory-hydra",
         "repo": "ToLIManl/VIctory-Hydra",
         "stats": {
-          "stars": 125,
+          "stars": 188,
           "createdAt": "2026-11-27T12:19:26Z",
-          "pushedAt": "2026-12-02T05:54:41Z",
-          "forks": 16,
-          "openIssues": 5,
+          "pushedAt": "2026-12-03T01:49:20Z",
+          "forks": 29,
+          "openIssues": 17,
           "archived": false,
           "missing": false,
-          "commits7d": 59
+          "commits7d": 43
         }
       },
       "changes": []
@@ -4532,8 +4535,9 @@
           "forks": 0,
           "openIssues": 0,
           "archived": false,
-          "missing": false,
-          "commits7d": 100
+          "missing": true,
+          "commits7d": 100,
+          "missingStatus": 404
         }
       },
       "changes": []
@@ -4578,7 +4582,7 @@
           "openIssues": 0,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 1
         }
       },
       "changes": []
@@ -4619,14 +4623,14 @@
           "stability": "often"
         },
         "stats": {
-          "stars": 419,
-          "forks": 59,
-          "openIssues": 29,
+          "stars": 478,
+          "forks": 76,
+          "openIssues": 31,
           "createdAt": "2026-11-27T22:52:49Z",
           "pushedAt": "2026-12-01T06:14:43Z",
           "archived": false,
           "missing": false,
-          "commits7d": 22
+          "commits7d": 5
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -4789,14 +4793,14 @@
           "stability": "unknown"
         },
         "stats": {
-          "stars": 498,
-          "forks": 60,
+          "stars": 505,
+          "forks": 66,
           "openIssues": 18,
           "createdAt": "2026-11-26T21:11:26Z",
           "pushedAt": "2026-11-29T17:35:00Z",
           "archived": false,
           "missing": false,
-          "commits7d": 16
+          "commits7d": 0
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -4961,14 +4965,15 @@
           "stability": "unknown"
         },
         "stats": {
-          "stars": 68,
-          "forks": 17,
-          "openIssues": 30,
+          "stars": 77,
+          "forks": 26,
+          "openIssues": 40,
           "createdAt": "2026-11-25T00:02:48Z",
-          "pushedAt": "2026-12-02T01:48:01Z",
+          "pushedAt": "2026-12-04T02:34:36Z",
           "archived": false,
-          "missing": false,
-          "commits7d": 100
+          "missing": true,
+          "commits7d": 100,
+          "missingStatus": 404
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5046,12 +5051,12 @@
         "stats": {
           "stars": 4,
           "forks": 1,
-          "openIssues": 4,
+          "openIssues": 6,
           "createdAt": "2026-11-26T17:19:23Z",
-          "pushedAt": "2026-12-01T23:41:16Z",
+          "pushedAt": "2026-12-06T19:14:34Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 74
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5121,14 +5126,14 @@
           "stability": "sometimes"
         },
         "stats": {
-          "stars": 288,
-          "forks": 65,
-          "openIssues": 22,
+          "stars": 322,
+          "forks": 69,
+          "openIssues": 20,
           "createdAt": "2026-11-27T14:29:30Z",
-          "pushedAt": "2026-12-01T15:52:47Z",
+          "pushedAt": "2026-12-05T20:51:09Z",
           "archived": false,
           "missing": false,
-          "commits7d": 30
+          "commits7d": 43
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5204,14 +5209,14 @@
           "stability": "rarely"
         },
         "stats": {
-          "stars": 2,
+          "stars": 4,
           "forks": 0,
           "openIssues": 1,
           "createdAt": "2026-11-28T00:43:51Z",
-          "pushedAt": "2026-11-30T16:02:05Z",
+          "pushedAt": "2026-12-04T19:07:43Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 8
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5281,11 +5286,11 @@
           "stability": "unknown"
         },
         "stats": {
-          "stars": 5,
+          "stars": 4,
           "forks": 0,
-          "openIssues": 0,
+          "openIssues": 1,
           "createdAt": "2026-11-28T00:30:34Z",
-          "pushedAt": "2026-11-28T23:13:26Z",
+          "pushedAt": "2026-12-05T13:32:41Z",
           "archived": false,
           "missing": false,
           "commits7d": null
@@ -5361,8 +5366,9 @@
           "createdAt": "2026-11-27T11:30:16Z",
           "pushedAt": "2026-11-28T08:07:45Z",
           "archived": false,
-          "missing": false,
-          "commits7d": 100
+          "missing": true,
+          "commits7d": 100,
+          "missingStatus": 404
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5435,8 +5441,9 @@
           "createdAt": "2026-11-28T06:27:41Z",
           "pushedAt": "2026-12-01T07:12:47Z",
           "archived": false,
-          "missing": false,
-          "commits7d": 100
+          "missing": true,
+          "commits7d": 100,
+          "missingStatus": 404
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5504,14 +5511,14 @@
           "stability": "rarely"
         },
         "stats": {
-          "stars": 16,
-          "forks": 3,
-          "openIssues": 35,
+          "stars": 18,
+          "forks": 4,
+          "openIssues": 34,
           "createdAt": "2026-11-26T15:15:24Z",
-          "pushedAt": "2026-12-01T17:40:42Z",
+          "pushedAt": "2026-12-04T22:47:52Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5588,7 +5595,7 @@
           "pushedAt": "2026-11-27T19:23:06Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5661,7 +5668,7 @@
           "pushedAt": "2026-11-27T23:24:27Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5734,7 +5741,7 @@
           "pushedAt": "2026-11-26T19:29:36Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5811,7 +5818,7 @@
           "pushedAt": "2026-11-29T17:05:35Z",
           "archived": false,
           "missing": false,
-          "commits7d": 12
+          "commits7d": 0
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5877,15 +5884,14 @@
           "stability": "unknown"
         },
         "stats": {
-          "stars": 1,
+          "stars": 2,
           "forks": 0,
           "openIssues": 0,
           "createdAt": "2026-11-27T18:04:09Z",
-          "pushedAt": "2026-11-30T19:18:41Z",
+          "pushedAt": "2026-12-06T18:32:34Z",
           "archived": false,
-          "missing": true,
-          "commits7d": 22,
-          "missingStatus": 404
+          "missing": false,
+          "commits7d": 24
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -5955,10 +5961,10 @@
           "forks": 0,
           "openIssues": 0,
           "createdAt": "2026-11-28T01:14:55Z",
-          "pushedAt": "2026-12-01T21:17:12Z",
+          "pushedAt": "2026-12-03T21:15:16Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 5
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -6036,7 +6042,7 @@
           "pushedAt": "2026-11-27T07:27:46Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -6103,14 +6109,14 @@
           "stability": "unknown"
         },
         "stats": {
-          "stars": 26,
-          "forks": 1,
-          "openIssues": 2,
+          "stars": 37,
+          "forks": 3,
+          "openIssues": 1,
           "createdAt": "2026-11-28T01:12:17Z",
-          "pushedAt": "2026-11-29T23:38:44Z",
+          "pushedAt": "2026-12-02T23:23:57Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 24
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -6257,8 +6263,9 @@
           "createdAt": "2026-11-27T18:41:13Z",
           "pushedAt": "2026-12-01T11:15:47Z",
           "archived": false,
-          "missing": false,
-          "commits7d": 100
+          "missing": true,
+          "commits7d": 100,
+          "missingStatus": 404
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -6325,14 +6332,14 @@
         "id": "victory-tapin",
         "repo": "crbns/victory-tapin",
         "stats": {
-          "stars": 6,
+          "stars": 5,
           "createdAt": "2026-11-28T09:43:27Z",
           "pushedAt": "2026-11-29T12:05:37Z",
           "forks": 0,
           "openIssues": 1,
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 0
         }
       },
       "changes": []
@@ -6368,14 +6375,14 @@
           "stability": "unknown"
         },
         "stats": {
-          "stars": 20,
-          "forks": 5,
+          "stars": 21,
+          "forks": 6,
           "openIssues": 2,
           "createdAt": "2026-11-28T00:39:09Z",
           "pushedAt": "2026-11-28T00:44:18Z",
           "archived": false,
           "missing": false,
-          "commits7d": 1
+          "commits7d": 0
         },
         "assessedAt": "2026-11-28",
         "assessedBy": "claude",
@@ -6455,7 +6462,7 @@
           "stability": "unknown"
         },
         "stats": {
-          "stars": 1,
+          "stars": 2,
           "forks": 3,
           "openIssues": 5,
           "createdAt": "2026-11-30T07:07:23.000Z",
@@ -6534,14 +6541,14 @@
           "stability": "unknown"
         },
         "stats": {
-          "stars": 163,
+          "stars": 165,
           "forks": 14,
-          "openIssues": 57,
+          "openIssues": 67,
           "createdAt": "2026-11-29T12:10:38Z",
-          "pushedAt": "2026-12-02T01:04:04Z",
+          "pushedAt": "2026-12-07T01:50:07Z",
           "archived": false,
           "missing": false,
-          "commits7d": 22
+          "commits7d": 72
         },
         "assessedAt": "2026-11-30",
         "assessedBy": "claude",
@@ -6632,14 +6639,15 @@
           "stability": "rarely"
         },
         "stats": {
-          "stars": 922,
-          "forks": 143,
-          "openIssues": 80,
+          "stars": 1125,
+          "forks": 166,
+          "openIssues": 126,
           "createdAt": "2026-11-27T13:53:26Z",
-          "pushedAt": "2026-12-01T22:30:30Z",
+          "pushedAt": "2026-12-04T13:06:38Z",
           "archived": false,
-          "missing": false,
-          "commits7d": 1
+          "missing": true,
+          "commits7d": 1,
+          "missingStatus": 404
         },
         "assessedAt": "2026-12-01",
         "assessedBy": "claude",
@@ -6698,14 +6706,14 @@
           "stability": "rarely"
         },
         "stats": {
-          "stars": 121,
-          "forks": 20,
-          "openIssues": 28,
+          "stars": 177,
+          "forks": 28,
+          "openIssues": 43,
           "createdAt": "2026-11-27T22:14:32Z",
-          "pushedAt": "2026-12-01T23:40:54Z",
+          "pushedAt": "2026-12-05T07:54:26Z",
           "archived": false,
           "missing": false,
-          "commits7d": 69
+          "commits7d": 1
         },
         "assessedAt": "2026-12-01",
         "assessedBy": "claude",
@@ -6770,11 +6778,11 @@
           "stability": "rarely"
         },
         "stats": {
-          "stars": 456,
-          "forks": 89,
-          "openIssues": 9,
+          "stars": 1124,
+          "forks": 247,
+          "openIssues": 17,
           "createdAt": "2026-11-27T20:34:18Z",
-          "pushedAt": "2026-11-30T05:52:09Z",
+          "pushedAt": "2026-12-07T02:34:11Z",
           "archived": false,
           "missing": false,
           "commits7d": 100
@@ -6843,14 +6851,15 @@
           "stability": "rarely"
         },
         "stats": {
-          "stars": 2909,
-          "forks": 437,
-          "openIssues": 306,
+          "stars": 3462,
+          "forks": 531,
+          "openIssues": 403,
           "createdAt": "2026-11-26T21:26:45Z",
-          "pushedAt": "2026-12-01T18:45:09Z",
+          "pushedAt": "2026-12-03T14:23:00Z",
           "archived": false,
-          "missing": false,
-          "commits7d": 71
+          "missing": true,
+          "commits7d": 100,
+          "missingStatus": 404
         },
         "assessedAt": "2026-12-01",
         "assessedBy": "claude",
@@ -6903,14 +6912,14 @@
           "stability": "sometimes"
         },
         "stats": {
-          "stars": 73,
+          "stars": 80,
           "forks": 3,
-          "openIssues": 2,
+          "openIssues": 0,
           "createdAt": "2026-11-28T06:36:50Z",
-          "pushedAt": "2026-12-01T21:09:37Z",
+          "pushedAt": "2026-12-06T02:21:33Z",
           "archived": false,
           "missing": false,
-          "commits7d": 100
+          "commits7d": 18
         },
         "assessedAt": "2026-12-01",
         "assessedBy": "claude",
@@ -7031,14 +7040,14 @@
           "stability": "rarely"
         },
         "stats": {
-          "stars": 62,
-          "forks": 2,
-          "openIssues": 1,
+          "stars": 70,
+          "forks": 4,
+          "openIssues": 16,
           "createdAt": "2026-11-30T14:54:09Z",
-          "pushedAt": "2026-12-01T07:08:26Z",
+          "pushedAt": "2026-12-03T16:48:45Z",
           "archived": false,
           "missing": false,
-          "commits7d": 13
+          "commits7d": 14
         },
         "assessedAt": "2026-12-01",
         "assessedBy": "claude",
@@ -7094,14 +7103,14 @@
           "stability": "unknown"
         },
         "stats": {
-          "stars": 8,
+          "stars": 10,
           "forks": 1,
-          "openIssues": 4,
+          "openIssues": 2,
           "createdAt": "2026-11-28T11:15:29Z",
-          "pushedAt": "2026-12-01T22:57:16Z",
+          "pushedAt": "2026-12-04T15:18:43Z",
           "archived": false,
           "missing": false,
-          "commits7d": 14
+          "commits7d": 8
         },
         "assessedAt": "2026-12-01",
         "assessedBy": "claude",
@@ -7125,6 +7134,93 @@
         "findingsSource": "From the project's README, 29 Nov 2026"
       },
       "changes": []
+    },
+    {
+      "effort": {
+        "tier": "tracked",
+        "verification": "self-reported",
+        "repo": "larpcity/larp",
+        "related": [],
+        "basedOn": [
+          "marvis"
+        ],
+        "highlights": [
+          "About 16 fps average over a nine-minute logged session",
+          "Ray tracing on, DLSS Quality upscaling, frame generation off",
+          "Ranked first on BuildWatch's board on 5 Dec"
+        ],
+        "blockers": [
+          "Neither copy is CNF's own: GitHub's is a community fork, GTA HUB's an admin's upload",
+          "Only BuildWatch has measured it; nobody else has reproduced the run",
+          "The benchmark log doesn't identify the PC it ran on"
+        ],
+        "gta": {
+          "loads": 1,
+          "boots": 1,
+          "menu": 1,
+          "world": 1,
+          "playable": 1,
+          "story": 0,
+          "render": 0.75,
+          "fps": 16,
+          "stability": "unknown"
+        },
+        "stats": {
+          "stars": 43,
+          "forks": 14,
+          "openIssues": 4,
+          "createdAt": "2026-12-05T11:08:29.000Z",
+          "pushedAt": "2026-12-06T02:04:25.000Z",
+          "archived": false,
+          "missing": false,
+          "commits7d": 3
+        },
+        "assessedAt": "2026-12-07",
+        "assessedBy": "claude",
+        "claims": [],
+        "name": "CNF",
+        "evidence": "Benchmark log published by BuildWatch",
+        "byline": "CNF · code on GitHub (larpcity/larp), copy on GTA HUB",
+        "target": "GTA VI only",
+        "summary": "CNF is the build BuildWatch ranks first on its own board. Its code, larp, is public on GitHub as larpcity/larp, a community fork that keeps the original source and names Marvisak's VIctory as its base, with a copy on GTA HUB. BuildWatch's benchmark log has it holding about 16 fps for nine minutes in the world with ray tracing on and DLSS Quality, frame generation off, on an RTX 5060 Ti. No mission has been shown.",
+        "id": "cnf",
+        "findings": [
+          {
+            "text": "BuildWatch's benchmark log (play.log) for CNF: 6,340 frames over 75 samples in about nine minutes, averaging 16.3 fps (median 16.1, low 9.1, peak 34.6) with a 60 fps cap and a median frame time of 63.8 ms. BuildWatch notes the log itself doesn't identify the PC.",
+            "url": "https://buildwatch.online/"
+          },
+          {
+            "text": "BuildWatch's test settings: 4K output from a 1440p render with DLSS Quality, frame generation off and ray tracing on, on an RTX 5060 Ti 16 GB, Ryzen 5 7600X and 32 GB of RAM. Video memory in use climbed from 10.4 GB to 13.7 GB over the session.",
+            "url": "https://buildwatch.online/"
+          },
+          {
+            "text": "BuildWatch marks CNF verified and ranks it first on its board at 92, with graphics 92% and stability 90%; it gives no story score. It lists no code repository for the build.",
+            "url": "https://buildwatch.online/"
+          },
+          {
+            "text": "larp's README on GitHub names its base: a modified version of Marvisak's VIctory, under GPL-3.0-or-later with no game files. The untouched original source (commit 1c2a608) is kept on the stock-original branch; main is the community fork.",
+            "url": "https://github.com/larpcity/larp"
+          },
+          {
+            "text": "On GitHub, larpcity/larp had 6,340 stars, 1,159 forks and 76 contributors by 7 Dec. Community pull requests merged on 6 and 7 Dec touch NVIDIA sampler order, wave32 reflection and shadow passes, and audio and DirectStorage speed.",
+            "url": "https://github.com/larpcity/larp/commits/main"
+          }
+        ],
+        "findingsSource": "From BuildWatch's data for CNF (5 Dec) and the larpcity/larp repo on GitHub (7 Dec).",
+        "mirror": "git.gtahub.st/recklessfish/CNF-Larp"
+      },
+      "changes": [
+        {
+          "date": "2026-12-05",
+          "kind": "new",
+          "text": "CNF's code is public on GTA HUB (recklessfish/CNF-Larp), owner's call; it joins the race."
+        },
+        {
+          "date": "2026-12-07",
+          "kind": "new",
+          "text": "CNF's code (larp) is on GitHub as larpcity/larp; GTA HUB's copy stays as its mirror."
+        }
+      ]
     }
   ],
   "pick": null,

@@ -32,6 +32,8 @@ export function sitemapEntries(sources: Sources, now = Date.now()): MetadataRout
     page("/news", news.updated, activity.updated, ...tracker.news.map((n) => n.date)),
     page("/can-i-run-it"),
     page("/pc-answer"), // CoaLwiX: kept, on our address
+    page("/mods"),
+    page("/fps"),
     page("/method"),
     page("/top-20"),
     ...tracker.efforts.map((e) => {

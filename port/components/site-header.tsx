@@ -10,6 +10,8 @@ import { SITE } from "@/lib/site"
 const NAV = [
   { href: "/", label: "Live" },
   { href: "/standings", label: "Standings" },
+  { href: "/mods", label: "Mods" },
+  { href: "/fps", label: "FPS" },
   { href: "/news", label: "News" },
   { href: "/can-i-run-it", label: "Can I run it" },
   { href: "/method", label: "Method" },

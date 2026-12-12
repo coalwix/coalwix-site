@@ -111,7 +111,8 @@ export function isModsFile(v: unknown): v is ModsFile {
     typeof v.updated === "string" &&
     Array.isArray(v.mods) &&
     v.mods.every(
-      (m) => isObject(m) && typeof m.id === "string" && typeof m.repo === "string" && isObject(m.gh)
+      // CoaLwiX: a mod without GitHub details (gh: null) is skipped in getMods, not a reason to reject the file
+      (m) => isObject(m) && typeof m.id === "string" && typeof m.repo === "string"
     )
   )
 }
@@ -124,10 +125,10 @@ export async function getLab(): Promise<LabFile> {
 }
 
 export async function getMods(): Promise<ModsFile> {
-  return (
+  const file =
     (await getUpstreamFile<ModsFile>("data/mods.json", isModsFile)) ??
     (await loadData("mods.json", localMods as unknown as ModsFile))
-  )
+  return { ...file, mods: file.mods.filter((m) => isObject(m.gh)) } // CoaLwiX: their data has mods with gh: null
 }
 
 /** What a shown score is: the Lab's, from how many testers, or our own review of the project's claims. */

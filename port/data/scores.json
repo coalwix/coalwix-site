@@ -79,7 +79,7 @@
   },
   "victory-gta6": {
     "name": "hyphennn",
-    "score": 69,
+    "score": 74.5,
     "stage": "playable",
     "gone": false
   },
@@ -271,7 +271,7 @@
   },
   "hugo": {
     "name": "MashedHugo",
-    "score": 70,
+    "score": 63.2,
     "stage": "playable",
     "gone": false
   },
@@ -385,8 +385,8 @@
   },
   "leonida-continued": {
     "name": "Leonida Continued",
-    "score": 25,
-    "stage": "boots",
+    "score": 73.4,
+    "stage": "playable",
     "gone": false
   },
   "ccs03": {
@@ -587,12 +587,6 @@
     "stage": "groundwork",
     "gone": false
   },
-  "mandy": {
-    "name": "Leonida Continued",
-    "score": 0,
-    "stage": "groundwork",
-    "gone": false
-  },
   "victory-nvidia-lowstutter": {
     "name": "VIctory-NVIDIA-LowStutter",
     "score": 0,
@@ -753,6 +747,78 @@
     "name": "Project Neptune VI",
     "score": 45,
     "stage": "world",
+    "gone": false
+  },
+  "whiplash": {
+    "name": "Whiplash",
+    "score": 40,
+    "stage": "world",
+    "gone": false
+  },
+  "furrvi": {
+    "name": "FurrVI",
+    "score": 69.4,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-amd-eikkapine": {
+    "name": "VIctory-AMD (eikkapine)",
+    "score": 76.4,
+    "stage": "playable",
+    "gone": false
+  },
+  "vesper": {
+    "name": "Vesper",
+    "score": 77.4,
+    "stage": "playable",
+    "gone": false
+  },
+  "revictory": {
+    "name": "ReVIctory",
+    "score": 77.4,
+    "stage": "playable",
+    "gone": false
+  },
+  "foxhound": {
+    "name": "foxhound",
+    "score": 69.6,
+    "stage": "playable",
+    "gone": false
+  },
+  "miranda": {
+    "name": "Miranda",
+    "score": 69.2,
+    "stage": "playable",
+    "gone": false
+  },
+  "klbf-lab": {
+    "name": "KLBF Lab",
+    "score": 71.8,
+    "stage": "playable",
+    "gone": false
+  },
+  "victory-rtx3050-4gb": {
+    "name": "VIctory-RTX3050-4gb",
+    "score": 65.9,
+    "stage": "playable",
+    "gone": false
+  },
+  "vividia": {
+    "name": "VIvidia",
+    "score": 64.3,
+    "stage": "playable",
+    "gone": false
+  },
+  "cnf": {
+    "name": "CNF",
+    "score": 64.7,
+    "stage": "playable",
+    "gone": false
+  },
+  "larpcity": {
+    "name": "LarpCity",
+    "score": 73.9,
+    "stage": "playable",
     "gone": false
   }
 }
